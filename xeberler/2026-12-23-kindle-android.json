@@ -1,0 +1,19 @@
+{
+  "id": "kindle-android",
+  "tarix": "2026-12-23T13:03",
+  "movzu": "İstifadəçi yenilikləri",
+  "vaciblik": 4,
+  "basliq": "Kindle-ın Android tətbiqi kitabı xülasə edir və suallarınıza cavab verir",
+  "xulase": "Recaps və Ask this Book funksiyaları Android-ə də əlavə olunub. Hələlik yalnız ABŞ-da, minlərlə ingiliscə kitabda işləyir.",
+  "metn": [
+    "Amazon Kindle-ın Android tətbiqinə iki köməkçi funksiya əlavə edib. Recaps bütün kitabın qısa məzmununu verir, seriyanın növbəti hissəsinə keçməzdən əvvəl nə baş verdiyini xatırlamaq üçün rahatdır. Ask this Book isə oxuduğunuz kitab haqqında suallara cavab verir.",
+    "Recaps-ı açmaq üçün kitabxanada kitabı basıb saxlayın və ya oxuyarkən üç nöqtə menyusuna girin. Ask this Book yuxarı menyudadır, mətn parçasını seçəndə də görünür. Hər ikisi yalnız ABŞ-da, aldığınız və ya müvəqqəti götürdüyünüz minlərlə populyar ingilisdilli e-kitabda işləyir. Yalnız oxuduğunuz yerə qədər xülasə verən Story So Far isə Android-də hələ yoxdur."
+  ],
+  "niye": "Uzun fasilədən sonra seriyaya qayıdanda əvvəlki kitabı yenidən vərəqləməyə ehtiyac qalmır. Amma kitabı bitirməmisinizsə, Recaps sonluğu aça bilər.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Amazon_Kindle_2024.svg/960px-Amazon_Kindle_2024.svg.png", "ad": "Amazon.com, Inc., Public domain", "sehife": "https://commons.wikimedia.org/wiki/File:Amazon_Kindle_2024.svg", "logo": true},
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "Amazon", "url": "https://www.aboutamazon.com/news/books-and-authors/kindle-recaps-feature-ebook-series-refreshers"},
+    {"ad": "Android Authority", "url": "https://www.androidauthority.com/amazon-kindle-recaps-feature-3749553/"}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "berlin-robotaksi",
+  "tarix": "2026-12-23T12:00",
+  "movzu": "Şirkətlər və startaplar",
+  "vaciblik": 6,
+  "basliq": "Uber, Pony.ai və Verne Berlində robotaksi sınaqlarına hazırlaşır",
+  "xulase": "Sınaqlar 2027-ci ilin əvvəlində gözlənilir. Şirkətlər ödənişli gedişlərin tarixini açıqlamayıb, şəhər isə 2027-ci ilin sonunu hədəfləyir.",
+  "metn": [
+    "Xorvatiyanın Verne şirkəti Çinin Pony.ai şirkəti ilə birlikdə Berlinə robotaksi gətirmək istəyir. Maşınları Verne idarə edəcək, sürücüsüz sürüş texnologiyası Pony.ai-dan gələcək. Plana görə, gediş Verne və Uber tətbiqlərindən sifariş olunacaq.",
+    "Verne Almaniyanın nəqliyyat qurumundan 4-cü səviyyə sınaq icazəsi alıb. Bu səviyyədə maşın müəyyən ərazidə insan köməyi olmadan gedə bilir. Hələlik şirkət yolların xəritəsini çıxarır. Kommersiya məqsədi olmayan sınaqlar Berlinin mərkəzində başlayacaq, sonra üç rayonun bəzi hissələrinə yayılacaq.",
+    "Berlin Zaqreb və Mançesterdən sonra layihənin üçüncü Avropa şəhəridir. Pony.ai və Uber bütün Avropa üzrə 2000-dən çox robotaksi planlaşdırır, Berlinə neçəsinin düşəcəyi açıqlanmayıb."
+  ],
+  "niye": "Robotaksilər indiyədək əsasən ABŞ və Çin şəhərlərində görünürdü. Berlin sınağı Avropanın bu texnologiyaya nə qədər hazır olduğunu göstərəcək.",
+  "qeyd": "TNW yazır ki, 2022-ci ilin iyulundan 5 oktyabr 2026-dək Almaniyada avtonom maşınlara 104 sınaq icazəsi verilib, müntəzəm istismar üçün isə heç biri təsdiqlənməyib.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/%28CHN-Guangdong%29_Pony.ai_Lexus_RX450h_P6001_2024-05-24.jpg/960px-%28CHN-Guangdong%29_Pony.ai_Lexus_RX450h_P6001_2024-05-24.jpg", "ad": "S5A-0043, CC BY 2.0", "sehife": "https://commons.wikimedia.org/wiki/File:(CHN-Guangdong)_Pony.ai_Lexus_RX450h_P6001_2024-05-24.jpg", "izah": "Arxiv fotosu: Pony.ai maşını Çində, 2024"},
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "Verne və Pony.ai (PR Newswire)", "url": "https://www.prnewswire.com/news-releases/verne-and-ponyai-enter-germany-with-plans-to-offer-autonomous-rides-in-berlin-with-uber-302974206.html"},
+    {"ad": "TNW", "url": "https://thenextweb.com/news/pony-ai-verne-uber-berlin-robotaxi-tests-2027"}
+  ]
+}

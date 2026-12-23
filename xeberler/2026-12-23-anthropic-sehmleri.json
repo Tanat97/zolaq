@@ -1,0 +1,22 @@
+{
+  "id": "anthropic-sehmleri",
+  "tarix": "2026-12-23T13:17",
+  "movzu": "Şirkətlər və startaplar",
+  "vaciblik": 5,
+  "basliq": "Anthropic səhmləri iki gündə 11 faiz ucuzlaşıb",
+  "xulase": "Bu, şirkətin birjaya çıxmasından bəri ən pis iki gündür. Səhm yenə də ilkin qiymətindən xeyli bahadır.",
+  "metn": [
+    "Anthropic-in səhmləri çərşənbə axşamı 7,2 faiz enərək 137,85 dollarda bağlanıb. Cümə günkü rekorddan bəri itki 11,1 faizə çatıb. Şirkətin bazar dəyəri təxminən 1,84 trilyon dollardır.",
+    "Eniş səhmin Nasdaq birjasının ən iri qeyri-maliyyə şirkətlərini birləşdirən Nasdaq 100 indeksinə qoşulduğu gün, 21 dekabrda başlayıb. Təhlillərdə səbəb kimi indeks alışlarından sonrakı satış, çip qanunu ətrafında narahatlıq və səhmlərin yalnız təxminən 10 faizinin sərbəst dövriyyədə olması göstərilir.",
+    "Səhm hələ də 83 dollarlıq ilkin qiymətindən təxminən 66 faiz yuxarıdır. 5 yanvarda növbəti məhdudiyyət bitir və 303 milyona qədər səhm də satıla bilər."
+  ],
+  "niye": "Süni intellekt şirkətlərinin qiyməti gözləntilərə çox bağlıdır. Bir neçə günlük xəbər belə böyük dəyişməyə səbəb ola bilir.",
+  "qeyd": "Bu mətn Anthropic-in Claude modeli ilə hazırlanıb. İnvestisiya tövsiyəsi deyil.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Anthropic_logo.svg/960px-Anthropic_logo.svg.png", "ad": "Anthropic, Public domain", "sehife": "https://commons.wikimedia.org/wiki/File:Anthropic_logo.svg", "logo": true},
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "StockAnalysis", "url": "https://stockanalysis.com/news/anthropic-worst-two-day-drop-nasdaq-100/"},
+    {"ad": "TNW", "url": "https://thenextweb.com/news/anthropic-shares-worst-two-day-drop-nasdaq-100-ai-debt-oracle-openai"},
+    {"ad": "Motley Fool", "url": "https://www.fool.com/investing/2026/12/15/anthropic-survived-its-first-big-lockup-expiration-is-the-stock-a-buy-before-the-end-of-the-year/"}
+  ]
+}

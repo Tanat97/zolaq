@@ -1,0 +1,21 @@
+{
+  "id": "nvidia-spacex-guzest",
+  "tarix": "2026-12-23T16:38",
+  "movzu": "Şirkətlər və startaplar",
+  "vaciblik": 6,
+  "basliq": "NYT: Nvidia bəzi rüblərdə SpaceX-ə qalan müştərilərin hamısından çox güzəşt edib",
+  "xulase": "Güzəşt iddiası bir adsız mənbəyə əsaslanır, məbləği göstərilmir. Nvidia güzəştlər barədə şərh verməyib.",
+  "metn": [
+    "The New York Times-ın məlumatına görə, Nvidia Elon Musk-ın SpaceX şirkətinə çip alışlarında böyük güzəştlər edib. İddia olunur ki, bəzi rüblərdə bu güzəştlər qalan müştərilərin hamısına edilənlərin cəmindən çox olub.",
+    "Qəzetə görə, SpaceX-in 2027-ci ildə təxminən 250 milyard dollarlıq çip alacağı gözlənilir. Bu, Nvidia-nın həmin il üçün proqnozlaşdırılan satışının üçdə birinə yaxındır. İyunun sonunda Nvidia-nın təxminən 21 milyard dollarlıq SpaceX səhmi də olub.",
+    "Nvidia-nın nümayəndəsi bir məqamı təkzib edib: şirkət Musk-ın onun çiplərini başqası ilə əvəzləmək cəhdlərindən narahatlıq bildirməyib. Musk və SpaceX qəzetə cavab verməyib."
+  ],
+  "niye": "Güclü çiplər hamıya çatmır. Belə iri alıcının hansı şərtlərlə çip alması digər süni intellekt şirkətlərinin imkanlarına da təsir edə bilər.",
+  "qeyd": "NYT məqaləsinin özünü aça bilmədik, məlumatı onu təkrarlayan nəşrlərdən oxuduq. İddia müstəqil təsdiqlənməyib.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Nvidia_CEO_Jensen_Huang_gestikuliert.jpg/960px-Nvidia_CEO_Jensen_Huang_gestikuliert.jpg", "ad": "Maurizio Pesce, CC BY 2.0", "sehife": "https://commons.wikimedia.org/wiki/File:Nvidia_CEO_Jensen_Huang_gestikuliert.jpg", "izah": "Arxiv fotosu: Nvidia rəhbəri Jensen Huang"},
+  "etibar": "qeyri-rəsmi",
+  "menbeler": [
+    {"ad": "TNW", "url": "https://thenextweb.com/news/nvidia-spacex-rebates-discounts-musk-huang-nyt"},
+    {"ad": "AI Weekly", "url": "https://aiweekly.co/alerts/nyt-nvidia-gave-spacex-chip-discounts-and-expedited-repairs-ahead-of-250b-2027"}
+  ]
+}

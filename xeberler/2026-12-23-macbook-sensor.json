@@ -1,0 +1,18 @@
+{
+  "id": "macbook-sensor",
+  "tarix": "2026-12-23T16:58",
+  "movzu": "Trendlər",
+  "vaciblik": 4,
+  "basliq": "İddia: Apple-ın sensor ekranlı ilk MacBook Pro-su zəif satılır",
+  "xulase": "Bu, ZDNet Korea-nın məlumatıdır, satış rəqəmi göstərilmir. OLED sensor ekran ABŞ-da qiyməti 400 dollar artırır.",
+  "metn": [
+    "ZDNet Korea-ya görə, Apple-ın sensor ekranlı ilk MacBook Pro-su satışa zəif başlayıb. OLED sensor ekran noutbuku ABŞ-da 400 dollar bahalaşdırır. Məsələn, M5 Pro çipli 14 düymlük model 2499 əvəzinə 2899 dollardır.",
+    "Eyni çiplərlə işləyən, adi mini-LED ekranlı modellər də satışda qalır, yəni alıcı sensorsuz variantı seçə bilir. TrendForce analitikləri 2027-ci ildə sensor ekranlı modeldən 1,2–1,5 milyon ədəd göndəriləcəyini proqnozlaşdırır."
+  ],
+  "niye": "Apple uzun müddət Mac-ə sensor ekran qoymurdu. Alıcıların buna əlavə pul verib-verməyəcəyi növbəti modellərə təsir edə bilər.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/MacBook_Pro_16_%28M1_Pro%2C_2021%29_-_Wikipedia.jpg/960px-MacBook_Pro_16_%28M1_Pro%2C_2021%29_-_Wikipedia.jpg", "ad": "Premeditated, CC BY-SA 4.0", "sehife": "https://commons.wikimedia.org/wiki/File:MacBook_Pro_16_(M1_Pro,_2021)_-_Wikipedia.jpg", "izah": "Arxiv fotosu: 2021-ci il MacBook Pro, sensor ekransız"},
+  "etibar": "qeyri-rəsmi",
+  "menbeler": [
+    {"ad": "MacRumors", "url": "https://www.macrumors.com/2026/12/23/touchscreen-macbook-pro-off-to-slow-start/"}
+  ]
+}

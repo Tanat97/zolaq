@@ -1,0 +1,22 @@
+{
+  "id": "cin-nadir-torpaq",
+  "tarix": "2026-12-23T12:46",
+  "movzu": "Siyasət və çiplər",
+  "vaciblik": 7,
+  "basliq": "Reuters: Çin nadir torpaq elementlərinin ixracını tam qadağan etməyi də müzakirə edir",
+  "xulase": "İki adsız mənbəyə görə, bu, ABŞ-ın çip qanununa cavab ola bilər. Qərarın verilib-verilmədiyi məlum deyil.",
+  "metn": [
+    "Reuters iki adsız mənbəyə istinadən yazır ki, Pekin ABŞ-ın çip qanununa cavab olaraq nadir torpaq elementlərinin ixracını daha da məhdudlaşdırmağı düşünür. Variantlar arasında tam qadağa da var. Agentlik qərarın qəbul edilib-edilmədiyini müəyyən edə bilməyib.",
+    "Nadir torpaq elementləri güclü maqnitlərdə və çip avadanlığında işlənən 17 metaldır. Çin onların 7-sinin ixracı üçün artıq lisenziya tələb edir. Beynəlxalq Enerji Agentliyinə görə, 2024-cü ildə maqnitlər üçün emal olunmuş nadir torpaq elementlərinin 91 faizi Çində istehsal olunub.",
+    "Çinin 2025-ci ilin oktyabrında elan etdiyi daha geniş qaydalar hazırda dayandırılıb. Bu fasilə 10 yanvarda bitir, tərəflər onu uzatmağı müzakirə edir. Çin Ticarət Nazirliyi isə açıq bildirib ki, ABŞ təkbaşına addımlarından əl çəkməsə, qəti cavab veriləcək."
+  ],
+  "niye": "Bu metallar telefondan elektromobilə qədər çox cihazda var. İxrac dayansa, təsiri yalnız ABŞ-da hiss olunmaz.",
+  "qeyd": "Əsas iddia yalnız Reuters-in adsız mənbələrinə söykənir, müstəqil təsdiqi yoxdur.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Bayan_Obo.jpg/960px-Bayan_Obo.jpg", "ad": "Squishyhippie, CC BY-SA 4.0", "sehife": "https://commons.wikimedia.org/wiki/File:Bayan_Obo.jpg", "izah": "Çindəki Bayan Obo nadir torpaq mədəni, yuxarıdan görünüş"},
+  "etibar": "qeyri-rəsmi",
+  "menbeler": [
+    {"ad": "Reuters (Yahoo Finance)", "url": "https://finance.yahoo.com/energy/articles/exclusive-china-weighs-broader-rare-083943847.html"},
+    {"ad": "Reuters (Investing.com)", "url": "https://investing.com/news/stock-market-news/exclusivechina-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-5102036"},
+    {"ad": "CNBC", "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"}
+  ]
+}

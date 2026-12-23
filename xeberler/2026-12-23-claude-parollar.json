@@ -1,0 +1,22 @@
+{
+  "id": "claude-parollar",
+  "tarix": "2026-12-23T13:13",
+  "movzu": "İstifadəçi yenilikləri",
+  "vaciblik": 7,
+  "basliq": "Claude parolunuzu yadda saxlayıb saytlara özü daxil ola bilir",
+  "xulase": "Funksiya sınaq mərhələsindədir və hələlik yalnız ABŞ-dakı ödənişli abunəçilərə tədricən açılır.",
+  "metn": [
+    "Anthropic Claude köməkçisinə girişləri saxlamaq imkanı əlavə edir. Tapşırıq sayta daxil olmağı tələb edəndə ekrana kart çıxır, orada «Save for next time» seçilir. Növbəti dəfə Claude həmin sayta sizin yerinizə daxil ola bilir.",
+    "Funksiya ABŞ-da Pro, Max və Ultra abunəçiləri üçündür. Veb versiyada, Mac-də və iPhone-da işləyir, Android, Windows və Chrome versiyalarında hələ yoxdur. Saxlanmış girişlər Settings > Capabilities > Saved logins bölməsindədir. Bəzi saytlarda bu seçim ümumiyyətlə görünməyə bilər.",
+    "Standart rejimdə hər girişi passkey ilə, yəni cihazın öz təsdiqi ilə icazələndirmək lazımdır. «Always allow» seçilsə, Claude həmin sayta adətən soruşmadan girir, amma bəzi hallarda, məsələn, yeni cihazda yenə təsdiq istəyə bilər. Saxlanmış parolun müddəti 90 gündən sonra bitir, sonra onu yeniləmək lazımdır.",
+    "Bir incəlik var: saxlanmış girişi silmək Claude-u saytdan çıxarmır. Bulud brauzeri son istifadədən sonra 7 günədək hesabda qala bilər."
+  ],
+  "niye": "Süni intellektə parol etibar etmək işi asanlaşdırır, amma riski də artırır. Bank və əsas e-poçt kimi vacib hesablarda ehtiyatlı olmağa dəyər.",
+  "qeyd": "Bu mətn Anthropic-in Claude modeli ilə hazırlanıb. Təhlükəsizlik haqqında məlumat şirkətin öz açıqlamasıdır.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Claude_AI_logo.svg/960px-Claude_AI_logo.svg.png", "ad": "Anthropic, Public domain", "sehife": "https://commons.wikimedia.org/wiki/File:Claude_AI_logo.svg", "logo": true},
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "Claude dəstək səhifəsi", "url": "https://support.claude.com/en/articles/19073289-save-logins-so-claude-can-sign-in-for-you"},
+    {"ad": "Android Authority", "url": "https://www.androidauthority.com/claude-saved-logins-feature-3749521/"}
+  ]
+}

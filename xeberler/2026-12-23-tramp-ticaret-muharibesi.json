@@ -1,0 +1,24 @@
+{
+  "id": "tramp-ticaret-muharibesi",
+  "tarix": "2026-12-23T13:57",
+  "movzu": "Siyasət və çiplər",
+  "vaciblik": 8,
+  "basliq": "Trump: çip qanunu böyük ticarət müharibəsinə səbəb ola bilər",
+  "xulase": "Prezident Çinə yalnız ən güclü çiplərin satışını məhdudlaşdırmaq istəyir. Qərar üçün gözlənilən son tarix 2 yanvardır.",
+  "metn": [
+    "ABŞ prezidenti Donald Trump Konqresin keçirdiyi çip qanununa münasibətini sərtləşdirib. O, The Wall Street Journal-a yazıb ki, sənəd çox güman ki, genişmiqyaslı ticarət müharibəsinə, hətta daha pis nəticələrə gətirib çıxaracaq.",
+    "Trump-ın fikrincə, yalnız Nvidia-nın Blackwell çipləri və gələcəkdə çıxacaq ən güclü modellər qorunmalıdır, qalanlarını isə Çinə satmaq olar. Prezident çip bazarının çökdüyünü də iddia edib. Avropa Komissiyası isə qanuna görə təəssüfləndiyini bildirib.",
+    "CNBC-nin hesablamasına görə, prezidentin bazar günləri sayılmadan 10 gün vaxtı var, yəni son tarix 2 yanvar 2027-ci il gözlənilir. Semafor yazır ki, Trump sənədi aldığını dediyi üçün susmaqla onu dayandıra bilməz: veto qoymasa, qanun qüvvəyə minəcək."
+  ],
+  "niye": "Prezidentin qərarı Çinin hansı süni intellekt çiplərini ala biləcəyini müəyyən edəcək. Pekinin cavabı isə elektronikanın qiymətinə və tədarükünə də təsir edə bilər.",
+  "qeyd": "Trump-ın sözləri WSJ-yə göndərdiyi mesajdandır, biz onları CNBC və Reuters vasitəsilə oxumuşuq. İmzalanmayan qanunun taleyi mübahisəlidir: CNBC 22 dekabrda yazmışdı ki, Konqres tətildə olduğu üçün prezident onu rəsmi veto olmadan da dayandıra bilər.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/P20251117DT-0460_President_Donald_Trump_speaks_with_members_of_the_White_House_Task_Force_on_the_2026_FIFA_World_Cup.jpg/960px-P20251117DT-0460_President_Donald_Trump_speaks_with_members_of_the_White_House_Task_Force_on_the_2026_FIFA_World_Cup.jpg", "ad": "The White House, Public domain", "sehife": "https://commons.wikimedia.org/wiki/File:P20251117DT-0460_President_Donald_Trump_speaks_with_members_of_the_White_House_Task_Force_on_the_2026_FIFA_World_Cup.jpg", "izah": "Arxiv fotosu: Trump Oval kabinetdə, noyabr 2025"},
+  "etibar": "tək mənbə",
+  "menbeler": [
+    {"ad": "CNBC", "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"},
+    {"ad": "Korea Times (Reuters)", "url": "https://www.koreatimes.co.kr/world/20261223/trump-says-us-should-only-curb-sales-of-top-ai-chips-to-china"},
+    {"ad": "Semafor", "url": "https://www.semafor.com/article/12/22/2026/fears-grow-trump-may-veto-export-control-bills"},
+    {"ad": "CNBC (son tarix)", "url": "https://www.cnbc.com/2026/12/23/briefing-room-nvidia-credit-trump-chip-bill.html"},
+    {"ad": "CNBC (22 dekabr)", "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"}
+  ]
+}
