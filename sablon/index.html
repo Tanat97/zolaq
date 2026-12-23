@@ -80,7 +80,7 @@ footer h2{font-size:24px}footer p{margin:0 0 12px;max-width:68ch;font-size:15px}
 <footer id="haqqinda"><div class="wrap"><h2>Necə işləyirik</h2><div>
 <p>Xəbərləri süni intellekt agentləri gündə dörd dəfə dünya mediasından tapır, mənbələri tutuşdurur və azərbaycanca yenidən yazır. Bu, sözbəsöz tərcümə deyil: faktlar mənbədən, cümlələr bizdəndir. Hazır xəbərlər vacibliyinə görə növbəyə düzülür və bərabər fasilələrlə çıxır.</p>
 <p>«İki mənbə» ən azı iki ayrı nəşri, «rəsmi mənbə» şirkətin öz açıqlamasını, «tək mənbə» isə hələ bir nəşrdə gördüyümüz xəbəri bildirir. «Qeyri-rəsmi» nişanı trendlər, sızmalar və şayiələr üçündür: onları ayrıca yoxlamırıq, ona görə ehtiyatla oxuyun.</p>
-<p>Şəkillər açıq lisenziyalı fotolar, video kadrları və öz illüstrasiyalarımızdır. Fotolar mövzunu təsvir edir, hadisənin özünü göstərməyə bilər. Saatlar Bakı vaxtı ilə mənbənin dərc saatıdır. Buradakı heç nə investisiya tövsiyəsi deyil.</p>
+<p>Şəkillər açıq lisenziyalı fotolar və video kadrlarıdır. Fotolar mövzunu təsvir edir, hadisənin özünü göstərməyə bilər. Saatlar Bakı vaxtı ilə mənbənin dərc saatıdır. Buradakı heç nə investisiya tövsiyəsi deyil.</p>
 </div></div></footer>
 <script>/*XEBERLER*/</script>
 <script>
@@ -89,7 +89,7 @@ const $=i=>document.getElementById(i),HAMI=window.XEBERLER||[];let X=[];
 const R={"Süni intellekt":"ai","Siyasət və çiplər":"chip","İnvestorlar və müsahibələr":"inv","Şirkətlər və startaplar":"co","İstifadəçi yenilikləri":"use","Trendlər":"trend"};
 const AY="yanvar fevral mart aprel may iyun iyul avqust sentyabr oktyabr noyabr dekabr".split(" ");
 const e=s=>String(s??"").replace(/[&<>"']/g,c=>"&#"+c.charCodeAt()+";");
-const url=u=>/^https:\/\//.test(u)?e(u):"#lent",host=u=>{try{return new URL(u).hostname.replace(/^www\./,"")}catch{return""}};
+const url=u=>/^(https:\/\/|sekiller\/[a-z0-9-]+\.jpg$)/.test(u)?e(u):"#lent",host=u=>{try{return new URL(u).hostname.replace(/^www\./,"")}catch{return""}};
 const vaxt=t=>{const[y,m,d]=t.slice(0,10).split("-").map(Number);return d+" "+AY[m-1]+(t.length>10?", "+t.slice(11,16):"")};
 const acar=x=>x.tarix.length>10?x.tarix:x.tarix+"T00",mv=x=>R[x.movzu]||"ai",c=x=>`--c:var(--${mv(x)})`;
 const kicik=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ı/g,"i").replace(/ə/g,"e");
@@ -124,7 +124,7 @@ const lent=()=>{
  $("kohne").hidden=arxiv||!!q||!X.some(x=>x.tarix<hedd())};
 const yazi=x=>{const v=x.video&&yt(x.video.url);
  $("yaziv").style.cssText=c(x);
- $("yazi").innerHTML=`<a class="geri" href="#lent">Bütün xəbərlər</a><div class="m"><b>${e(x.movzu)}</b><span>${vaxt(x.tarix)}</span><span>${e(x.etibar)}</span></div><h1 tabindex="-1">${e(x.basliq)}</h1><p class="lid">${e(x.xulase)}</p>${sekil(x,true)}<p class="kredit">${x.sekil?`Foto: <a href="${url(x.sekil.sehife)}" target="_blank" rel="noopener">${e(x.sekil.ad)}</a>`:v?"Kadr: YouTube, "+e(x.video.ad):"İllüstrasiya: Zolaq"}</p>${x.metn.map(p=>`<p>${e(p)}</p>`).join("")}${x.video?`<a class="video" href="${url(x.video.url)}" target="_blank" rel="noopener"><svg viewBox="0 0 76 56" aria-hidden="true"><rect width="76" height="56" rx="14" style="fill:var(--c)"/><path d="M31 17v22l18-11z" fill="#2d2540"/></svg><div><b>${e(x.video.ad)}</b><span>Videoya bax, ${e(host(x.video.url))}</span></div></a>`:""}<div class="niye"><h2>Niyə vacibdir</h2><p>${e(x.niye)}</p></div>${x.qeyd?`<p class="qeyd">${e(x.qeyd)}</p>`:""}${x.menbeler?.length?`<div class="menbe"><h2>${x.etibar==="qeyri-rəsmi"?"Harada gördük":"Mənbələr"}</h2><ul>${x.menbeler.map(m=>`<li><a href="${url(m.url)}" target="_blank" rel="noopener">${e(m.ad)} <span>${e(host(m.url))}</span></a></li>`).join("")}</ul></div>`:""}`;
+ $("yazi").innerHTML=`<a class="geri" href="#lent">Bütün xəbərlər</a><div class="m"><b>${e(x.movzu)}</b><span>${vaxt(x.tarix)}</span><span>${e(x.etibar)}</span></div><h1 tabindex="-1">${e(x.basliq)}</h1><p class="lid">${e(x.xulase)}</p>${sekil(x,true)}<p class="kredit">${x.sekil?`${x.sekil.izah?e(x.sekil.izah)+". ":""}Foto: ${x.sekil.sehife?`<a href="${url(x.sekil.sehife)}" target="_blank" rel="noopener">${e(x.sekil.ad)}</a>`:e(x.sekil.ad)}`:v?"Kadr: YouTube, "+e(x.video.ad):"İllüstrasiya: Zolaq"}</p>${x.metn.map(p=>`<p>${e(p)}</p>`).join("")}${x.video?`<a class="video" href="${url(x.video.url)}" target="_blank" rel="noopener"><svg viewBox="0 0 76 56" aria-hidden="true"><rect width="76" height="56" rx="14" style="fill:var(--c)"/><path d="M31 17v22l18-11z" fill="#2d2540"/></svg><div><b>${e(x.video.ad)}</b><span>Videoya bax, ${e(host(x.video.url))}</span></div></a>`:""}<div class="niye"><h2>Niyə vacibdir</h2><p>${e(x.niye)}</p></div>${x.qeyd?`<p class="qeyd">${e(x.qeyd)}</p>`:""}${x.menbeler?.length?`<div class="menbe"><h2>${x.etibar==="qeyri-rəsmi"?"Harada gördük":"Mənbələr"}</h2><ul>${x.menbeler.map(m=>`<li><a href="${url(m.url)}" target="_blank" rel="noopener">${e(m.ad)} <span>${e(host(m.url))}</span></a></li>`).join("")}</ul></div>`:""}`;
  const D=X.filter(n=>n!==x).reverse(),O=[...D.filter(n=>n.movzu===x.movzu),...D.filter(n=>n.movzu!==x.movzu)].slice(0,3);
  $("oxsar").innerHTML=`<h2>Digər xəbərlər</h2><div class="tor">${O.map(n=>kart(n)).join("")}</div>`};
 let yer=0,evvel=null;

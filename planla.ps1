@@ -19,6 +19,7 @@ foreach ($f in Get-ChildItem (Join-Path $PSScriptRoot 'xeberler') -Filter *.json
   $raw = [IO.File]::ReadAllText($f.FullName, $utf8)
   $x = $raw | ConvertFrom-Json
   if ($x.cixis -and [string]::CompareOrdinal($x.cixis, $nowText) -le 0) { continue }   # already out
+  if ($x.sabit) { continue }   # release time was set by hand in the admin panel
   $v = 5; if ($null -ne $x.vaciblik) { $v = [int]$x.vaciblik }
   $queue += [pscustomobject]@{ File = $f.FullName; Raw = $raw; Id = $x.id; V = $v; Date = [string]$x.tarix }
 }

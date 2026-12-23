@@ -23,7 +23,7 @@ Fayl: `xeberler/<yyyy-MM-dd>-<id>.json`, UTF-8. Nümunə üçün mövcud fayllar
 - `niye`: niyə vacib olduğu, 1–2 cümlə. Fakt yox, izahdır
 - `qeyd`: istəyə bağlı. Ziddiyyət, yoxlanmamış rəqəm. Anthropic haqqında xəbərdə mütləq yaz ki, mətn Anthropic-in Claude modeli ilə hazırlanıb
 - `vaciblik`: 1–10 tam ədəd (dırnaqsız). 9–10: milyonlarla adama və ya bütün sahəyə təsir edən hadisə, təcili təhlükəsizlik xəbəri. 7–8: böyük şirkət və ya qanun xəbəri, geniş istifadəçi yeniliyi. 4–6: maraqlı yenilik, müsahibə, maliyyə. 1–3: əyləncəli trend, şayiə. Hamısına yüksək bal vermə, sıralama buna görə qurulur
-- `sekil` (istəyə bağlı): `{"url", "ad", "sehife"}`. Özün yazma və URL uydurma: onu dərcdən əvvəl `/xeber` axını `sekil.ps1` ilə əlavə edir
+- `sekil` (YouTube videosu yoxdursa, məcburi): `{"url", "ad", "sehife"}`. Özün yazma və URL uydurma: onu dərcdən əvvəl `/xeber` axını `sekil.ps1` ilə əlavə edir
 - `cixis` yazma: çıxış vaxtını skript özü qoyur
 - `etibar`: iki mənbə | rəsmi mənbə | tək mənbə | qeyri-rəsmi (trend, sızma, viral)
 - `menbeler`: `[{"ad","url"}]`, birinci əsas mənbədir. Yalnız oxunmuş səhifələr. `qeyri-rəsmi` xəbərdə bu sahə boş qala bilər, amma xəbəri harada gördüyümüz bilinirsə, yaz

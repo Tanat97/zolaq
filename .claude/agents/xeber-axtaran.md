@@ -18,7 +18,7 @@ Xəbər iki növ olur:
 - **Qeyri-rəsmi:** trend, viral, sızma, şayiə. Əlavə mənbə axtarma, harada gördüyünü yaz, kifayətdir. Adi insanın şəxsi həyatı və ya kimisə günahlandıran sübutsuz iddia isə heç vaxt götürülmür.
 
 İş qaydası:
-1. `xeberler/` qovluğundakı fayl adlarına və son günlərin fayllarına bax. Artıq yazılmış hadisəni təklif etmə, yalnız ciddi davamı varsa təklif et və bunu qeyd et.
+1. `xeberler/` qovluğundakı fayl adlarına və son günlərin fayllarına bax. `silinenler.json` faylına da bax: oradakı xəbərləri admin silib, onları bir daha təklif etmə. Artıq yazılmış hadisəni təklif etmə, yalnız ciddi davamı varsa təklif et və bunu qeyd et.
 2. Hər mövzu üçün tarixi göstərərək ingiliscə axtarış et. İnvestor müsahibələri üçün ayrıca axtar (interview, podcast, fund manager, venture capital).
 3. Aqreqator və bülletenlərdən yalnız ipucu kimi istifadə et. Hər namizəd üçün orijinalı tap: şirkətin öz açıqlaması və ya Reuters, AP, Bloomberg, CNBC, TechCrunch, The Verge, Financial Times, WSJ kimi nəşr.
 4. Hər namizəd üçün video axtar (tercihen rəsmi YouTube kanalı). Linki yalnız səhifədə və ya axtarış nəticəsində real görmüsənsə yaz, heç vaxt təxmin etmə. Video yoxdursa, boş burax.

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'self';style-src 'unsafe-inline';img-src 'self' blob: data: https://*.wikimedia.org https://i.ytimg.com;connect-src https://api.github.com https://commons.wikimedia.org;base-uri 'none';form-action 'none'">
+<title>Zolaq admin</title>
+<style>
+:root{color-scheme:light;--ink:#2d2540;--soft:#645b78;--line:#e0d9ea;--hero:#e9e0f8;--red:#a3203c}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;color:var(--ink);background:#fff;font:16px/1.5 Inter,"Segoe UI",sans-serif}
+h1,h2{line-height:1.2;margin:0;font-weight:600}h1{font-size:26px}h2{font-size:18px}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+header{background:var(--hero)}
+.w{max-width:1080px;margin:auto;padding:14px max(3vw,16px)}
+header .w{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between}
+.d{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border:0;border-radius:22px;background:#f1ecf8;cursor:pointer;text-decoration:none;color:inherit}
+.d.esas{background:var(--ink);color:#fff}.d.sil{background:#fde8ec;color:var(--red)}.d:disabled{opacity:.5;cursor:default}
+.sira{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+input,select,textarea{width:100%;min-height:44px;padding:9px 12px;border:1px solid #a99fbb;border-radius:10px;background:#fff}
+textarea{resize:vertical}input[type=checkbox]{width:20px;min-height:20px;height:20px;flex:none}
+label{display:block;font-weight:500;font-size:15px}label>input,label>select,label>textarea{margin-top:5px;font-weight:400;font-size:16px}
+label small,.ip{display:block;color:var(--soft);font-weight:400;font-size:14px}
+#mesaj{position:sticky;top:0;z-index:2;background:#e2f4ea}#mesaj.xeta{background:#fde8ec;color:var(--red)}#mesaj .w{white-space:pre-line}
+#giris{max-width:620px}#giris ol{padding-left:22px}#giris li{margin-bottom:8px}#giris form{display:grid;gap:14px}
+.yad{display:flex;gap:10px;align-items:center}
+.suz{display:grid;grid-template-columns:1fr 220px;gap:10px;margin-bottom:8px}
+#siyahi{list-style:none;margin:0;padding:0}
+#siyahi li{display:grid;grid-template-columns:104px 1fr auto;gap:16px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+#siyahi img,.bosk{width:104px;height:60px;object-fit:cover;border-radius:8px;background:var(--hero);display:block}
+#siyahi b{display:block;font-weight:600;line-height:1.3}#siyahi span{font-size:14px;color:var(--soft)}
+#forma{display:grid;gap:20px}
+.iki{display:grid;grid-template-columns:1fr 1fr;gap:16px}.uc{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+fieldset{border:1px solid var(--line);border-radius:14px;padding:16px;margin:0;display:grid;gap:12px}legend{font-weight:600;padding:0 6px}
+.mn{display:grid;grid-template-columns:1fr 2fr auto;gap:10px}
+#sk{display:block;max-width:100%;width:420px;aspect-ratio:16/9;object-fit:cover;border-radius:10px;background:var(--hero)}
+#tapilan{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+#tapilan button{padding:0;border:0;background:none;cursor:pointer;text-align:left;font-size:12px;color:var(--soft);overflow-wrap:anywhere}
+#tapilan img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;display:block;margin-bottom:4px}
+.son{position:sticky;bottom:0;background:#fff;border-top:1px solid var(--line);padding:12px 0;display:flex;flex-wrap:wrap;gap:10px}
+.son .sil{margin-left:auto}
+@media(max-width:640px){.iki,.uc,.suz,.mn{grid-template-columns:1fr}#siyahi li{grid-template-columns:80px 1fr}#siyahi img,.bosk{width:80px;height:50px}#siyahi li .d{grid-column:2;justify-self:start}}
+</style>
+</head>
+<body>
+<header><div class="w"><h1>Zolaq admin</h1><div class="sira"><a class="d" href="./" target="_blank" rel="noopener">Sayta bax</a><button class="d" id="cix" type="button" hidden>Çıxış</button></div></div></header>
+<div id="mesaj" role="status" hidden><div class="w"></div></div>
+<main class="w">
+<section id="giris">
+<h2>Daxil ol</h2>
+<p>Panel dəyişiklikləri GitHub-a yazır. Bunun üçün yalnız bu sayta aid bir açar (token) lazımdır.</p>
+<ol>
+<li><a href="https://github.com/settings/personal-access-tokens/new?name=Zolaq+admin&description=Zolaq+admin+paneli&target_name=Tanat97&expires_in=90&contents=write" target="_blank" rel="noopener">GitHub-da açar yarat</a> (Tanat97 hesabı ilə).</li>
+<li>«Repository access» hissəsində «Only select repositories» seçin və yalnız <b>zolaq</b> reposunu göstərin.</li>
+<li>«Permissions» hissəsində «Contents: Read and write» olduğuna baxın, başqa icazə verməyin.</li>
+<li>Yaranan açarı kopyalayıb bura yapışdırın.</li>
+</ol>
+<form id="gf"><label>Açar<input id="acar" type="password" autocomplete="off" spellcheck="false" required></label>
+<label class="yad"><input id="yadda" type="checkbox"> Bu cihazda yadda saxla (yalnız öz cihazınızda)</label>
+<button class="d esas">Daxil ol</button></form>
+<p class="ip">Açar yalnız bu brauzerdə qalır və yalnız GitHub-a göndərilir. Onu heç kimlə paylaşmayın.</p>
+</section>
+<section id="lentv" hidden>
+<div class="sira" style="justify-content:space-between;margin-bottom:14px"><h2 id="say"></h2><button class="d esas" id="yeni" type="button">Yeni xəbər</button></div>
+<div class="suz"><input id="axtar" type="search" placeholder="Başlıqda axtar" aria-label="Başlıqda axtar"><select id="veziyyet" aria-label="Vəziyyət"><option value="">Hamısı</option><option value="n">Növbədə olanlar</option><option value="y">Saytda olanlar</option></select></div>
+<ul id="siyahi"></ul>
+</section>
+<form id="forma" hidden novalidate>
+<h2 id="fb"></h2>
+<label>Başlıq<input id="basliq" maxlength="160"></label>
+<label>Qısa məzmun<textarea id="xulase" rows="2"></textarea></label>
+<label>Tam mətn<small>Abzasların arasında bir boş sətir qoyun, ən azı iki abzas.</small><textarea id="metn" rows="12"></textarea></label>
+<label>Niyə vacibdir<textarea id="niye" rows="2"></textarea></label>
+<label>Qeyd (istəyə bağlı)<input id="qeyd"></label>
+<div class="uc">
+<label>Mövzu<select id="movzu"></select></label>
+<label>Etibar<select id="etibar"></select></label>
+<label>Vaciblik (1–10)<input id="vaciblik" type="number" min="1" max="10"></label>
+</div>
+<div class="iki">
+<label>Xəbərin tarixi<small>Bakı vaxtı</small><input id="tarix" type="date"></label>
+<label>Saatı<small>Bilinmirsə, boş saxlayın</small><input id="saat" type="time"></label>
+</div>
+<fieldset><legend>Saytda çıxma vaxtı</legend>
+<label>Nə vaxt çıxsın<select id="nece"></select></label>
+<label id="cixv" hidden>Tarix və saat (Bakı vaxtı)<input id="cixis" type="datetime-local"></label>
+</fieldset>
+<fieldset><legend>Şəkil</legend>
+<img id="sk" alt="Seçilmiş şəkil" hidden>
+<span class="ip" id="skq"></span>
+<label>Kompüterdən və ya telefondan yüklə<input id="fayl" type="file" accept="image/*"></label>
+<label>Şəklin izahı (istəyə bağlı)<input id="skiz" placeholder="Fotoda nə göstərilir"></label>
+<label>Fotonun müəllifi və ya mənbəyi<input id="skad" placeholder="Məsələn: Zolaq"></label>
+<div class="sira" style="flex-wrap:nowrap"><input id="cs" type="search" placeholder="Pulsuz foto axtar, ingiliscə: Satya Nadella" aria-label="Pulsuz foto axtar"><button class="d" id="cb" type="button">Axtar</button></div>
+<div id="tapilan"></div>
+<button class="d" id="sksil" type="button" style="justify-self:start">Şəkli çıxar</button>
+</fieldset>
+<fieldset><legend>Video (istəyə bağlı)</legend><div class="iki"><label>Videonun adı<input id="vad"></label><label>Link<input id="vurl" type="url" placeholder="https://"></label></div><span class="ip">YouTube linki olsa, ayrıca şəkil seçmədikdə videonun kadrı göstərilir.</span></fieldset>
+<fieldset><legend>Mənbələr</legend><div id="menbe" style="display:grid;gap:10px"></div><button class="d" id="mart" type="button" style="justify-self:start">Mənbə əlavə et</button></fieldset>
+<div class="son"><button class="d esas" id="yaz">Yayımla</button><button class="d" id="legv" type="button">Ləğv et</button><button class="d sil" id="sil" type="button">Xəbəri sil</button></div>
+</form>
+</main>
+<script src="admin.js"></script>
+</body>
+</html>
