@@ -97,6 +97,7 @@ const menbe = (m = {}) => {
 const sekilGoster = () => {
   const u = yuk ? yuk.goster : sekil?.url || kadr({ video: { url: $("vurl").value.trim() } });
   $("sk").hidden = !u; if (u) $("sk").src = u; else $("sk").removeAttribute("src");
+  $("sk").style.objectFit = !yuk && sekil?.logo ? "contain" : "";
   $("skq").textContent = yuk || sekil ? "Seçilmiş şəkil" : u ? "Videonun kadrı göstəriləcək" : "Şəkil seçilməyib. Şəkilsiz xəbər yayımlanmır.";
   $("sksil").hidden = !(yuk || sekil);
 };
@@ -171,23 +172,37 @@ $("fayl").onchange = async () => {
   } catch { $("fayl").value = ""; mesaj("Bu şəkil açılmadı. JPG, PNG və ya WebP seçin.", true); }
 };
 const temiz = s => el("div", { textContent: new DOMParser().parseFromString(s || "", "text/html").body.textContent }).textContent.replace(/\s+/g, " ").trim();
+const al = async (u, p) => { try { const r = await fetch(u + "?" + new URLSearchParams(p)); return r.ok ? await r.json() : null; } catch { return null; } };
+const COM = "https://commons.wikimedia.org/w/api.php", WD = "https://www.wikidata.org/w/api.php";
+const commons = p => al(COM, { action: "query", format: "json", origin: "*", ...p, prop: "imageinfo", iiprop: "url|size|extmetadata", iiurlwidth: 960 });
+const enli = (w, h) => w >= 900 && w / h >= 1.15 && w / h <= 2.6;
+const fayl = (s, logo, ad) => {
+  const i = s.imageinfo?.[0], l = temiz(i?.extmetadata?.LicenseShortName?.value);
+  if (!i || !/^(CC BY|CC0|Public domain|PDM)/.test(l) || /NC|ND/.test(l) || (logo ? i.width < 200 : !enli(i.width, i.height))) return null;
+  return { t: ad || s.title.replace(/^File:/, ""), s: { url: i.thumburl.replace(/\?.*$/, ""), ad: `${temiz(i.extmetadata.Artist?.value).slice(0, 60) || "Wikimedia Commons"}, ${l}`, sehife: i.descriptionurl, ...(logo ? { logo: true } : {}) } };
+};
+// rəsmi loqo (P154) və əsas foto (P18)
+const wikidata = async q => {
+  const E = (await al(WD, { action: "wbsearchentities", format: "json", origin: "*", language: "en", limit: 6, search: q }))?.search || []; if (!E.length) return [];
+  const c = (await al(WD, { action: "wbgetentities", format: "json", origin: "*", props: "claims", ids: E.map(x => x.id).join("|") }))?.entities || {}, F = [];
+  for (const x of E) for (const p of ["P154", "P18"]) { const L = (c[x.id]?.claims?.[p] || []).filter(k => k.rank !== "deprecated" && k.mainsnak.datavalue), k = L.find(k => k.rank === "preferred") || L.at(-1); if (k) F.push({ n: "File:" + k.mainsnak.datavalue.value.replace(/_/g, " "), logo: p === "P154", ad: (p === "P154" ? "Loqo: " : "") + x.label + (x.description ? ", " + x.description : "") }); }
+  if (!F.length) return [];
+  const P = Object.values((await commons({ titles: F.map(x => x.n).join("|") }))?.query?.pages || {});
+  return F.map(x => { const s = P.find(s => s.title === x.n); return s && fayl(s, x.logo, x.ad); });
+};
+const openverse = async q => ((await al("https://api.openverse.org/v1/images/", { q, license: "by,by-sa,cc0,pdm", page_size: 20, mature: false }))?.results || []).filter(p => /^https:\/\/live\.staticflickr\.com\//.test(p.url) && enli(p.width, p.height)).map(p => ({ t: p.title || q, s: { url: p.url, ad: `${(p.creator || "Flickr").slice(0, 60)}, ${p.license === "cc0" ? "CC0" : p.license === "pdm" ? "Public domain" : "CC " + p.license.toUpperCase() + " " + p.license_version}`, sehife: p.foreign_landing_url } }));
+const kateqoriya = async q => Object.values((await commons({ generator: "categorymembers", gcmtype: "file", gcmlimit: 40, gcmsort: "timestamp", gcmdir: "desc", gcmtitle: "Category:" + q }))?.query?.pages || {}).map(s => fayl(s));
+const axtaris = async q => Object.values((await commons({ generator: "search", gsrnamespace: 6, gsrlimit: 30, gsrsearch: q + " filetype:bitmap" }))?.query?.pages || {}).sort((a, b) => a.index - b.index).map(s => fayl(s));
 $("cb").onclick = () => is($("cb"), async () => {
   const q = $("cs").value.trim(); if (!q) return; mesaj("");
-  const sor = async g => (await fetch("https://commons.wikimedia.org/w/api.php?" + new URLSearchParams({ action: "query", format: "json", origin: "*", ...g, prop: "imageinfo", iiprop: "url|size|extmetadata", iiurlwidth: 960 }))).json();
-  let j; try {
-    j = await sor({ generator: "search", gsrnamespace: 6, gsrlimit: 30, gsrsearch: q + " filetype:bitmap" });
-    // mətn axtarışı məşğul olanda eyni adlı kateqoriyaya baxır
-    if (j.error) j = await sor({ generator: "categorymembers", gcmtype: "file", gcmlimit: 40, gcmsort: "timestamp", gcmdir: "desc", gcmtitle: "Category:" + q });
-  } catch { throw new Error("Foto axtarışı cavab vermədi. Bir az sonra yenidən cəhd edin."); }
-  if (j.error) throw new Error("Foto axtarışı hazırda məşğuldur. Bir az sonra yenidən cəhd edin.");
-  const L = Object.values(j.query?.pages || {}).sort((a, b) => (a.index || 0) - (b.index || 0)).filter(s => { const i = s.imageinfo?.[0], l = temiz(i?.extmetadata?.LicenseShortName?.value); return i && /^(CC BY|CC0|Public domain|PDM)/.test(l) && !/NC|ND/.test(l) && i.width >= 900 && i.width / i.height >= 1.15 && i.width / i.height <= 2.6; }).slice(0, 12);
-  $("tapilan").replaceChildren(...L.map(s => {
-    const i = s.imageinfo[0], ad = `${temiz(i.extmetadata.Artist?.value).slice(0, 60) || "Wikimedia Commons"}, ${temiz(i.extmetadata.LicenseShortName.value)}`, u = i.thumburl.replace(/\?.*$/, "");
-    const b = el("button", { type: "button" }, el("img", { src: u, alt: "", loading: "lazy" }), s.title.replace(/^File:/, ""));
-    b.onclick = () => { yuk = null; $("fayl").value = ""; sekil = { url: u, ad, sehife: i.descriptionurl }; $("skad").value = ad; $("skiz").value = ""; sekilGoster(); $("sk").scrollIntoView({ block: "center" }); };
+  const G = new Set(), L = (await Promise.all([wikidata(q), kateqoriya(q), openverse(q), axtaris(q)])).flatMap(l => l.filter(Boolean).slice(0, 8)).filter(x => !G.has(x.s.sehife) && G.add(x.s.sehife));
+  $("tapilan").replaceChildren(...L.map(x => {
+    const g = el("img", { src: x.s.url, alt: "", loading: "lazy" }), b = el("button", { type: "button" }, g, x.t);
+    if (x.s.logo) g.style.cssText = "object-fit:contain;padding:10px;background:#f4f1f8";
+    b.onclick = () => { yuk = null; $("fayl").value = ""; sekil = { ...x.s }; $("skad").value = x.s.ad; $("skiz").value = ""; sekilGoster(); $("sk").scrollIntoView({ block: "center" }); };
     return b;
   }));
-  if (!L.length) mesaj("Uyğun pulsuz foto tapılmadı. Başqa söz yoxlayın və ya öz şəklinizi yükləyin.", true);
+  if (!L.length) mesaj("Uyğun pulsuz foto tapılmadı. Başqa ad yoxlayın və ya öz şəklinizi yükləyin.", true);
 });
 $("cs").onkeydown = e => { if (e.key === "Enter") { e.preventDefault(); $("cb").click(); } };
 $("forma").onsubmit = e => { e.preventDefault(); is($("yaz"), async () => { const d = yig(); await gonder(d); siyahi(); goster("lent"); mesaj("Yadda saxlandı. Sayt bir-iki dəqiqəyə yenilənəcək."); }); };

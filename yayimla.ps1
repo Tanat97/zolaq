@@ -51,7 +51,7 @@ foreach ($f in Get-ChildItem (Join-Path $root 'xeberler') -Filter *.json | Sort-
     if ([string]$x.sekil.url -match "^sekiller/[a-z0-9-]+\.jpg$") {   # uploaded in the admin panel
       if (-not (Test-Path (Join-Path $root ("docs\" + $x.sekil.url.Replace("/", "\"))))) { $errors += "${n}: image file docs/$($x.sekil.url) is missing" }
     } else { foreach ($k in "url", "sehife") { $v = $null
-      if (-not [Uri]::TryCreate([string]$x.sekil.$k, "Absolute", [ref]$v) -or $v.Scheme -ne "https" -or $v.Host -notlike "*.wikimedia.org") { $errors += "${n}: sekil.$k must be an https wikimedia.org address (use sekil.ps1)" } } }
+      if (-not [Uri]::TryCreate([string]$x.sekil.$k, "Absolute", [ref]$v) -or $v.Scheme -ne "https" -or $v.Host -notmatch "(^|\.)(wikimedia\.org|staticflickr\.com|flickr\.com)$") { $errors += "${n}: sekil.$k must be an https Wikimedia or Flickr address (use sekil.ps1)" } } }
     if (-not $x.sekil.ad) { $errors += "${n}: sekil needs 'ad' (author and licence)" }
   }
   elseif ([string]$x.video.url -notmatch "^https://((www\.|m\.)?youtube\.com/(watch\?v=|live/)|youtu\.be/)[\w-]{11}") { $errors += "${n}: no image. Add sekil (sekil.ps1) or a YouTube video; an article without an image is never published" }
