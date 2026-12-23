@@ -14,7 +14,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,"Segoe 
 h1,h2,h3{font-family:"Inter Tight",Inter,"Segoe UI",sans-serif;font-weight:600;line-height:1.15;letter-spacing:-.012em;margin:0;text-wrap:pretty}
 a{color:inherit}button,input{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:6px}
-.wrap{max-width:1240px;margin:auto;padding-inline:max(4vw,16px)}
+.wrap{max-width:1240px;margin:auto;padding-inline:clamp(16px,4vw,32px)}
 header{background:var(--hero)}
 .ust{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:18px 12px}
 .logo{display:flex;align-items:center;gap:10px;min-height:44px;font:600 28px/1 "Inter Tight",Inter,sans-serif;text-decoration:none}
@@ -41,7 +41,8 @@ nav button:focus-visible{outline-offset:-3px}
 .kart:hover h3{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px}
 .bas{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:0 34px;align-items:center;padding-bottom:36px;border-bottom:1px solid var(--line)}
 .bas h3{font-size:clamp(26px,3vw,38px);line-height:1.12}
-.bas p{margin:14px 0 0;font-size:17px;color:#463d59}
+.bas .gx{margin:0;font-weight:600;font-size:15px;color:var(--ink)}
+.bas p:not(.gx){margin:14px 0 0;font-size:17px;color:#463d59}
 .kohne{display:block;min-height:48px;margin:44px auto 0;padding:0 26px;border:0;border-radius:24px;background:var(--hero);cursor:pointer;font-weight:500}
 .bos{grid-column:1/-1;padding:40px 0;color:var(--soft)}
 article{max-width:800px;margin:auto;padding:14px max(4vw,16px) 20px;font-size:18px;line-height:1.65}
@@ -111,7 +112,7 @@ const yt=u=>{const m=/(?:youtube\.com\/(?:watch\?v=|live\/)|youtu\.be\/)([\w-]{1
 const sekil=(x,boyuk)=>{const v=x.video&&yt(x.video.url),s=x.sekil?x.sekil.url:v?`https://i.ytimg.com/vi/${v}/hqdefault.jpg`:"";
  return`<span class="sekil" data-m="${mv(x)}">${s?`<img src="${url(s)}" alt="" ${boyuk?"":'loading="lazy"'} referrerpolicy="no-referrer">`:ill(mv(x))}${x.video&&!boyuk?'<span class="oyna"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M2 1l14 8-14 8z" fill="#2d2540"/></svg></span>':""}</span>`};
 document.addEventListener("error",v=>{const p=v.target.parentElement;if(v.target.tagName==="IMG"&&p?.dataset.m)v.target.outerHTML=ill(p.dataset.m)},true);
-const kart=(x,bas)=>`<a class="kart${bas?" bas":""}" href="#${e(x.id)}" style="${c(x)}">${sekil(x,bas&&!x.video)}<div><div class="m"><b>${e(x.movzu)}</b><span>${vaxt(cx(x))}</span>${x.cixis>baki(36e5)?"<em>Yeni</em>":""}${x.etibar==="qeyri-rəsmi"?"<span>qeyri-rəsmi</span>":""}</div><h3>${e(x.basliq)}</h3>${bas?`<p>${e(x.xulase)}</p>`:""}</div></a>`;
+const kart=(x,bas)=>`<a class="kart${bas?" bas":""}" href="#${e(x.id)}" style="${c(x)}">${sekil(x,bas&&!x.video)}<div>${bas?`<p class="gx">${cx(x).slice(0,10)===baki().slice(0,10)?"Günün əsas xəbəri":vaxt(cx(x).slice(0,10))+": günün əsas xəbəri"}</p>`:""}<div class="m"><b>${e(x.movzu)}</b><span>${vaxt(cx(x))}</span>${x.cixis>baki(36e5)?"<em>Yeni</em>":""}${x.etibar==="qeyri-rəsmi"?"<span>qeyri-rəsmi</span>":""}</div><h3>${e(x.basliq)}</h3>${bas?`<p>${e(x.xulase)}</p>`:""}</div></a>`;
 let arxiv=false,movzu="",vid=false,tez=true,q="";
 const hedd=()=>new Date(Date.parse(cx(X[X.length-1]).slice(0,10)+"T00:00Z")-3*864e5).toISOString().slice(0,10);
 $("nav").innerHTML=["",...Object.keys(R)].map(m=>`<button type="button" data-n="${e(m)}">${m?e(m):"Bütün xəbərlər"}</button>`).join("")+'<button type="button" id="vid">Videolar</button>';
@@ -120,8 +121,11 @@ const lent=()=>{
  $("vid").setAttribute("aria-pressed",vid);
  $("sira").textContent=tez?"Əvvəl yenilər":"Əvvəl köhnələr";
  let L=X.filter(x=>(arxiv||q||cx(x)>=hedd())&&(!movzu||x.movzu===movzu)&&(!vid||x.video)&&(!q||kicik([x.basliq,x.xulase,...x.metn].join(" ")).includes(q)));
- if(tez)L=L.reverse();
- $("lent").innerHTML=L.map((x,i)=>kart(x,!i&&!q)).join("")||'<p class="bos">Bu axtarışa uyğun xəbər yoxdur. Başqa söz və ya mövzu seçin.</p>';
+ // böyük kart: siyahıdakı son günün ən vacib xəbəri, bal bərabərdirsə, ən təzəsi
+ const son=L.length&&cx(L[L.length-1]).slice(0,10),bal=x=>x.vaciblik||5;
+ const esas=q||!L.length?null:L.filter(x=>cx(x).slice(0,10)===son).reduce((a,b)=>bal(b)>=bal(a)?b:a);
+ L=L.filter(x=>x!==esas);if(tez)L.reverse();
+ $("lent").innerHTML=((esas?kart(esas,true):"")+L.map(x=>kart(x)).join(""))||'<p class="bos">Bu axtarışa uyğun xəbər yoxdur. Başqa söz və ya mövzu seçin.</p>';
  $("kohne").hidden=arxiv||!!q||!X.some(x=>cx(x)<hedd())};
 const yazi=x=>{const v=x.video&&yt(x.video.url);
  $("yaziv").style.cssText=c(x);

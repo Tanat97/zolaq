@@ -14,7 +14,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,"Segoe 
 h1,h2,h3{font-family:"Inter Tight",Inter,"Segoe UI",sans-serif;font-weight:600;line-height:1.15;letter-spacing:-.012em;margin:0;text-wrap:pretty}
 a{color:inherit}button,input{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:6px}
-.wrap{max-width:1240px;margin:auto;padding-inline:max(4vw,16px)}
+.wrap{max-width:1240px;margin:auto;padding-inline:clamp(16px,4vw,32px)}
 header{background:var(--hero)}
 .ust{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:18px 12px}
 .logo{display:flex;align-items:center;gap:10px;min-height:44px;font:600 28px/1 "Inter Tight",Inter,sans-serif;text-decoration:none}
@@ -41,7 +41,8 @@ nav button:focus-visible{outline-offset:-3px}
 .kart:hover h3{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px}
 .bas{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:0 34px;align-items:center;padding-bottom:36px;border-bottom:1px solid var(--line)}
 .bas h3{font-size:clamp(26px,3vw,38px);line-height:1.12}
-.bas p{margin:14px 0 0;font-size:17px;color:#463d59}
+.bas .gx{margin:0;font-weight:600;font-size:15px;color:var(--ink)}
+.bas p:not(.gx){margin:14px 0 0;font-size:17px;color:#463d59}
 .kohne{display:block;min-height:48px;margin:44px auto 0;padding:0 26px;border:0;border-radius:24px;background:var(--hero);cursor:pointer;font-weight:500}
 .bos{grid-column:1/-1;padding:40px 0;color:var(--soft)}
 article{max-width:800px;margin:auto;padding:14px max(4vw,16px) 20px;font-size:18px;line-height:1.65}
@@ -1121,6 +1122,7 @@ footer h2{font-size:24px}footer p{margin:0 0 12px;max-width:68ch;font-size:15px}
     "Şirkətlər üçün də yenilik var: dot köməkçisi hamının razılığı ilə görüşü kompüterin səsindən yazıya alır, sonda qeydlər və tapşırıq siyahısı hazırlayır. Bu hissə yalnız Business və Enterprise planlarında, macOS tətbiqindədir."
   ],
   "niye": "Köməkçi ayrıca pəncərədən çıxıb gündəlik işlədiyiniz sənədlərin içinə keçir.",
+  "vaciblik": 5,
   "cixis": "2026-12-23T09:00",
   "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/OpenAI_logo_with_magnifying_glass_%2852916339167%29.jpg/960px-OpenAI_logo_with_magnifying_glass_%2852916339167%29.jpg", "ad": "Jernej Furman from Slovenia, CC BY 2.0", "sehife": "https://commons.wikimedia.org/wiki/File:OpenAI_logo_with_magnifying_glass_(52916339167).jpg"},
   "etibar": "iki mənbə",
@@ -1141,6 +1143,7 @@ footer h2{font-size:24px}footer p{margin:0 0 12px;max-width:68ch;font-size:15px}
     "Köməkçinin bir hissəsi maşının özündə işləyir, buna görə internet zəif olanda da bəzi əmrləri yerinə yetirir."
   ],
   "niye": "Maşınla əzbərlənmiş əmrlərlə yox, adi dillə danışmaq mərhələsi başlayır.",
+  "vaciblik": 4,
   "cixis": "2026-12-23T09:00",
   "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Cadillac_Lyriq%2C_Auto_2024%2C_Zurich_%28PANA0503%29.jpg/960px-Cadillac_Lyriq%2C_Auto_2024%2C_Zurich_%28PANA0503%29.jpg", "ad": "Matti Blume, CC BY-SA 4.0", "sehife": "https://commons.wikimedia.org/wiki/File:Cadillac_Lyriq,_Auto_2024,_Zurich_(PANA0503).jpg"},
   "etibar": "iki mənbə",
@@ -1160,6 +1163,7 @@ footer h2{font-size:24px}footer p{margin:0 0 12px;max-width:68ch;font-size:15px}
     "TechCrunch-ın yazdığına görə, Friend-in təxminən 5 min istifadəçisi var, onlardan yalnız bir neçə yüzünün kulonu var. Şirkət yüksək qiyməti süni intellektin işlədilmə xərcinin böyük olması ilə əlaqələndirir."
   ],
   "niye": "Süni intellekt agentinin xərcini göstərən nadir nümunədir: şirkət rəhbərinin sözlərinə görə, bir aktiv istifadəçi ayda 500–900 dollara başa gəlir.",
+  "vaciblik": 4,
   "cixis": "2026-12-23T09:00",
   "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Hanging_cut-glass_crystal_pendants_and_colourful_decanters%2C_Museu_do_Vidro%2C_Marinha_Grande%2C_Portugal_julesvernex2.jpg/960px-Hanging_cut-glass_crystal_pendants_and_colourful_decanters%2C_Museu_do_Vidro%2C_Marinha_Grande%2C_Portugal_julesvernex2.jpg", "ad": "Jules Verne Times Two, CC BY-SA 4.0", "sehife": "https://commons.wikimedia.org/wiki/File:Hanging_cut-glass_crystal_pendants_and_colourful_decanters,_Museu_do_Vidro,_Marinha_Grande,_Portugal_julesvernex2.jpg", "izah": "Adi kulonlar. Friend cihazının açıq lisenziyalı fotosu yoxdur"},
   "etibar": "tək mənbə",
@@ -1179,6 +1183,7 @@ footer h2{font-size:24px}footer p{margin:0 0 12px;max-width:68ch;font-size:15px}
     "Qanun ABŞ administrasiyasının Çinə qabaqcıl çip ixracına icazə vermək səlahiyyətini məhdudlaşdırır, qaçaqmalçılığa qarşı tədbirləri gücləndirir və Konqresə daha çox nəzarət imkanı verir."
   ],
   "niye": "Konqresdəki yekdil dəstəyə baxmayaraq, qanunun taleyi hələ açıqdır. Çip bazarı üçün növbəti günlər həlledici olacaq.",
+  "vaciblik": 7,
   "cixis": "2026-12-23T09:00",
   "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/President_Donald_J_Trump_hosts_a_luncheon_on_Super_Intelligence%2C_September_29%2C_2026_%28P20260929JB-0311%29.jpg/960px-President_Donald_J_Trump_hosts_a_luncheon_on_Super_Intelligence%2C_September_29%2C_2026_%28P20260929JB-0311%29.jpg", "ad": "The White House, Public domain", "sehife": "https://commons.wikimedia.org/wiki/File:President_Donald_J_Trump_hosts_a_luncheon_on_Super_Intelligence,_September_29,_2026_(P20260929JB-0311).jpg"},
   "etibar": "iki mənbə",
@@ -1198,6 +1203,7 @@ footer h2{font-size:24px}footer p{margin:0 0 12px;max-width:68ch;font-size:15px}
     "Funksiya beta mərhələsindədir: ABŞ, ingilis dili, 18 yaşdan yuxarı istifadəçilər və Android 17 ilə işləyən flaqman telefonlar. Standart olaraq sönülüdür, Gemini-nin Connectors bölməsindən yandırılır."
   ],
   "niye": "Rahatlıqdır, amma köməkçiyə bütün şəxsi yazışmalarınızı oxumaq icazəsi vermək deməkdir.",
+  "vaciblik": 5,
   "cixis": "2026-12-23T09:00",
   "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Pixel_9_%26_Pixel_9_Pro_Hands-On_Impressions_%28ShoAndTech%29_%282160p_24fps_VP9_LQ-160kbit_Opus%29-00.02.27.600.png/960px-Pixel_9_%26_Pixel_9_Pro_Hands-On_Impressions_%28ShoAndTech%29_%282160p_24fps_VP9_LQ-160kbit_Opus%29-00.02.27.600.png", "ad": "ShoAndTech, CC BY 3.0", "sehife": "https://commons.wikimedia.org/wiki/File:Pixel_9_%26_Pixel_9_Pro_Hands-On_Impressions_(ShoAndTech)_(2160p_24fps_VP9_LQ-160kbit_Opus)-00.02.27.600.png"},
   "etibar": "iki mənbə",
@@ -1217,6 +1223,7 @@ footer h2{font-size:24px}footer p{margin:0 0 12px;max-width:68ch;font-size:15px}
     "Mac istifadəçiləri üçün oxşar əyləncə də var: Snowy adlı pulsuz tətbiq pəncərələrə qar yağdırır və onlara sviter geyindirir."
   ],
   "niye": "İlin sonunda ciddi xəbərlərin arasında kiçik təbəssüm də lazımdır.",
+  "vaciblik": 2,
   "cixis": "2026-12-23T09:00",
   "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Take_me_to_the_fair_where_the_lifeless_singers_will_let_you_ride_up_beside_them_sometimes_%282079061303%29.jpg/960px-Take_me_to_the_fair_where_the_lifeless_singers_will_let_you_ride_up_beside_them_sometimes_%282079061303%29.jpg", "ad": "Mayr, CC BY 2.0", "sehife": "https://commons.wikimedia.org/wiki/File:Take_me_to_the_fair_where_the_lifeless_singers_will_let_you_ride_up_beside_them_sometimes_(2079061303).jpg"},
   "etibar": "qeyri-rəsmi",
@@ -1285,6 +1292,7 @@ footer h2{font-size:24px}footer p{margin:0 0 12px;max-width:68ch;font-size:15px}
   ],
   "niye": "Nvidia-dan pul alan şirkətlərin bir hissəsi həm də onun müştərisidir. Bu axın zəifləsə, bütün zəncir hiss edəcək.",
   "qeyd": "70 milyard rəqəmi CNBC-nin hesablamasıdır. İkinci mənbə 58 milyard dollarlıq səhm alışını təsdiqləyir.",
+  "vaciblik": 8,
   "cixis": "2026-12-23T09:00",
   "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/NVIDIA_Headquarters.jpg/960px-NVIDIA_Headquarters.jpg", "ad": "Coolcaesar, CC BY-SA 4.0", "sehife": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"},
   "etibar": "iki mənbə",
@@ -1367,6 +1375,7 @@ footer h2{font-size:24px}footer p{margin:0 0 12px;max-width:68ch;font-size:15px}
   ],
   "niye": "Azərbaycanda ən çox işlədilən yazışma tətbiqlərindən birində gündəlik vərdişləri dəyişə biləcək yeniliklərdir.",
   "qeyd": "Hamı üçün nə vaxt açılacağı bilinmir, WhatsApp rəsmi elan verməyib.",
+  "vaciblik": 6,
   "cixis": "2026-12-23T09:00",
   "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Whatsapp_chatting_outdoor_20180808.jpg/960px-Whatsapp_chatting_outdoor_20180808.jpg", "ad": "Santeri Viinamäki, CC BY-SA 4.0", "sehife": "https://commons.wikimedia.org/wiki/File:Whatsapp_chatting_outdoor_20180808.jpg"},
   "etibar": "qeyri-rəsmi",
@@ -1404,7 +1413,7 @@ const yt=u=>{const m=/(?:youtube\.com\/(?:watch\?v=|live\/)|youtu\.be\/)([\w-]{1
 const sekil=(x,boyuk)=>{const v=x.video&&yt(x.video.url),s=x.sekil?x.sekil.url:v?`https://i.ytimg.com/vi/${v}/hqdefault.jpg`:"";
  return`<span class="sekil" data-m="${mv(x)}">${s?`<img src="${url(s)}" alt="" ${boyuk?"":'loading="lazy"'} referrerpolicy="no-referrer">`:ill(mv(x))}${x.video&&!boyuk?'<span class="oyna"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M2 1l14 8-14 8z" fill="#2d2540"/></svg></span>':""}</span>`};
 document.addEventListener("error",v=>{const p=v.target.parentElement;if(v.target.tagName==="IMG"&&p?.dataset.m)v.target.outerHTML=ill(p.dataset.m)},true);
-const kart=(x,bas)=>`<a class="kart${bas?" bas":""}" href="#${e(x.id)}" style="${c(x)}">${sekil(x,bas&&!x.video)}<div><div class="m"><b>${e(x.movzu)}</b><span>${vaxt(cx(x))}</span>${x.cixis>baki(36e5)?"<em>Yeni</em>":""}${x.etibar==="qeyri-rəsmi"?"<span>qeyri-rəsmi</span>":""}</div><h3>${e(x.basliq)}</h3>${bas?`<p>${e(x.xulase)}</p>`:""}</div></a>`;
+const kart=(x,bas)=>`<a class="kart${bas?" bas":""}" href="#${e(x.id)}" style="${c(x)}">${sekil(x,bas&&!x.video)}<div>${bas?`<p class="gx">${cx(x).slice(0,10)===baki().slice(0,10)?"Günün əsas xəbəri":vaxt(cx(x).slice(0,10))+": günün əsas xəbəri"}</p>`:""}<div class="m"><b>${e(x.movzu)}</b><span>${vaxt(cx(x))}</span>${x.cixis>baki(36e5)?"<em>Yeni</em>":""}${x.etibar==="qeyri-rəsmi"?"<span>qeyri-rəsmi</span>":""}</div><h3>${e(x.basliq)}</h3>${bas?`<p>${e(x.xulase)}</p>`:""}</div></a>`;
 let arxiv=false,movzu="",vid=false,tez=true,q="";
 const hedd=()=>new Date(Date.parse(cx(X[X.length-1]).slice(0,10)+"T00:00Z")-3*864e5).toISOString().slice(0,10);
 $("nav").innerHTML=["",...Object.keys(R)].map(m=>`<button type="button" data-n="${e(m)}">${m?e(m):"Bütün xəbərlər"}</button>`).join("")+'<button type="button" id="vid">Videolar</button>';
@@ -1413,8 +1422,11 @@ const lent=()=>{
  $("vid").setAttribute("aria-pressed",vid);
  $("sira").textContent=tez?"Əvvəl yenilər":"Əvvəl köhnələr";
  let L=X.filter(x=>(arxiv||q||cx(x)>=hedd())&&(!movzu||x.movzu===movzu)&&(!vid||x.video)&&(!q||kicik([x.basliq,x.xulase,...x.metn].join(" ")).includes(q)));
- if(tez)L=L.reverse();
- $("lent").innerHTML=L.map((x,i)=>kart(x,!i&&!q)).join("")||'<p class="bos">Bu axtarışa uyğun xəbər yoxdur. Başqa söz və ya mövzu seçin.</p>';
+ // böyük kart: siyahıdakı son günün ən vacib xəbəri, bal bərabərdirsə, ən təzəsi
+ const son=L.length&&cx(L[L.length-1]).slice(0,10),bal=x=>x.vaciblik||5;
+ const esas=q||!L.length?null:L.filter(x=>cx(x).slice(0,10)===son).reduce((a,b)=>bal(b)>=bal(a)?b:a);
+ L=L.filter(x=>x!==esas);if(tez)L.reverse();
+ $("lent").innerHTML=((esas?kart(esas,true):"")+L.map(x=>kart(x)).join(""))||'<p class="bos">Bu axtarışa uyğun xəbər yoxdur. Başqa söz və ya mövzu seçin.</p>';
  $("kohne").hidden=arxiv||!!q||!X.some(x=>cx(x)<hedd())};
 const yazi=x=>{const v=x.video&&yt(x.video.url);
  $("yaziv").style.cssText=c(x);
