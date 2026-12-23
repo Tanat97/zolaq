@@ -25,7 +25,7 @@ nav::-webkit-scrollbar{display:none}
 nav button{flex:none;min-height:48px;padding:0;border:0;border-bottom:4px solid transparent;background:none;cursor:pointer;font-weight:500;font-size:15px;white-space:nowrap}
 nav button:hover{border-color:#bfaee6}nav button[aria-pressed=true]{border-color:var(--ink);font-weight:600}
 nav button:focus-visible{outline-offset:-3px}
-.alt{display:flex;flex-wrap:wrap;gap:6px 20px;justify-content:space-between;align-items:center;padding-block:14px;font-size:14px;color:var(--soft)}
+.alt{display:flex;flex-wrap:wrap;gap:6px 20px;justify-content:flex-end;align-items:center;padding-block:14px;font-size:14px;color:var(--soft)}
 .alt button{min-height:44px;padding:0;border:0;background:none;text-decoration:underline;text-underline-offset:3px;cursor:pointer;font-size:14px}
 .tor{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 26px}
 .kart{display:flex;flex-direction:column;text-decoration:none}
@@ -75,11 +75,11 @@ footer h2{font-size:24px}footer p{margin:0 0 12px;max-width:68ch;font-size:15px}
 <nav id="nav" aria-label="Mövzular"></nav>
 </div></header>
 <main>
-<div id="lentv" class="wrap"><div class="alt"><span id="novbe"></span><button type="button" id="sira"></button></div><div class="tor" id="lent"></div><button type="button" class="kohne" id="kohne" hidden>Daha köhnə xəbərləri göstər</button></div>
+<div id="lentv" class="wrap"><div class="alt"><button type="button" id="sira"></button></div><div class="tor" id="lent"></div><button type="button" class="kohne" id="kohne" hidden>Daha köhnə xəbərləri göstər</button></div>
 <div id="yaziv" hidden><article id="yazi"></article><section class="wrap oxsar" id="oxsar"></section></div>
 </main>
 <footer id="haqqinda"><div class="wrap"><h2>Necə işləyirik</h2><div>
-<p>Xəbərləri süni intellekt agentləri gündə dörd dəfə dünya mediasından tapır, mənbələri tutuşdurur və azərbaycanca yenidən yazır. Bu, sözbəsöz tərcümə deyil: faktlar mənbədən, cümlələr bizdəndir. Hazır xəbərlər vacibliyinə görə növbəyə düzülür və bərabər fasilələrlə çıxır.</p>
+<p>Xəbərləri süni intellekt agentləri gündə dörd dəfə dünya mediasından tapır, mənbələri tutuşdurur və azərbaycanca yenidən yazır. Bu, sözbəsöz tərcümə deyil: faktlar mənbədən, cümlələr bizdəndir.</p>
 <p>«İki mənbə» ən azı iki ayrı nəşri, «rəsmi mənbə» şirkətin öz açıqlamasını, «tək mənbə» isə hələ bir nəşrdə gördüyümüz xəbəri bildirir. «Qeyri-rəsmi» nişanı trendlər, sızmalar və şayiələr üçündür: onları ayrıca yoxlamırıq, ona görə ehtiyatla oxuyun.</p>
 <p>Şəkillər açıq lisenziyalı fotolar və video kadrlarıdır. Fotolar mövzunu təsvir edir, hadisənin özünü göstərməyə bilər. Saatlar Bakı vaxtı ilə xəbərin saytımızda çıxdığı vaxtdır, mənbənin tarixi xəbərin içində yazılır. Buradakı heç nə investisiya tövsiyəsi deyil.</p>
 </div></div></footer>
@@ -1442,8 +1442,6 @@ const yol=()=>{const h=location.hash.slice(1),x=X.find(n=>n.id===h);
  evvel=x||false};
 const sehife=()=>{if(location.hash.slice(1)&&location.hash!=="#lent")location.hash="lent"};
 const yenile=()=>{const Y=HAMI.filter(x=>!x.cixis||x.cixis<=baki()),d=Y.length!==X.length;X=Y;
- const g=HAMI.filter(x=>x.cixis>baki()).sort((a,b)=>a.cixis<b.cixis?-1:1);
- $("novbe").textContent=g.length?`Növbəti xəbər: ${g[0].cixis.slice(11)}. Növbədə ${g.length} xəbər var.`:"Yeni xəbərlər gündə dörd dəfə hazırlanır.";
  if(d)lent()};
 $("nav").addEventListener("click",v=>{const b=v.target.closest("button");if(!b)return;if(b.id==="vid"){vid=true;movzu=""}else{vid=false;movzu=b.dataset.n}yer=0;lent();sehife()});
 $("sira").addEventListener("click",()=>{tez=!tez;lent()});
