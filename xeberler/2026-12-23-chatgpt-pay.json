@@ -1,0 +1,22 @@
+{
+  "id": "chatgpt-pay",
+  "tarix": "2026-12-23T22:26",
+  "movzu": "Süni intellekt",
+  "vaciblik": 6,
+  "basliq": "ChatGPT-yə veb ziyarətlər artıb, amma çatbotlar arasında payı 63,8 faizə düşüb",
+  "xulase": "OneLittleWeb-in araşdırmasına görə, ChatGPT yenə birincidir. Gemini və Claude isə daha sürətlə böyüyür.",
+  "metn": [
+    "OneLittleWeb 6054 süni intellekt alətinin veb ziyarətlərini müqayisə edib. ChatGPT 2025-ci ilin noyabrından 2026-cı ilin oktyabrınadək 51,55 milyard ziyarətlə birinci olub. Bu, əvvəlki 12 aydan 36,9 faiz çoxdur.",
+    "Rəqiblər daha sürətlə böyüyüb. Gemini 353,4 faiz artımla 11,68 milyard ziyarətə çatıb və dördüncü yerdən ikinciyə qalxıb. Claude-un ziyarətləri 508 faiz artıb, 7,09 milyard olub, sıralamada isə onunculuqdan dördüncülüyə yüksəlib.",
+    "Nəticədə ChatGPT-nin süni intellekt çatbotlarına edilən veb ziyarətlərdəki payı 77 faizdən 63,8 faizə enib. Yəni ChatGPT-yə ziyarətlər azalmayıb, sadəcə çatbotlara ümumi ziyarətlər daha sürətlə, 65,3 faiz artıb.",
+    "Araşdırma yalnız saytlara girişləri sayır. Mobil tətbiqlərdən istifadə və unikal istifadəçilərin sayı bu rəqəmlərə daxil deyil."
+  ],
+  "niye": "Lider böyüməyə davam edir, amma insanlar artıq başqa çatbotlara da daha çox baxır. Rəqabət istifadəçiyə daha geniş seçim verir.",
+  "qeyd": "Rəqəmlər yalnız veb ziyarətlərdir, tətbiqləri və unikal istifadəçiləri göstərmir. Bu mətn Anthropic-in Claude modeli ilə hazırlanıb.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/ChatGPT.png/960px-ChatGPT.png", "ad": "Nið ricsað, CC BY-SA 4.0", "sehife": "https://commons.wikimedia.org/wiki/File:ChatGPT.png", "izah": "Arxiv görüntüsü: ChatGPT-nin əvvəlki görünüşü"},
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "OneLittleWeb", "url": "https://onelittleweb.com/data-studies/ai-tools-ranking-index/"},
+    {"ad": "Android Authority", "url": "https://www.androidauthority.com/chatgpt-gemini-claude-web-traffic-share-3749805/"}
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "starlink-ukrayna",
+  "tarix": "2026-12-23T21:56",
+  "movzu": "Siyasət və çiplər",
+  "vaciblik": 8,
+  "basliq": "SpaceX: Ukraynada Starlink dronlarda geniş miqyasda icazəsiz işlədilib",
+  "xulase": "Şirkət deyir ki, dronlarda əsasən mağazadan alınmış Starlink Mini-lərdən istifadə olunub. Ukrayna prezidentinin müşaviri Musk-ın oxşar iddiasını əvvəllər rədd edib.",
+  "metn": [
+    "SpaceX bəyan edib ki, Ukraynada peyk interneti Starlink-in dronlarda geniş miqyasda icazəsiz istifadəsini aşkarlayıb. Şirkətin dediyinə görə, söhbət çox vaxt hərbi terminallardan yox, adi mağazadan alınan yığcam Starlink Mini-dən gedir və SpaceX buna heç vaxt razılıq verməyib.",
+    "Oktyabrda şirkət Starlink-in işlədiyi sürəti saatda 80 mil, yəni təxminən 129 kilometrlə məhdudlaşdırıb. İcazəsiz istifadənin geniş olduğunu isə, dediyinə görə, bundan sonra aşkarlayıb. SpaceX-in sözlərinə görə, hədd Ukraynanın Rusiyanın nəzarətində olan ərazilərində qalır, digər ərazilərdə isə götürülüb.",
+    "CNBC-yə görə, Ukraynanın səfirliyi deyib ki, sürət məhdudlaşdırılmazdan əvvəl Starlink-dən sui-istifadə barədə ona xəbərdarlıq edilməyib. Reuters yazır ki, prezidentin müşaviri Elon Musk-ın hücum dronları barədə əvvəlki iddiasını rədd edib və bunu «fiziki cəhətdən mümkünsüz» adlandırıb. SpaceX-in dediklərinin müstəqil təsdiqinə rast gəlmədik.",
+    "Məsələ ABŞ Konqresinə də çatıb: SpaceX hər iki palataya məlumat verdiyini bildirir. Konqresmen Sam Liccardo araşdırmalar bitənədək şirkətə federal vəsaiti dayandırmağı nəzərdə tutan qanun layihəsi təqdim edib. Layihə qəbul olunmayıb."
+  ],
+  "niye": "Müharibədə rabitənin necə işləyəcəyinə özəl şirkət qərar verəndə bu, həm cəbhəyə, həm də siyasətə təsir edir. Mübahisə göstərir ki, belə asılılıq dövlətlər üçün nə qədər həssas məsələdir.",
+  "qeyd": "SpaceX-in iddiasının müstəqil təsdiqinə rast gəlmədik. Məhdudiyyətin harada götürüldüyü barədə məlumatlar fərqlidir: Reuters bunu daha dar, yalnız «Ukraine Group Service Plan» xətləri üçün yazır, Ukrayna diplomatı isə CNBC-yə görə, məhdudiyyətlərin qüvvədə qaldığını deyir.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Starlink_Logo_2024.svg/960px-Starlink_Logo_2024.svg.png", "ad": "Starlink Services, LLC, Public domain", "sehife": "https://commons.wikimedia.org/wiki/File:Starlink_Logo_2024.svg", "logo": true},
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "CNBC", "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html"},
+    {"ad": "Reuters (TimesLIVE)", "url": "https://www.timeslive.co.za/news/world/2026-12-23-spacex-says-starlink-was-extensively-used-by-unauthorized-drones-in-ukraine/"},
+    {"ad": "UPI (Yahoo)", "url": "https://www.yahoo.com/news/us/articles/spacex-starlink-slowed-down-because-193758796.html"}
+  ]
+}

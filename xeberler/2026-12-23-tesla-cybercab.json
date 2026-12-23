@@ -1,0 +1,23 @@
+{
+  "id": "tesla-cybercab",
+  "tarix": "2026-12-23T23:27",
+  "movzu": "Şirkətlər və startaplar",
+  "vaciblik": 8,
+  "basliq": "Tesla sükansız Cybercab-ı ilk dəfə şəxsi alıcıya verib",
+  "xulase": "İkiyerlik maşın 29 990 dollardır, üstəlik ayda 299 dollar abunə haqqı var. Yalnız Tesla-nın robotaksi xidmətinin işlədiyi zonalarda sürür.",
+  "metn": [
+    "Tesla ilk Cybercab-ı Ostində şəxsi alıcıya təhvil verib. Maşının sahibi Matt Holm-dur, TechCrunch-a görə, o, Tesla Owners Club of Austin-in təsisçisidir. Cybercab ikiyerlikdir, nə sükanı var, nə də pedalı.",
+    "Qiyməti 29 990 dollardır, üstəlik hər ay 299 dollar abunə ödənilir. Electrek yazır ki, abunə olmasa, maşın sürmür. İstənilən yerə getmək də olmur: Cybercab yalnız Tesla robotaksilərinin işlədiyi zonalarda, o cümlədən Ostin, Dallas və Mayamidə hərəkət edir.",
+    "Tesla-nın dediyinə görə, maşın alıcının evinə özü gedib. Electrek isə qeyd edir ki, yolda müşayiət maşınının və ya uzaqdan operatorun olub-olmadığı açıqlanmayıb. Küçədən həyətə maşını Holm özü, ekrandakı virtual coystiklə salıb.",
+    "ABŞ-ın yol təhlükəsizliyi qurumu NHTSA maşının təhlükəsizlik standartlarına uyğunluğunun necə sertifikatlaşdırıldığını araşdırır. Nəticə hələ məlum deyil."
+  ],
+  "niye": "Sükansız maşında sürücü sistemi əvəz edə bilmir, ona görə bütün məsuliyyət texnologiyanın üstünə düşür. Alıcı üçün isə bu, həm də işləməsi abunədən və xidmət zonasından asılı olan maşın deməkdir.",
+  "qeyd": "Maşının evə tam müstəqil getməsi Tesla-nın iddiasıdır. Müşayiət və ya uzaqdan nəzarət olub-olmadığı açıqlanmayıb.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Tesla_Cybercab_on_Interstate_280_near_Palo_Alto_dllu.jpg/960px-Tesla_Cybercab_on_Interstate_280_near_Palo_Alto_dllu.jpg", "ad": "Daniel Lu ( User:dllu ), CC BY-SA 4.0", "sehife": "https://commons.wikimedia.org/wiki/File:Tesla_Cybercab_on_Interstate_280_near_Palo_Alto_dllu.jpg", "izah": "Arxiv fotosu: başqa bir Cybercab Kaliforniyada yolda"},
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "TechCrunch", "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"},
+    {"ad": "Electrek", "url": "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/"},
+    {"ad": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/article/tesla-delivers-first-cybercab-to-private-individual-180521479.html"}
+  ]
+}

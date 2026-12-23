@@ -1,0 +1,22 @@
+{
+  "id": "palo-alto-terra",
+  "tarix": "2026-12-23T22:12",
+  "movzu": "Şirkətlər və startaplar",
+  "vaciblik": 5,
+  "basliq": "Palo Alto Networks süni intellektlə zəif yer axtaran Terra Security-ni almaq istəyir",
+  "xulase": "Kibertəhlükəsizlik şirkəti alış niyyətini elan edib, amma məbləği açıqlamayıb. Calcalist təxminən 550 milyon dollar yazır.",
+  "metn": [
+    "Kibertəhlükəsizlik şirkəti Palo Alto Networks Terra Security startapını almaq niyyətini elan edib. Sövdələşmə hələ tamamlanmayıb, şirkət onun 2027 maliyyə ilinin üçüncü rübündə bağlanacağını gözləyir.",
+    "Şirkətin təsvirinə görə, Terra-nın süni intellekt agentləri, yəni tapşırığı özü addım-addım icra edən proqramlar, sistemi əsl hücumçu kimi sınayır və zəif yerləri üzə çıxarır. Riskli addımlara insan nəzarət edə bilir. Texnologiya Palo Alto Networks-ün Cortex platformasına qoşulacaq.",
+    "Alışın məbləği rəsmən açıqlanmayıb. Calcalist-in məlumatına görə, söhbət təxminən 550 milyon dollardan gedir. Nəşr yazır ki, Terra-nı 2024-cü ildə Shahar Peled və Gal Malachi qurub, startap indiyədək 38 milyon dollar investisiya cəlb edib."
+  ],
+  "niye": "Hücumçular da süni intellektdən istifadə etdikcə zəif yeri onlardan əvvəl tapmaq vacibləşir. İri şirkətlər bu bacarığı sıfırdan qurmaqdansa, hazır komanda almağı seçə bilər.",
+  "qeyd": "550 milyon dollar Calcalist-in məlumatıdır, Palo Alto Networks məbləği açıqlamayıb.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Palo_Alto_Networks_Headquarters_South_Side_2018.jpg/960px-Palo_Alto_Networks_Headquarters_South_Side_2018.jpg", "ad": "Namaste jinx, CC BY-SA 4.0", "sehife": "https://commons.wikimedia.org/wiki/File:Palo_Alto_Networks_Headquarters_South_Side_2018.jpg", "izah": "Arxiv fotosu: Palo Alto Networks-ün baş ofisi, 2018"},
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "Palo Alto Networks", "url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-terra-security--bringing-agentic-offensive-security-to-defenders"},
+    {"ad": "TechCrunch", "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"},
+    {"ad": "Calcalist", "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6"}
+  ]
+}

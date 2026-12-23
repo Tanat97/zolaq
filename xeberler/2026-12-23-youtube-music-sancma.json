@@ -1,0 +1,20 @@
+{
+  "id": "youtube-music-sancma",
+  "tarix": "2026-12-23T22:08",
+  "movzu": "İstifadəçi yenilikləri",
+  "vaciblik": 5,
+  "basliq": "YouTube Music-də albom və pleylisti kitabxananın yuxarısına sancmaq olur",
+  "xulase": "9to5Google yazır ki, tətbiqə sancma funksiyası və tam ekran albom şəkli gəlir. Yenilik Android və iOS-da mərhələlərlə açılır.",
+  "metn": [
+    "YouTube Music-də sevdiyin albomu, ifaçını, pleylisti və ya podkastı kitabxananın lap yuxarısında saxlaya bilərsən. Bunun üçün üç nöqtə menyusunu açıb aşağıdakı «Pin to Library» seçiminə toxunmaq lazımdır.",
+    "Mahnı oxunan ekran da dəyişir: albomun şəkli kənarlara qədər açılır, ekrana toxunanda əvvəlki görünüş qayıdır. 9to5Google müəllifinin ehtimalına görə, tam ekran şəkil yalnız Premium abunəçilərə açıq ola bilər.",
+    "9to5Google-a görə, dəyişikliklər Android və iOS-da tətbiqin 9.51 versiyası ilə yayılır. Google onu öz serverindən mərhələlərlə açır, ona görə tətbiqi yeniləsən də, funksiya dərhal çıxmaya bilər."
+  ],
+  "niye": "Kitabxana böyüdükcə hər gün dinlədiyini tapmaq çətinləşir. Sancma bu axtarışı aradan qaldırır.",
+  "qeyd": "Məlumat 9to5Google-a əsaslanır, məqalədə Google-un rəsmi elanına istinad yoxdur. Premium məhdudiyyəti müəllifin ehtimalıdır.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/YouTube_Music_2024.svg/960px-YouTube_Music_2024.svg.png", "ad": "Google, Inc., Public domain", "sehife": "https://commons.wikimedia.org/wiki/File:YouTube_Music_2024.svg", "logo": true},
+  "etibar": "tək mənbə",
+  "menbeler": [
+    {"ad": "9to5Google", "url": "https://9to5google.com/2026/12/23/youtube-music-fullscreen-art-library-pins/"}
+  ]
+}

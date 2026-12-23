@@ -1,0 +1,19 @@
+{
+  "id": "gemini-qorxulu-sesler",
+  "tarix": "2026-12-23T21:23",
+  "movzu": "Trendlər",
+  "vaciblik": 3,
+  "basliq": "İstifadəçilər yazır: Gemini danışarkən birdən qorxulu, mənasız səslər çıxarır",
+  "xulase": "Belə hallardan birinin videosu yayılıb. Səbəb məlum deyil.",
+  "metn": [
+    "Bəzi istifadəçilər Gemini-nin səsli cavabının birdən anlaşılmaz və qorxulu səslərə çevrildiyini yazır. Yayılan videoda köməkçi sonra normal danışığına qayıdır, yaxınlıqda heç kimi aşkar etmədiyini deyir və pəncərələri yoxlamağı məsləhət görür.",
+    "Android Authority məsələ ilə bağlı Google-a müraciət edib, amma məqalədə şirkətin cavabı yoxdur. Bunun nədən baş verdiyi və nə qədər yayıldığı bilinmir."
+  ],
+  "niye": "Səsli köməkçi insan kimi danışdıqca onun nasazlığı da adama daha qəribə təsir edir. Qorxulu səslənməsi arxasında niyyət olduğunu göstərmir.",
+  "qeyd": "Məlumat istifadəçi paylaşımlarına əsaslanır, Google-un izahı yoxdur.",
+  "etibar": "qeyri-rəsmi",
+  "menbeler": [
+    {"ad": "Android Authority", "url": "https://www.androidauthority.com/gemini-bug-causes-gibberish-responses-3749774/"}
+  ],
+  "video": {"ad": "Gemini mənasız səslərlə cavab verir (YouTube)", "url": "https://www.youtube.com/watch?v=JUSpdsSyL-4"}
+}

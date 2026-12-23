@@ -1,0 +1,21 @@
+{
+  "id": "iphone-duo-ekran",
+  "tarix": "2026-12-23T21:00",
+  "movzu": "İstifadəçi yenilikləri",
+  "vaciblik": 7,
+  "basliq": "Apple: iPhone Duo-nun daxili ekranına qoruyucu yapışdırmayın, ekran zədələnə bilər",
+  "xulase": "Xəbərdarlıq qatlanan iPhone-un yalnız daxili ekranına aiddir. Ekranın öz qoruyucu qatını da çıxarmaq olmaz.",
+  "metn": [
+    "Apple qatlanan iPhone Duo-nun sahiblərinə daxili ekrana əlavə qoruyucu yapışdırmamağı tövsiyə edir. 22 dekabr tarixli dəstək sənədinə görə, artıq qalınlıq və sərtlik telefonu açıb-bağlayanda ekranı zədələyə bilər.",
+    "Daxili ekranın üstündə onsuz da nano-teksturalı qoruyucu qat var və onu çıxarmaq olmaz. Qat zədələnsə, Apple-a və ya səlahiyyətli servisə müraciət etmək lazımdır. MacRumors-a görə, ABŞ-da onun dəyişdirilməsi 49 dollar, AppleCare+ ilə 19 dollardır.",
+    "Telefonu bağlamazdan əvvəl ekranda heç nə qalmadığına baxın. Maqnitlərin çəkdiyi xırda metal əşyaları da unutmayın. Qum oynağın, yəni qatlanma mexanizminin işinə mane ola bilər. Aralığı iynə və ya diş çöpü ilə təmizləməyə çalışmayın.",
+    "Məsləhətlər iPhone Duo-nun bütün sahiblərinə aiddir. Tam siyahı Apple-ın dəstək saytındadır, linki aşağıda, mənbələrdədir."
+  ],
+  "niye": "Yeni telefona qoruyucu yapışdırmaq çoxumuzun vərdişidir. Qatlanan ekranda isə bu vərdiş qorumaq əvəzinə ziyan vura bilər.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/IPhone_Duo_taken_using_an_iPhone_Duo_01.jpg/960px-IPhone_Duo_taken_using_an_iPhone_Duo_01.jpg", "ad": "Ahmad Ali Karim, CC0", "sehife": "https://commons.wikimedia.org/wiki/File:IPhone_Duo_taken_using_an_iPhone_Duo_01.jpg"},
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "Apple", "url": "https://support.apple.com/en-us/149898"},
+    {"ad": "MacRumors", "url": "https://www.macrumors.com/2026/12/23/screen-protectors-damage-iphone-duo-inner-display/"}
+  ]
+}

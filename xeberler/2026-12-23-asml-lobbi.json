@@ -1,0 +1,21 @@
+{
+  "id": "asml-lobbi",
+  "tarix": "2026-12-23T20:24",
+  "movzu": "Siyasət və çiplər",
+  "vaciblik": 5,
+  "basliq": "İddia: ASML ABŞ-ın çip qanununun tətbiqini yumşaltmaq üçün lobbi aparmağa hazırlaşır",
+  "xulase": "CNBC-nin adı açıqlanmayan mənbəsinə görə, şirkət Çindəki maşınlarına xidməti qorumaq istəyir. ASML bu planı təsdiqləməyib.",
+  "metn": [
+    "Çip istehsalı üçün maşınlar quran Hollandiya şirkəti ASML-in ABŞ-ın MATCH Act adlı çip qanununun tətbiqini yumşaltmağa çalışacağı iddia olunur. CNBC-nin adını açıqlamadığı mənbəyə görə, şirkət iki şey istəyir: Çindəki maşınlara xidmət davam etsin və tam qadağa əvəzinə hər hal üçün ayrıca lisenziya verilsin.",
+    "Qanunu Konqres qəbul edib, amma xəbər yazılanda Trump onu hələ imzalamamışdı. Müttəfiq ölkələrə öz qaydalarını uyğunlaşdırmaq üçün 150 gün verilir. ASML-in dediyinə görə, səsvermə onun işində dərhal nəyisə dəyişmir.",
+    "Çin şirkət üçün böyük bazardır: ASML 2026-cı il satışının təxminən 20 faizini oradan gözləyir, 2025-də bu pay təxminən 29 faiz idi. Mizuho analitiki Jordan Klein-in təxmininə görə, Çində ASML-in 345-ə yaxın «DUV immersion» maşını var. Bunlar çipin naxışını dərin ultrabənövşəyi işıqla çəkən avadanlıqdır.",
+    "ASML səhmi 22 dekabrda təxminən 3 faiz ucuzlaşıb."
+  ],
+  "niye": "Belə maşınlar satıldıqdan sonra da xidmət tələb edir. Ona görə qanunun necə tətbiq olunacağı onun mətni qədər önəmli ola bilər.",
+  "qeyd": "Lobbi planı adı açıqlanmayan bir mənbəyə əsaslanır, ASML təsdiqləməyib. Maşınların sayı analitikin təxminidir.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/ASML_air_freight_containers_in_Tainan_May_2025_1.jpg/960px-ASML_air_freight_containers_in_Tainan_May_2025_1.jpg", "ad": "4300streetcar, CC BY 4.0", "sehife": "https://commons.wikimedia.org/wiki/File:ASML_air_freight_containers_in_Tainan_May_2025_1.jpg", "izah": "Arxiv fotosu: ASML konteynerləri Tayvanda, 2025"},
+  "etibar": "qeyri-rəsmi",
+  "menbeler": [
+    {"ad": "CNBC", "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html"}
+  ]
+}
