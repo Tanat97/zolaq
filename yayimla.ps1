@@ -47,6 +47,11 @@ foreach ($f in Get-ChildItem (Join-Path $root 'xeberler') -Filter *.json | Sort-
 
   if ($null -ne $x.vaciblik -and ($x.vaciblik -isnot [int] -or $x.vaciblik -lt 1 -or $x.vaciblik -gt 10)) { $errors += "${n}: vaciblik must be a whole number from 1 to 10" }
   if ($null -ne $x.cixis -and $x.cixis -notmatch '^\d{4}-\d\d-\d\dT\d\d:\d\d$') { $errors += "${n}: cixis must be yyyy-MM-ddTHH:mm" }
+  if ($x.sekil) {
+    foreach ($k in "url", "sehife") { $v = $null
+      if (-not [Uri]::TryCreate([string]$x.sekil.$k, "Absolute", [ref]$v) -or $v.Scheme -ne "https" -or $v.Host -notlike "*.wikimedia.org") { $errors += "${n}: sekil.$k must be an https wikimedia.org address (use sekil.ps1)" } }
+    if (-not $x.sekil.ad) { $errors += "${n}: sekil needs 'ad' (author and licence)" }
+  }
   if ($x.video) {
     $v = $null
     if (-not $x.video.ad -or -not [Uri]::TryCreate([string]$x.video.url, "Absolute", [ref]$v) -or $v.Scheme -ne "https") { $errors += "${n}: video needs 'ad' and an https 'url'" }
