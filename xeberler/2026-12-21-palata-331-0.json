@@ -1,0 +1,21 @@
+{
+  "id": "palata-331-0",
+  "tarix": "2026-12-21T23:15",
+  "movzu": "Siyasət və çiplər",
+  "basliq": "Çip qanunu Nümayəndələr Palatasından da keçdi: 331 lehinə, 0 əleyhinə",
+  "xulase": "Senatdan bir gün sonra Konqresin ikinci palatası da sənədi təsdiqlədi. Son söz Donald Trump-ındır.",
+  "metn": [
+    "ABŞ Nümayəndələr Palatası bazar ertəsi, 21 dekabrda ixraca nəzarəti yeniləyən qanunu 331 səslə qəbul etdi. Əleyhinə səs verən olmadı. Sənəd imza üçün prezidentə göndərildi.",
+    "TechTarget-in təhlilinə görə, qanun təkcə fiziki çiplərə aid deyil: qabaqcıl çiplərə bulud üzərindən uzaqdan giriş də lisenziya tələb edə bilər. Çiplərin yerinin yoxlanması üzrə qaydaların layihəsi 270 gün ərzində hazırlanmalı, ilk tələblər bir il ərzində qüvvəyə minməlidir. Pozuntuya görə mülki cərimənin həddi 300 min dollardan 1,2 milyon dollara qalxır.",
+    "Çin Xarici İşlər Nazirliyi və Avropa Komissiyası sənədlə bağlı narazılığını bildirib."
+  ],
+  "niye": "Hər iki palatada bir nəfərin belə əleyhinə çıxmaması çip məsələsinin ABŞ-da partiyalarüstü mövzuya çevrildiyini göstərir.",
+  "video": {"ad": "House passes bill limiting AI chip exports (PBS NewsHour)", "url": "https://www.youtube.com/watch?v=ejOgA_V4hOw"},
+  "cixis": "2026-12-23T09:00",
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "CNBC", "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"},
+    {"ad": "TechTarget", "url": "https://www.techtarget.com/news/senate-passes-sweeping-expansion-of-ai-chip-export-controls/886481/"},
+    {"ad": "Engadget", "url": "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/"}
+  ]
+}

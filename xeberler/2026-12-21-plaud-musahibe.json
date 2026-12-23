@@ -1,0 +1,21 @@
+{
+  "id": "plaud-musahibe",
+  "tarix": "2026-12-21",
+  "movzu": "İnvestorlar və müsahibələr",
+  "basliq": "Plaud-un rəhbəri: ən böyük maneə texnologiya yox, insanların yazılmaq istəməməsidir",
+  "xulase": "Səsyazan süni intellekt cihazları istehsal edən Plaud 73 milyon dollar investisiya cəlb edib. Rəhbəri Nathan Xu Inc. nəşrinə planlarını danışıb.",
+  "metn": [
+    "Görüşləri yazıb qısa məzmununu çıxaran kiçik cihazları ilə tanınan Plaud A seriyası üzrə 73 milyon dollar cəlb etdi. İnvestorlar arasında Vertex Ventures və Carbide Ventures var. Nathan Xu-nun Inc. nəşrinə dediyinə görə, şirkət 1 milyard dollardan çox qiymətləndirilir.",
+    "Plaud ilin sonuna təxminən 560 milyon dollarlıq satış gözləyir. Bu, ötən ildəkindən iki dəfə çoxdur. Şirkətin 3 milyondan çox istifadəçisi, 8 mindən çox korporativ müştərisi var. Növbəti hədəf 2028-ci ildə birjaya çıxmaqdır.",
+    "Müsahibənin ən maraqlı yeri isə rəqəmlər deyil. Xu hesab edir ki, əsas sual insanların söhbət zamanı yazılmağa razı olub-olmayacağıdır. Şirkət buna görə cihazda işıqlı göstəricidən istifadə edir və yazıların avtomatik silinməsi üzərində düşünür."
+  ],
+  "niye": "Süni intellekt cihazları bazarında uğurlu nümunə azdır. Plaud həm satışı, həm də məxfilik sualını eyni vaxtda sınaqdan keçirir.",
+  "qeyd": "Qiymətləndirmə və satış proqnozu şirkətin öz açıqlamasıdır, müstəqil audit yoxdur.",
+  "video": {"ad": "Nathan Xu-nun əvvəlki çıxışı: Lossless Context (SuperAI 2026)", "url": "https://www.youtube.com/watch?v=N8bcUkdZzwY"},
+  "cixis": "2026-12-23T09:00",
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "Inc. bülleteni", "url": "https://inc-1-smart-business-story.beehiiv.com/p/headline-lorem-ipsum-dolor-sit-amet-consectetur-adipiscing-elit-quas-8ac8b831d625891a"},
+    {"ad": "Entrepreneur Loop", "url": "https://entrepreneurloop.com/plaud-73-million-series-a-ai-note-taker-1-billion-valuation/"}
+  ]
+}

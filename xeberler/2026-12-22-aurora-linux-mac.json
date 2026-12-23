@@ -1,0 +1,18 @@
+{
+  "id": "aurora-linux-mac",
+  "tarix": "2026-12-22T17:38",
+  "movzu": "Trendlər",
+  "basliq": "Linux ən yeni Mac-lərdə də işə düşdü: Aurora Beta çıxdı",
+  "xulase": "Açıq mənbəli layihə M1-dən M6-ya qədər çipləri dəstəkləyir və Hacker News-da gündəmə gəldi.",
+  "metn": [
+    "Aurora Apple kompüterlərində Linux işlətmək istəyənlər üçündür. Asahi Linux üzərində qurulub, M1-dən M6-ya qədər Mac-lərdə və MacBook Neo-da işləyir. Apple ilə əlaqəsi yoxdur.",
+    "Omarchy, Fedora, Ubuntu əsaslı və başqa variantlar arasından seçmək olur. Bu, erkən versiyadır, bəzi funksiyalar hələ tam deyil. Windows dəstəyi üzərində iş gedir."
+  ],
+  "niye": "Apple-ın dəstəyi bitəndən sonra köhnə Mac-ə ikinci ömür vermək yollarından biridir.",
+  "qeyd": "Əsas iş kompüterində sınamazdan əvvəl məlumatınızın ehtiyat nüsxəsini çıxarın.",
+  "cixis": "2026-12-23T09:00",
+  "etibar": "qeyri-rəsmi",
+  "menbeler": [
+    {"ad": "Aurora", "url": "https://aurorasilicon.org/"}
+  ]
+}

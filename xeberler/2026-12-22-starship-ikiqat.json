@@ -1,0 +1,19 @@
+{
+  "id": "starship-ikiqat",
+  "tarix": "2026-12-22T23:45",
+  "movzu": "Trendlər",
+  "basliq": "SpaceX tarix yazdı: Starship-in hər iki hissəsi qüllədə tutuldu",
+  "xulase": "Əvvəl nəhəng buster, təxminən 22 saat yarım sonra isə orbitdən qayıdan gəmi «mexaniki qollarla» havada tutuldu.",
+  "metn": [
+    "Starship-in 16-cı uçuşu Texasdan başladı. Super Heavy buster qalxışdan az sonra geri qayıdıb qüllənin qolları arasına endi.",
+    "Üst mərhələ 24 Starlink peykini orbitə çıxardı, təxminən 22 saat yarımdan sonra qayıtdı və o da tutuldu. Hər iki hissənin bir uçuşda tutulması ilk dəfədir."
+  ],
+  "niye": "Raketin bütün hissələrini təkrar işlətmək kosmosa çıxışı xeyli ucuzlaşdıra bilər.",
+  "video": {"ad": "Historic! SpaceX Starship Catch on Flight 16 (VideoFromSpace)", "url": "https://www.youtube.com/watch?v=baGihisshrI"},
+  "cixis": "2026-12-23T09:00",
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "Gizmodo", "url": "https://gizmodo.com/watch-live-as-spacex-tries-to-complete-the-first-double-starship-catch-today-2000855204"},
+    {"ad": "Space.com", "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-upper-stage-chopsticks-catch-starbase"}
+  ]
+}

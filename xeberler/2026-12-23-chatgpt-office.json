@@ -1,0 +1,19 @@
+{
+  "id": "chatgpt-office",
+  "tarix": "2026-12-23T00:27",
+  "movzu": "İstifadəçi yenilikləri",
+  "basliq": "ChatGPT-nin Word və Excel-dəki söhbətləri artıq bütün cihazlarda görünür",
+  "xulase": "Office-də başladığınız söhbəti telefonda davam etdirə bilərsiniz. Yenilik pulsuz istifadəçilərə də çatır.",
+  "metn": [
+    "OpenAI Word, Excel və PowerPoint əlavəsindəki söhbətləri ChatGPT-nin ümumi tarixçəsi ilə birləşdirdi. Kompüterdə sənəd üzərində başladığınız işi iPhone-da davam etdirmək olur. Bu, yenilənmiş əlavədə açılan yeni söhbətlərə aiddir. Əlavə bütün planlarda var, yenilik tədricən yayılır.",
+    "Şirkətlər üçün də yenilik var: dot köməkçisi hamının razılığı ilə görüşü kompüterin səsindən yazıya alır, sonda qeydlər və tapşırıq siyahısı hazırlayır. Bu hissə yalnız Business və Enterprise planlarında, macOS tətbiqindədir."
+  ],
+  "niye": "Köməkçi ayrıca pəncərədən çıxıb gündəlik işlədiyiniz sənədlərin içinə keçir.",
+  "cixis": "2026-12-23T09:00",
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "OpenAI", "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"},
+    {"ad": "OpenAI (ChatGPT for Word)", "url": "https://help.openai.com/en/articles/20001526-chatgpt-for-word"},
+    {"ad": "9to5Mac", "url": "https://9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history/"}
+  ]
+}

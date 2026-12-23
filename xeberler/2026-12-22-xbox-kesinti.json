@@ -1,0 +1,18 @@
+{
+  "id": "xbox-kesinti",
+  "tarix": "2026-12-22T18:34",
+  "movzu": "İstifadəçi yenilikləri",
+  "basliq": "Xbox saatlarla işləmədi: bayram ərəfəsində oyunçular hesabına girə bilmədi",
+  "xulase": "Konsol, kompüter, telefon və bulud oyunları təsirləndi. Problem həmin gün aradan qaldırıldı.",
+  "metn": [
+    "Çərşənbə axşamı Xbox şəbəkəsində böyük kəsinti oldu. Hesaba giriş işləmədiyi üçün oyunların və tətbiqlərin çoxu, eləcə də sosial funksiyalar əlçatan deyildi.",
+    "Xbox-un texniki direktoru Scott Van Vliet səbəbi bulud serverlərinin bir-biri ilə sinxronluqdan çıxması ilə izah edib. Xidmət bir neçə saat sonra bərpa olundu. İyulda da böyük kəsinti olmuşdu."
+  ],
+  "niye": "Oyunların çoxu hesaba girişdən asılıdır: şirkətin serveri dayananda oynamaq da çətinləşir.",
+  "cixis": "2026-12-23T09:00",
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "Android Authority", "url": "https://www.androidauthority.com/xbox-outage-dec-2026-3749285/"},
+    {"ad": "Engadget", "url": "https://www.engadget.com/2353777/xbox-outage-december-2026/"}
+  ]
+}

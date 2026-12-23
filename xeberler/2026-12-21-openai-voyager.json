@@ -1,0 +1,21 @@
+{
+  "id": "openai-voyager",
+  "tarix": "2026-12-21T18:03",
+  "movzu": "Süni intellekt",
+  "basliq": "OpenAI hələ buraxılmamış GPT-Ada modelini seçilmiş şirkətlərə açdı",
+  "xulase": "Voyager adlı proqram AMD, Shopify və Epic Games kimi tərəfdaşlara modeli hamıdan əvvəl sınamaq imkanı verir. Adi istifadəçilər üçün giriş yoxdur.",
+  "metn": [
+    "OpenAI yeni GPT-Ada modelini geniş ictimaiyyətə deyil, dar bir şirkət və tədqiqat təşkilatı dairəsinə təqdim edir. Proqram Voyager adlanır. İlk sınaqçılar arasında AMD, Epic Games, Shopify, Higgsfield və Diode Computers var.",
+    "Şirkətin öz sınaqlarına görə, model çip dizaynında xüsusilə güclüdür: maksimal düşünmə rejimində hazırladığı layihələrin 90 faizi hər üç meyara cavab verib. OpenAI həmçinin deyir ki, modelin yazdığı proqram təminatı 100 milyon dollarlıq avadanlıq xərcini 28 milyona qədər endirə bilər. Bunlar OpenAI-ın açıqladığı rəqəmlərdir. Şirkətin sözlərinə görə, avadanlıq xərci ilə bağlı sınaqları SemiAnalysis yoxlayıb.",
+    "Axios-un məlumatına görə, OpenAI və Anthropic-in hələ buraxılmamış modellərlə bağlı bəzi danışıqlarında söhbət yüz milyonlarla dollarlıq müqavilələrdən gedir və bir sıra şirkətlər təklifləri təzyiq kimi qəbul edir. OpenAI isə süni intellektin hamı üçün əlçatan olması ilə bağlı mövqeyinin dəyişmədiyini bildirib. Hazırda hamıya açıq olan ən güclü modeli GPT-6.3 Astra olaraq qalır."
+  ],
+  "niye": "Ən güclü modellər əvvəlcə ödəyə bilən tərəfdaşlara verilirsə, böyük və kiçik şirkətlər arasındakı texnoloji məsafə arta bilər.",
+  "qeyd": "Şəffaflıq üçün: bu saytın mətnləri Anthropic-in Claude modeli ilə hazırlanır.",
+  "video": {"ad": "How physicists are using GPT-Ada (OpenAI)", "url": "https://www.youtube.com/watch?v=X4SyCMN4P8Y"},
+  "cixis": "2026-12-23T09:00",
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "The Next Web", "url": "https://thenextweb.com/news/openai-voyager-gpt-ada-unreleased-model-partners-axios"},
+    {"ad": "OpenAI", "url": "https://openai.com/index/voyager/"}
+  ]
+}

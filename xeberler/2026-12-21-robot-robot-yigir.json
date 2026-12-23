@@ -1,0 +1,19 @@
+{
+  "id": "robot-robot-yigir",
+  "tarix": "2026-12-21",
+  "movzu": "Trendlər",
+  "basliq": "Pekində robotlar başqa robotun hissələrini yığdı, proses canlı göstərildi",
+  "xulase": "X-Humanoid konfransda təkərli robotlarının yeni humanoidin hissələrini quraşdırdığını canlı bağlantı ilə göstərib.",
+  "metn": [
+    "19 dekabrda Pekində keçirilən konfransda şirkət sınaq istehsal xəttindən canlı görüntü göstərdi: TianYi robotları TianGong 3.0 adlı humanoidin hissələrini yığırdı. Təqdim olunan yeni TianYi 3.0 hər qolu ilə 11 kiloqram qaldırır, əvvəlki model 4,5 kiloqram qaldırırdı.",
+    "Şirkət ildə 5 min robot istehsal etmək gücünə malik olduğunu deyir. İşin sürəti, uğur faizi və qiymət isə açıqlanmayıb. Robotların tam sərbəst işlədiyi, yoxsa bəzi addımlarda insanın idarə etdiyi də bilinmir."
+  ],
+  "niye": "Robotun robot yığması istehsalı ucuzlaşdıra bilər, amma nümayişdəki uğur zavoddakı uğur demək deyil.",
+  "video": {"ad": "Nümayişdən görüntü (X, RoboHub)", "url": "https://x.com/XRoboHub/status/2134637545740968418"},
+  "cixis": "2026-12-23T09:00",
+  "etibar": "tək mənbə",
+  "menbeler": [
+    {"ad": "Humanoids Daily", "url": "https://www.humanoidsdaily.com/news/x-humanoid-tianyi-robots-assemble-tiangong-3-0-tianyi-3-0-launch"},
+    {"ad": "Humanoid Beat", "url": "https://humanoidbeat.com/news/x-humanoid-wheeled-tianyi-robots-assemble-tiangong-3-0-humanoids"}
+  ]
+}

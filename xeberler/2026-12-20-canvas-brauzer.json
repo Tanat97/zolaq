@@ -1,0 +1,17 @@
+{
+  "id": "canvas-brauzer",
+  "tarix": "2026-12-20T13:50",
+  "movzu": "Trendlər",
+  "basliq": "Canvas: saytları tablarda yox, sonsuz lövhədə açan brauzer",
+  "xulase": "Bir nəfərin layihəsi Hacker News-da yüzlərlə səs topladı. Hansı linkdən hara keçdiyiniz xəritə kimi görünür.",
+  "metn": [
+    "Canvas adi tablardan imtina edir. Hər səhifə böyük bir lövhədə ayrıca pəncərə kimi yerləşir, aralarındakı xətlər isə hansı linkdən hara keçdiyinizi göstərir. Uzaqlaşdırıb bütün yolu bir baxışda görmək olur.",
+    "Lövhələr kompüterinizdə saxlanır. Brauzer hələlik yalnız macOS 15 və Apple Silicon üçündür. Şərhlərdə bəzi istifadəçilər yaddaş sərfindən və kiçik xətalardan şikayət edib."
+  ],
+  "niye": "Araşdırma aparan, onlarla tabda itib-batan adam üçün maraqlı fikirdir.",
+  "cixis": "2026-12-23T09:00",
+  "etibar": "qeyri-rəsmi",
+  "menbeler": [
+    {"ad": "Canvas", "url": "https://canvasbrowser.io"}
+  ]
+}

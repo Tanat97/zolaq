@@ -1,0 +1,18 @@
+{
+  "id": "gemini-basliqlar",
+  "tarix": "2026-12-20",
+  "movzu": "Süni intellekt",
+  "basliq": "Tədqiqatçı Gemini söhbətlərinin başlıqlarını kənardan görməyin yolunu tapıb",
+  "xulase": "Google boşluğu noyabrda bağlayıb və tədqiqatçıya 31 337 dollar mükafat verib.",
+  "metn": [
+    "Vyanalı təhlükəsizlik tədqiqatçısı Paul Koeck Gemini-də ciddi boşluq aşkar etdiyini yazıb. 19 dekabr tarixli yazı ertəsi gün Hacker News-da gündəmə gəldi. Onun sözlərinə görə, Google hesabına girmədən belə başqa istifadəçilərin söhbət başlıqlarının axınını almaq mümkün idi. Söhbətlərin özü görünmürdü.",
+    "Koeck deyir ki, başlıqları oxumayıb, yalnız sayını hesablayıb. Problemi sentyabrın 7-də bildirib, Google isə noyabrın 19-da düzəldildiyini təsdiqləyib."
+  ],
+  "niye": "Söhbətin təkcə adı da çox şey deyə bilər. Köməkçiyə yazdığınız həssas məlumatı minimumda saxlamaq yaxşı vərdişdir.",
+  "qeyd": "Xəbər tədqiqatçının öz yazısına əsaslanır.",
+  "cixis": "2026-12-23T09:00",
+  "etibar": "tək mənbə",
+  "menbeler": [
+    {"ad": "Paul Koeck", "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "cin-cavab",
+  "tarix": "2026-12-22T15:09",
+  "movzu": "Siyasət və çiplər",
+  "basliq": "Pekin çip qanununa cavab verəcəyini bildirdi",
+  "xulase": "Çin Ticarət Nazirliyi ABŞ-ı milli təhlükəsizlik anlayışını həddən artıq genişləndirməkdə ittiham edir və əks-tədbirlərlə hədələyir.",
+  "metn": [
+    "ABŞ Konqresi çip qanununu qəbul etdikdən bir gün sonra Çin Ticarət Nazirliyi sərt bəyanat yaydı. Pekin Vaşinqtonu süni intellekt kimi sahələrdə əməkdaşlığa hədsiz məhdudiyyətlər qoymaqda günahlandırır. Nazirlik öz maraqlarını qorumaq üçün addım atacağını deyib. Konkret tədbirlərin nə olacağı açıqlanmayıb.",
+    "Qanun Çinin niderlandlı ASML şirkətinin çip istehsalı avadanlıqlarına çıxışını da daha çox məhdudlaşdıra bilər.",
+    "Eyni gün Çinin Moonshot AI şirkəti yeni Kimi K3.2 Flash modelini təqdim etdi."
+  ],
+  "niye": "Çip zəncirinə bütün dünya bağlıdır. Qarşılıqlı məhdudiyyətlər telefondan avtomobilə qədər bir çox məhsulun qiymətinə təsir edə bilər.",
+  "cixis": "2026-12-23T09:00",
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/article/china-accuses-us-of-abusing-export-controls-in-response-to-new-chip-restrictions-220146618.html"},
+    {"ad": "Associated Press (ClickOnDetroit)", "url": "https://www.clickondetroit.com/business/2026/12/22/china-warns-of-countermeasures-if-us-proceeds-with-ai-export-controls-passed-by-congress/"}
+  ]
+}

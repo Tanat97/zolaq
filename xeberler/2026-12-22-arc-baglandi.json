@@ -1,0 +1,17 @@
+{
+  "id": "arc-baglandi",
+  "tarix": "2026-12-22T13:00",
+  "movzu": "İstifadəçi yenilikləri",
+  "basliq": "Arc brauzeri bağlandı, şirkət süni intellektli Dia-ya keçir",
+  "xulase": "Mac və Windows versiyası 22 dekabrda dayandı. Hesab məlumatları 30 gün ərzində silinəcək.",
+  "metn": [
+    "The Browser Company qeyri-adi dizaynı ilə tanınan Arc brauzerini Mac və Windows-da bağladı. Şirkət diqqətini süni intellekt üzərində qurulan Dia brauzerinə yönəldir.",
+    "Arc hesabları həmin gün deaktiv edildi, şəxsi məlumat isə 30 gün ərzində silinəcək. iPhone üçün Arc Search qalır, amma süni intellekt funksiyaları və tab sinxronu ondan da çıxarılıb."
+  ],
+  "niye": "Sevilən bir məhsul da bir gün bağlana bilər. Əlfəcin və parolların ehtiyat nüsxəsini saxlamaq faydalıdır.",
+  "cixis": "2026-12-23T09:00",
+  "etibar": "tək mənbə",
+  "menbeler": [
+    {"ad": "MacRumors", "url": "https://www.macrumors.com/2026/12/22/arc-browser-shuts-down-today/"}
+  ]
+}

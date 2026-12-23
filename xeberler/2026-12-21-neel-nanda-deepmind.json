@@ -1,0 +1,19 @@
+{
+  "id": "neel-nanda-deepmind",
+  "tarix": "2026-12-21T22:13",
+  "movzu": "Süni intellekt",
+  "basliq": "Google DeepMind-ın tanınmış tədqiqatçısı işdən çıxdı: «Sürəti azaltmaq lazımdır»",
+  "xulase": "Modellərin necə «düşündüyünü» araşdıran komandanın rəhbəri Neel Nanda müstəqil təhlükəsizlik təşkilatı METR-ə keçir.",
+  "metn": [
+    "Google DeepMind-da süni intellekt modellərinin niyə məhz belə davrandığını araşdıran komandaya rəhbərlik edən Neel Nanda şirkətdən ayrıldı. Yeni iş yeri qabaqcıl modelləri kənardan yoxlayan METR təşkilatıdır.",
+    "Nanda hesab edir ki, dünya süni intellektin inkişafını yavaşıtmalı, təhlükəsizlik işlərini isə sürətləndirməlidir. Onun fikrincə, laboratoriyalar bir-birinə güvənmir və yarışda geri qalmaqdan qorxur, buna görə tempi hökumətlər müəyyən etməlidir.",
+    "Tədqiqatçı daha bir narahatlığını da bölüşüb: hazırda modelin fikir zəncirini oxumaqla ona nəzarət etmək mümkündür, amma onun təxmininə görə bu imkan cəmi 6–12 ay da qala bilər. TechCrunch xatırladır ki, bu yaxınlarda Google-un 14 illik başqa bir əməkdaşı da süni intellektin təhlükəsizliyi ilə bağlı narahatlığına görə ayrılıb."
+  ],
+  "niye": "Xəbərdarlıq kənar tənqidçidən deyil, sahənin içindən, məhz nəzarət üsulları üzərində işləyən mütəxəssisdən gəlir.",
+  "cixis": "2026-12-23T09:00",
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "TechCrunch", "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"},
+    {"ad": "Latin Times", "url": "https://www.latintimes.com/neel-nanda-leaves-google-deepmind-metr-603107"}
+  ]
+}

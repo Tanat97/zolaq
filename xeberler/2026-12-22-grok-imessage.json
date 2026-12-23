@@ -1,0 +1,17 @@
+{
+  "id": "grok-imessage",
+  "tarix": "2026-12-22T22:19",
+  "movzu": "İstifadəçi yenilikləri",
+  "basliq": "Grok Bot iMessage-ə gəldi, qrup söhbətinə də qoşulur",
+  "xulase": "Botu dostlarla yazışmaya əlavə edib ondan məsələn, restoran seçməyi xahiş etmək olur.",
+  "metn": [
+    "Grok Bot-a artıq iMessage-dən yazmaq və ya onu qrup söhbətinə əlavə etmək olur. Nümayişdə bot səkkiz nəfərlik qrup üçün yer axtarır və iMessage sorğusu ilə üç variant təklif edir.",
+    "İşləməsi üçün iPhone-da Grok Bot tətbiqinin son versiyası olmalıdır. Bu, adi Grok tətbiqindən ayrıdır. ChatGPT-nin dot köməkçisi iMessage-ə oktyabrda gəlmişdi."
+  ],
+  "niye": "Süni intellekt köməkçiləri ayrıca tətbiqdən çıxıb dostlarla adi yazışmanın içinə girir.",
+  "cixis": "2026-12-23T09:00",
+  "etibar": "tək mənbə",
+  "menbeler": [
+    {"ad": "9to5Mac", "url": "https://9to5mac.com/2026/12/22/grok-bot-imessage-group-chats/"}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "cadillac-gemini",
+  "tarix": "2026-12-23T01:06",
+  "movzu": "İstifadəçi yenilikləri",
+  "basliq": "Cadillac LYRIQ-ə Gemini əsaslı yeni köməkçi gəlir",
+  "xulase": "GM və Google-un hazırladığı OnStar köməkçisi 2027 Cadillac LYRIQ-də əlavə ödənişsiz gəlir və qismən internetsiz də işləyir.",
+  "metn": [
+    "General Motors Google-un Gemini modeli əsasında yeni OnStar köməkçisini təqdim etdi. O, uyğun 2027 Cadillac LYRIQ avtomobillərinə internet üzərindən yeniləmə ilə mərhələli şəkildə gəlir və OnStar Basics paketinə əlavə ödənişsiz daxildir.",
+    "Köməkçinin bir hissəsi maşının özündə işləyir, buna görə internet zəif olanda da bəzi əmrləri yerinə yetirir."
+  ],
+  "niye": "Maşınla əzbərlənmiş əmrlərlə yox, adi dillə danışmaq mərhələsi başlayır.",
+  "cixis": "2026-12-23T09:00",
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "Google", "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/"},
+    {"ad": "Android Authority", "url": "https://www.androidauthority.com/gm-onstar-ai-assistant-google-gemini-3749444/"}
+  ]
+}

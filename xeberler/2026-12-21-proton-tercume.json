@@ -1,0 +1,19 @@
+{
+  "id": "proton-tercume",
+  "tarix": "2026-12-21T21:42",
+  "movzu": "İstifadəçi yenilikləri",
+  "basliq": "Proton məxfiliyə önəm verən pulsuz tərcüməçi buraxdı",
+  "xulase": "Google Translate-ə alternativ 75 dili dəstəkləyir, mətnlə yanaşı şəkil, PDF və Word sənədi də tərcümə edir.",
+  "metn": [
+    "Proton Mail ilə tanınan şirkət öz tərcümə xidmətini açdı. Hesab açmadan bir dəfəyə 2 min, pulsuz qeydiyyatla 5 min, ödənişli planla 10 min simvol tərcümə etmək olur.",
+    "Sürətli və daha diqqətli iki rejim, üstəlik hərfi, neytral və qeyri-rəsmi üslub seçimi var. Proton deyir ki, mətnləri serverdə saxlamır və süni intellekt təlimində istifadə etmir."
+  ],
+  "niye": "Müqavilə və ya tibbi sənəd kimi həssas mətnləri tərcümə edəndə məxfilik ayrıca əhəmiyyət daşıyır.",
+  "qeyd": "Proton 75 dilin siyahısını elanında vermir, ona görə Azərbaycan dilinin olub-olmadığını təsdiqləyə bilmədik.",
+  "cixis": "2026-12-23T09:00",
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "TechCrunch", "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/"},
+    {"ad": "Proton", "url": "https://proton.me/blog/proton-translate"}
+  ]
+}

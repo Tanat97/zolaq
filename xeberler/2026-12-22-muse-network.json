@@ -1,0 +1,21 @@
+{
+  "id": "muse-network",
+  "tarix": "2026-12-22T04:43",
+  "movzu": "İstifadəçi yenilikləri",
+  "basliq": "Meta-nın Muse köməkçiləri indi bir-biri ilə danışıb görüş təyin edir",
+  "xulase": "Muse Network ilə sizin köməkçiniz dostunuzun köməkçisi ilə təqvimləri tutuşdurur və plan qurur.",
+  "metn": [
+    "Meta Muse Network funksiyasını açdı. Dostunuzla görüşmək istəyirsinizsə, iki tərəfin Muse köməkçisi təqvimləri tutuşdurub uyğun vaxt axtarır, plan və xatırlatmalarla bağlı yazışmanı öz üzərinə götürür.",
+    "Funksiya Muse tətbiqinin yan menyusundakı Network bölməsindədir. Dəvət yalnız Facebook dostundan və ya Instagram-da bir-birini izləyən adamdan gələ bilər, qarşı tərəf də razılaşmalıdır.",
+    "Meta deyir ki, köməkçi əlavə şəxsi məlumatı paylaşmazdan əvvəl icazə istəyir, yazışmanı isə hər iki tərəf canlı izləyə bilir. WhatsApp dəstəyi sonraya qalıb."
+  ],
+  "niye": "Süni intellekt agentlərinin bir-biri ilə danışması laboratoriyadan çıxıb adi istifadəçinin telefonuna gəlir.",
+  "video": {"ad": "Muse Network necə işləyir (Meta-nın təlimat videosu)", "url": "https://about.fb.com/wp-content/uploads/2026/12/01_-Muse-Network-Video-Tutorial.mp4"},
+  "cixis": "2026-12-23T09:00",
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "Meta", "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"},
+    {"ad": "TechCrunch", "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"},
+    {"ad": "MacRumors", "url": "https://www.macrumors.com/2026/12/21/meta-muse-network/"}
+  ]
+}

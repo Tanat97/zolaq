@@ -1,0 +1,18 @@
+{
+  "id": "declaude-trendi",
+  "tarix": "2026-12-22",
+  "movzu": "Trendlər",
+  "basliq": "«Declaude» trendi: proqramçılar Claude-un yeni məhdudiyyətinə etiraz edir",
+  "xulase": "Yeni modelin dil modellərinin ilkin təlimində kömək etməməsi GitHub və X-də etiraz dalğası yaradıb.",
+  "metn": [
+    "Anthropic-in qərarından sonra #Declaude heşteqi yayıldı. Tanınmış alim Yann LeCun da kampaniyaya qoşulanlar arasındadır. Bəzi proqramçılar Claude-un istifadəsini qadağan edən lisenziyalar, şirkətin serverlərini bloklayan alətlər paylaşır.",
+    "Şirkətin həmtəsisçisi Sam McCandlish qərarı insanların idarə edə bilməyəcəyi sürətli inkişaf riski ilə izah edir. Adi proqramlaşdırmaya və mövcud modelləri uyğunlaşdırmağa məhdudiyyət yoxdur. Narazılığın şişirdildiyini deyənlər də var."
+  ],
+  "niye": "Mübahisə daha böyük sualı ortaya qoyur: güclü alətin nəyə yarayacağına onu quran şirkət qərar verməlidirmi?",
+  "qeyd": "Şəffaflıq üçün: bu saytın mətnləri Anthropic-in Claude modeli ilə hazırlanır.",
+  "cixis": "2026-12-23T09:00",
+  "etibar": "qeyri-rəsmi",
+  "menbeler": [
+    {"ad": "The Hans India", "url": "https://www.thehansindia.com/tech/explained-why-anthropic-faces-backlash-and-declaude-movement-is-gaining-attention-1154079"}
+  ]
+}

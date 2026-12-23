@@ -1,0 +1,20 @@
+{
+  "id": "whatsapp-beta",
+  "tarix": "2026-12-23",
+  "movzu": "İstifadəçi yenilikləri",
+  "basliq": "WhatsApp mesajı vaxtına görə planlamağı asanlaşdırır, 24 saatlıq «Zaps» isə sınaqdadır",
+  "xulase": "Yeniliklər hələ beta mərhələsindədir və az sayda istifadəçidə görünür.",
+  "metn": [
+    "WABetaInfo-nun yazdığına görə, Android beta versiyasında çat panelinə mesaj planlama düyməsi əlavə olunub. Mesaj göndərilənə qədər mətni və vaxtı dəyişmək olur.",
+    "İkinci yenilik Zaps adlanır: çatda yuxarı sürüşdürüb foto və ya 12 saniyəyə qədər video çəkirsən, o, 24 saatdan sonra silinir. Skrinşot da bloklanır.",
+    "Üçüncüsü e-poçt xatırlatmasıdır. Telefonunuz oflayn olanda gözləyən çatların və buraxılmış zənglərin sayı poçtunuza gəlir. Mesajın mətni və göndərənin adı göstərilmir."
+  ],
+  "niye": "Azərbaycanda ən çox işlədilən yazışma tətbiqlərindən birində gündəlik vərdişləri dəyişə biləcək yeniliklərdir.",
+  "qeyd": "Hamı üçün nə vaxt açılacağı bilinmir, WhatsApp rəsmi elan verməyib.",
+  "cixis": "2026-12-23T09:00",
+  "etibar": "qeyri-rəsmi",
+  "menbeler": [
+    {"ad": "WABetaInfo", "url": "https://wabetainfo.com/whatsapp-is-rolling-out-a-tool-to-schedule-messages-on-android/"},
+    {"ad": "WABetaInfo (Zaps)", "url": "https://wabetainfo.com/whatsapp-introduces-instant-photos-and-videos-on-android/"}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "deepmind-nezaretci-agent",
+  "tarix": "2026-12-22",
+  "movzu": "Süni intellekt",
+  "basliq": "Google DeepMind süni intellekt agentlərinə «nəzarətçi agent» qoşdu",
+  "xulase": "Yeni sistem agentin hər addımını icradan əvvəl yoxlayır. Sınaqda gizli əmrlərlə aldatma hücumlarının uğuru təxminən üç dəfə azalıb.",
+  "metn": [
+    "Süni intellekt agentləri artıq fayl açır, sayt gəzir, kod işə salır. Google DeepMind onların təhlükəli addım atmasının qarşısını almaq üçün ayrıca nəzarət agenti hazırlayıb və ilk nəticələri paylaşıb.",
+    "Sistem əsas agentin etmək istədiyi hərəkəti baş verməzdən əvvəl yoxlayır. Bunun üçün sabit qaydalardan, lazım gələndə isə süni intellektin mühakiməsindən istifadə edir.",
+    "Google-un açıqlamasına görə, Gemini 3.8 Flash üzərində aparılan sınaqda mövcud qoruma ilə birlikdə uğurlu hücumların sayı təxminən üç dəfə azalıb. Şirkətin daxili iş axınlarında isə hərəkətlərin 99 faizə yaxını maneəsiz keçib, yəni nəzarət yalnız kiçik bir hissəyə müdaxilə edib."
+  ],
+  "niye": "Agentə poçtunuzu və ya fayllarınızı etibar etməzdən əvvəl onun kənar mətnlə aldadılmayacağına əmin olmaq lazımdır.",
+  "cixis": "2026-12-23T09:00",
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "Google", "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/"}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "senat-cip-ixraci",
+  "tarix": "2026-12-20T21:39",
+  "movzu": "Siyasət və çiplər",
+  "basliq": "ABŞ Senatı Çinə qabaqcıl çip satışını sərtləşdirən paketi yekdilliklə keçirdi",
+  "xulase": "Sənəd ən güclü süni intellekt çiplərinin rəqib ölkələrə ixracını məhdudlaşdırır və çiplərin harada olduğunun izlənməsini tələb edir.",
+  "metn": [
+    "ABŞ Senatı bazar günü, 20 dekabrda süni intellekt çiplərinin ixracına nəzarəti gücləndirən qanun paketini heç bir etiraz olmadan qəbul etdi. Paket əvvəlcə müdafiə büdcəsi ilə birlikdə getməli idi, amma o sənəd ilişib qaldığı üçün ayrıca səsverməyə çıxarıldı.",
+    "Paketdə əvvəllər ayrı-ayrı hazırlanmış üç təşəbbüs birləşib: AI Overwatch Act, Chip Security Act və MATCH Act. Sadə dillə desək, məqsəd üçdür: ən güclü çiplər Çin və İran kimi ölkələrə getməsin, oradakı şirkətlər çip istehsalı üçün avadanlıq ala bilməsin, istehsalçılar isə satdıqları qabaqcıl çiplərin yerini izləsin.",
+    "Təşəbbüs Nvidia ətrafındakı qalmaqaldan və çiplərin Çinə qaçaqmalçılıq yolu ilə aparılması barədə araşdırmalardan sonra sürətlənib."
+  ],
+  "niye": "Qayda qüvvəyə minsə, Konqres Nvidia və AMD kimi şirkətlərin Çinə çip satışına verilən lisenziyalara baxa və etiraz edə biləcək.",
+  "cixis": "2026-12-23T09:00",
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "CNBC", "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"},
+    {"ad": "TechCrunch", "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"}
+  ]
+}

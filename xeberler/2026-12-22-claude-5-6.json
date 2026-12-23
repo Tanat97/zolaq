@@ -1,0 +1,21 @@
+{
+  "id": "claude-5-6",
+  "tarix": "2026-12-22T01:24",
+  "movzu": "Süni intellekt",
+  "basliq": "Anthropic yeni Claude modellərini buraxdı, qoyduğu məhdudiyyət isə mübahisə yaratdı",
+  "xulase": "Opus 5.6 və Sonnet 5.6 əvvəlki qiymətə təqdim olundu. Opus 5.6 başqa dil modellərinin ilkin təlimi üzrə işlərdə kömək etmir.",
+  "metn": [
+    "Anthropic bazar ertəsi, 21 dekabrda Claude Opus 5.6 və Sonnet 5.6 modellərini təqdim etdi. Qiymətlər dəyişməyib: bir milyon token üçün Opus-da giriş 4, çıxış 20 dollar, Sonnet-də müvafiq olaraq 2 və 10 dollar. Sonnet 5.6 pulsuz istifadəçilər üçün əsas model oldu.",
+    "SiliconANGLE-in yazdığına görə, Opus 5.6 proqramlaşdırma üzrə FrontierCode 2.0 testində 57,6 faiz toplayıb. Müqayisə üçün, OpenAI-ın GPT-6.3 Astra modelinin nəticəsi 44,1, Google-un Gemini 4 Neon modelininki 46,2 faizdir. Artificial Analysis-in ofis işləri üzrə testində isə hər iki yeni model sələflərindən aşağı nəticə göstərib.",
+    "Mübahisə doğuran məqam ayrıdır: Opus 5.6 böyük dil modellərinin ilkin təliminə aid sorğuları köhnə modelə yönləndirir. Yahoo Finance-in yazdığına görə, Anthropic bununla təhlükəli modellərin yayılmasını məhdudlaşdırdığını deyir. Bir çox tənqidçi addımı rəqabətə zidd sayır. Hugging Face rəhbəri Clément Delangue isə qərarı çox pis adlandırıb və bunun dünyanı daha təhlükəli edəcəyini bildirib."
+  ],
+  "niye": "Süni intellekt şirkəti ilk dəfə deyil ki, təhlükəli mövzulara hədd qoyur. Amma bu dəfə hədd rəqiblərin və müstəqil tədqiqatçıların işinə toxunur.",
+  "qeyd": "Şəffaflıq üçün: bu saytın mətnləri Anthropic-in Claude modeli ilə hazırlanır.",
+  "cixis": "2026-12-23T09:00",
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "The Next Web", "url": "https://thenextweb.com/news/claude-opus-5-6-sonnet-5-6-anthropic-launch-safeguards"},
+    {"ad": "SiliconANGLE", "url": "https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/"},
+    {"ad": "Yahoo Finance", "url": "https://finance.yahoo.com/technology/article/anthropic-launches-claude-opus-56-and-sonnet-56-on-the-same-day-openai-debuts-new-model-214847850.html"}
+  ]
+}

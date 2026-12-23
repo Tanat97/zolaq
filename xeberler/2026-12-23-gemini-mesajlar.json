@@ -1,0 +1,18 @@
+{
+  "id": "gemini-mesajlar",
+  "tarix": "2026-12-23T02:39",
+  "movzu": "İstifadəçi yenilikləri",
+  "basliq": "Gemini telefonunuzdakı mesajların içində axtarış edə bilir",
+  "xulase": "«Qapının kodu nə idi?» kimi sualın cavabını köməkçi Google Messages yazışmalarınızdan tapır. Hələlik yalnız ABŞ-dadır.",
+  "metn": [
+    "Əvvəllər Gemini yalnız mesaj göndərirdi. İndi söhbətləri axtarır, qısa məzmununu çıxarır, uçuş məlumatı və ya qapı kodu kimi xırda detalları tapır. İstəsəniz, bunu Gmail, Calendar və Maps məlumatı ilə də birləşdirir.",
+    "Funksiya beta mərhələsindədir: ABŞ, ingilis dili, 18 yaşdan yuxarı istifadəçilər və Android 17 ilə işləyən flaqman telefonlar. Standart olaraq sönülüdür, Gemini-nin Connectors bölməsindən yandırılır."
+  ],
+  "niye": "Rahatlıqdır, amma köməkçiyə bütün şəxsi yazışmalarınızı oxumaq icazəsi vermək deməkdir.",
+  "cixis": "2026-12-23T09:00",
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "Google", "url": "https://support.google.com/gemini/answer/19072376"},
+    {"ad": "9to5Google", "url": "https://9to5google.com/2026/12/22/gemini-integration-google-messages-android/"}
+  ]
+}

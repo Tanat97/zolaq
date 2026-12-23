@@ -1,0 +1,18 @@
+{
+  "id": "nadella-kiber",
+  "tarix": "2026-12-21T14:55",
+  "movzu": "Şirkətlər və startaplar",
+  "basliq": "Nadella: süni intellektlə hücumlar biznes üçün daimi xərcə çevrilə bilər",
+  "xulase": "Microsoft rəhbəri kiberhücumları ucuz başlayan, söndürülməsi isə baha başa gələn yanğına bənzədir.",
+  "metn": [
+    "Satya Nadella LinkedIn-də yazıb ki, süni intellekt hücum etməyi ucuzlaşdırır, müdafiəni isə bahalaşdırır. Onun fikrincə, sistemlər düzəldildiyindən daha sürətlə sındırılır və bu, bütün şirkətlər üçün daimi vergiyə çevrilə bilər.",
+    "Təklifi belədir: ən güclü modellərə əvvəlcə müdafiəçilər çıxış əldə etsin, müdafiə alətləri maya dəyərinə yaxın qiymətə verilsin, şəbəkələr isə bir-birindən təcrid olunsun."
+  ],
+  "niye": "Böyük şirkət bu xərci çəkə bilər, kiçik biznes üçün isə hücumdan qorunmaq getdikcə çətinləşir.",
+  "video": {"ad": "Mövzu üzrə: Cognition's Alex Stamos on AI, cybersecurity (CNBC)", "url": "https://www.youtube.com/watch?v=asHmcvYfzRk"},
+  "cixis": "2026-12-23T09:00",
+  "etibar": "tək mənbə",
+  "menbeler": [
+    {"ad": "CNBC", "url": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html"}
+  ]
+}

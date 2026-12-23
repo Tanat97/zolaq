@@ -1,0 +1,19 @@
+{
+  "id": "sap-pigment",
+  "tarix": "2026-12-22T11:30",
+  "movzu": "Şirkətlər və startaplar",
+  "basliq": "SAP Parisin süni intellekt startapı Pigment-i almağa hazırlaşır",
+  "xulase": "Tərəflər eksklüziv danışıqlara başlayıb. Mediada qiymət təxminən 3 milyard kimi göstərilir, rəsmi rəqəm isə açıqlanmayıb.",
+  "metn": [
+    "Alman proqram nəhəngi SAP biznes planlaşdırma platforması Pigment-i almaq üçün eksklüziv danışıqlara başladığını elan etdi. 2019-cu ildə qurulan Paris startapı şirkətlərə büdcə və proqnozlarını süni intellekt agentlərinin köməyi ilə qurmağa imkan verir. Müştəriləri arasında Unilever, Siemens və Uber var.",
+    "Qiyməti tərəflər açıqlamayıb. CNBC məlumatlı mənbəyə istinadən 3 milyard dollar, Financial Times isə təxminən 3 milyard avro yazır. Rəqəm təsdiqlənsə, bu, SAP-ın 8 milyard dollarlıq Qualtrics alışından sonra ən böyük sövdələşməsi olacaq.",
+    "Pigment oktyabrda 250 milyon dollar investisiya cəlb edərkən 2,3 milyard dollar qiymətləndirilmişdi. Sövdələşmənin 2027-ci ilin birinci yarısında bağlanacağı gözlənilir."
+  ],
+  "niye": "Avropanın süni intellekt startapı üçün iri çıxış nadir hadisədir. SAP isə bununla planlaşdırma alətlərini agentlərlə yeniləmək istəyir.",
+  "cixis": "2026-12-23T09:00",
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "CNBC", "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html"},
+    {"ad": "The Next Web", "url": "https://thenextweb.com/news/sap-pigment-acquisition-exclusive-talks-3bn"}
+  ]
+}

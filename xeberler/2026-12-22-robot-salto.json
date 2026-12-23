@@ -1,0 +1,18 @@
+{
+  "id": "robot-salto",
+  "tarix": "2026-12-22",
+  "movzu": "Trendlər",
+  "basliq": "Çin robotu yerindən qalxıb üç dəfə fırlanan salto etdi",
+  "xulase": "EngineAI şirkətinin insan boyda T800 robotu əvvəl arxaya, sonra önə 1080 dərəcə fırlanır.",
+  "metn": [
+    "İnternetdə yayılan 23 saniyəlik videoda T800 qaçış götürmədən havaya qalxır, üç dəfə fırlanır və ayaq üstə enir. Robotun boyu təxminən 173 santimetrdir.",
+    "Şirkət kütləvi istehsal olunan tam ölçülü humanoid üçün bunun dünyada ilk olduğunu deyir, müstəqil təsdiqi yoxdur. Hərəkətin necə öyrədildiyi də açıqlanmayıb."
+  ],
+  "niye": "Salto evdə işə yaramır, amma güc və tarazlığın hansı səviyyəyə çatdığını yaxşı göstərir.",
+  "video": {"ad": "EngineAI T800 1080° Triple Flips (DPCcars)", "url": "https://www.youtube.com/watch?v=pUzeGR2NJQc"},
+  "cixis": "2026-12-23T09:00",
+  "etibar": "qeyri-rəsmi",
+  "menbeler": [
+    {"ad": "Need To Know", "url": "https://needtoknow.co.uk/2026/12/22/humanoid-robot-pulls-off-jaw-dropping-triple-somersault/"}
+  ]
+}

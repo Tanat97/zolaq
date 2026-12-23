@@ -1,0 +1,19 @@
+{
+  "id": "tramp-baxariq",
+  "tarix": "2026-12-23T02:15",
+  "movzu": "Siyasət və çiplər",
+  "basliq": "Trump çip qanununu imzalayıb-imzalamayacağını demədi",
+  "xulase": "Prezident sənədi yenicə aldığını və baxdığını bildirib. Konqres tətilə çıxdığı üçün onun susması da qanunu dayandıra bilər.",
+  "metn": [
+    "ABŞ prezidenti Donald Trump çərşənbə axşamı, 22 dekabrda jurnalistlərin sualına qəti cavab vermədi: qanunu yenicə aldığını, hələ baxdığını dedi. ABC News-un yazdığına görə, Trump The Wall Street Journal-a qanunun çip şirkətlərinin səhmlərini ucuzlaşdıra biləcəyindən narahat olduğunu deyib.",
+    "CNBC maraqlı bir detala diqqət çəkir. Hər iki palata il sonu tətilinə çıxıb. Bu vəziyyətdə prezident sənədi sadəcə imzalamasa, rəsmi veto qoymadan da onu qüvvədən sala bilər.",
+    "Qanun ABŞ administrasiyasının Çinə qabaqcıl çip ixracına icazə vermək səlahiyyətini məhdudlaşdırır, qaçaqmalçılığa qarşı tədbirləri gücləndirir və Konqresə daha çox nəzarət imkanı verir."
+  ],
+  "niye": "Konqresdəki yekdil dəstəyə baxmayaraq, qanunun taleyi hələ açıqdır. Çip bazarı üçün növbəti günlər həlledici olacaq.",
+  "cixis": "2026-12-23T09:00",
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "CNBC", "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"},
+    {"ad": "ABC News", "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "ios-27-3-1",
+  "tarix": "2026-12-21T23:54",
+  "movzu": "İstifadəçi yenilikləri",
+  "basliq": "iPhone-unuzu yeniləyin: iOS 27.3.1 təhlükəli boşluğu bağlayır",
+  "xulase": "Yeniləmədə yeni funksiya yoxdur, amma üç təhlükəsizlik boşluğu aradan qaldırılıb. Onlardan biri real hücumda işlədilmiş ola bilər.",
+  "metn": [
+    "Apple iOS 27.3.1 versiyasını buraxdı. Yeniləmə iPhone 11 və daha yeni modellərə, həmçinin bir sıra iPad-lərə aiddir.",
+    "Apple-ın dediyinə görə, ehtiyat nüsxə sistemindəki boşluq iOS 27.3-dən əvvəlki versiyalarda konkret şəxslərə qarşı çox mürəkkəb hücumda istifadə olunmuş ola bilər. İkinci boşluq brauzer mühərrikində idi: MacRumors yazır ki, o, IP ünvanını gizlədən funksiya açıq olanda belə ünvanı göstərə bilirdi.",
+    "Yeniləmək üçün: Ayarlar, Ümumi, Proqram Yeniləməsi."
+  ],
+  "niye": "Belə hücumlar adətən az adama yönəlir, amma boşluq açıqlanandan sonra köhnə versiyada qalmaq riski artır.",
+  "cixis": "2026-12-23T09:00",
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "Apple", "url": "https://support.apple.com/en-us/150281"},
+    {"ad": "MacRumors", "url": "https://www.macrumors.com/2026/12/21/ios-27-3-1-vulnerability-fix/"}
+  ]
+}

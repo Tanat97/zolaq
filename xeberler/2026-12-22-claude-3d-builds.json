@@ -1,0 +1,19 @@
+{
+  "id": "claude-3d-builds",
+  "tarix": "2026-12-22T00:34",
+  "movzu": "İstifadəçi yenilikləri",
+  "basliq": "Claude indi sözlə təsvir etdiyiniz əşyanın 3D modelini qurur",
+  "xulase": "3D Builds adlı beta funksiya fərdi hesablar üçün açılıb. Hazır modeli düzəltmək və ixrac etmək olur.",
+  "metn": [
+    "Anthropic yeni modelləri ilə birlikdə 3D Builds funksiyasını təqdim etdi. Lazım olan əşyanı adi sözlərlə təsvir edirsiniz, Claude onun üçölçülü modelini hazırlayır.",
+    "Sonra modeli söhbət vasitəsilə dəyişmək və fayl kimi çıxarmaq mümkündür. Funksiya hələ beta mərhələsindədir."
+  ],
+  "niye": "3D dizayn proqramı bilməyən adam da sadə bir detalı və ya oyuncağı özü hazırlaya bilər.",
+  "qeyd": "Şəffaflıq üçün: bu saytın mətnləri Anthropic-in Claude modeli ilə hazırlanır.",
+  "cixis": "2026-12-23T09:00",
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "Anthropic", "url": "https://claude.com/changelog"},
+    {"ad": "MacRumors", "url": "https://www.macrumors.com/2026/12/21/anthropic-claude-opus-5-6/"}
+  ]
+}

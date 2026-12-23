@@ -1,0 +1,19 @@
+{
+  "id": "suleyman-podkast",
+  "tarix": "2026-12-20",
+  "movzu": "İnvestorlar və müsahibələr",
+  "basliq": "Microsoft-un süni intellekt rəhbəri özünə podkast tətbiqi qurub, amma Copilot-la yox",
+  "xulase": "Mustafa Suleyman elmi məqalələri və bloq yazılarını 40 dəqiqəlik söhbətə çevirən tətbiqi Claude ilə hazırladığını deyib.",
+  "metn": [
+    "Microsoft AI rəhbəri Mustafa Suleyman 17 dekabrda çıxan Amol Rajan podkastında öz təcrübəsini bölüşüb. Qurduğu tətbiq elmi məqalə və bloq yazılarını toplayıb iki səsli, təxminən 40 dəqiqəlik buraxılışa çevirir. Maraqlısı odur ki, bunun üçün Microsoft-un öz köməkçisindən yox, Claude-dan istifadə edib.",
+    "Suleyman internetin keyfiyyətsiz süni intellekt məzmunu ilə dolması barədə narahatlığı bölüşmür və texnologiyanın insanları daha yaradıcı edəcəyinə inanır. Eyni zamanda 5–20 il ərzində kütləvi iş itkisi ehtimalından danışır."
+  ],
+  "niye": "Şirkət rəhbərinin rəqib məhsulu seçməsi bazarda hansı alətin nəyə yaradığı barədə səmimi işarədir.",
+  "qeyd": "Şəffaflıq üçün: bu saytın mətnləri Anthropic-in Claude modeli ilə hazırlanır.",
+  "video": {"ad": "Will AI Force Us to Adopt a Universal Basic Income? Microsoft's AI CEO", "url": "https://www.youtube.com/watch?v=fg_Wn7UjZDg"},
+  "cixis": "2026-12-23T09:00",
+  "etibar": "tək mənbə",
+  "menbeler": [
+    {"ad": "Windows Latest", "url": "https://www.windowslatest.com/2026/12/20/i-dont-see-the-ai-slop-thing-that-everyones-talking-about-says-microsofts-ai-ceo-who-built-his-own-podcast-app-with-claude-not-copilot/"}
+  ]
+}

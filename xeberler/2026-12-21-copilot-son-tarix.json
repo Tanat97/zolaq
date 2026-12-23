@@ -1,0 +1,18 @@
+{
+  "id": "copilot-son-tarix",
+  "tarix": "2026-12-21",
+  "movzu": "İstifadəçi yenilikləri",
+  "basliq": "Köhnə Copilot söhbətləriniz itməsin: son tarix 31 dekabrdır",
+  "xulase": "Şəxsi hesabla Copilot işlədənlər ilin sonuna qədər yeni versiyaya daxil olmalıdır, əks halda köhnə söhbətlər köçürülməyəcək.",
+  "metn": [
+    "Microsoft Copilot-un yeni versiyasına keçir. Şəxsi Microsoft, Google və ya Apple hesabı ilə girənlər uyğun söhbətlərini, şəkillərini və yaratdıqları məzmunu saxlamaq üçün 31 dekabra qədər copilot.com-a daxil olmalı, telefonda isə yeni tətbiqi yükləməlidir.",
+    "Podcasts və Deep Research funksiyaları hələ avqustda ləğv olunub. Planlı tapşırıqlar köçür, amma sönülü vəziyyətdə, onları əl ilə yandırmaq lazımdır."
+  ],
+  "niye": "Cəmi bir neçə gün qalıb. Microsoft yazır ki, bu tarixdən sonra məzmunu yeni versiyaya köçürmək olmayacaq.",
+  "cixis": "2026-12-23T09:00",
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "Microsoft", "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/learning/changes-microsoft-copilot-app"},
+    {"ad": "Windows Central", "url": "https://www.windowscentral.com/artificial-intelligence/microsoft-copilot/december-31-deadline-new-copilot-eligible-content"}
+  ]
+}

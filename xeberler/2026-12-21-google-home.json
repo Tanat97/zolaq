@@ -1,0 +1,18 @@
+{
+  "id": "google-home",
+  "tarix": "2026-12-21T23:15",
+  "movzu": "İstifadəçi yenilikləri",
+  "basliq": "Google Home-da ağıllı evi sözlə qurmaq olur",
+  "xulase": "İstədiyinizi yazırsınız, tətbiq avtomatlaşdırmanı özü hazırlayır. Funksiya Google Home Premium abunəçiləri üçündür.",
+  "metn": [
+    "Google Home yeniləməsində Help me create düyməsi artıq söhbət pəncərəsi açır. Məsələn, axşam işıqların necə yanmasını istədiyinizi yazır, sonra söhbətlə dəqiqləşdirirsiniz.",
+    "Ask Home köməkçisi yaxın həftələrdə hava, idman və xəbər suallarına da mənbə linki ilə cavab verəcək. Bu hissə əvvəlcə ABŞ-da, ingilis dilində, cihazlarını Gemini for Home köməkçisinə keçirənlər üçün açılır. Nest kameralarında video xətaları da azaldılıb."
+  ],
+  "niye": "Ağıllı ev qurmaq üçün menyularda itib-batmağa ehtiyac azalır.",
+  "cixis": "2026-12-23T09:00",
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "Google", "url": "https://support.google.com/googlehome/answer/15962877?hl=en"},
+    {"ad": "9to5Google", "url": "https://9to5google.com/2026/12/21/google-home-automations-help-me-create-update/"}
+  ]
+}

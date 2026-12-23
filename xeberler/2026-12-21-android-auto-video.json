@@ -1,0 +1,18 @@
+{
+  "id": "android-auto-video",
+  "tarix": "2026-12-21T22:30",
+  "movzu": "İstifadəçi yenilikləri",
+  "basliq": "Hansı maşınlarda Android Auto ilə YouTube-a baxmaq olar? Google siyahını açıqladı",
+  "xulase": "Hyundai, Kia, Nissan, Renault və Volvo-nun seçilmiş modelləri artıq dəstəkləyir. BMW və Škoda növbədədir.",
+  "metn": [
+    "Google Android Auto-da video göstərə bilən markaları dərc etdi: Genesis, Hyundai, Kia, Nissan, Renault, Alpine və Volvo. BMW, Cupra və Škoda 2027-ci ildə qoşulacaq. Əvvəlki siyahıda olan Ford, Mercedes-Benz və Tata isə indi görünmür, səbəbi deyilməyib.",
+    "Android 17 və ya daha yeni versiya lazımdır, hələlik yalnız YouTube işləyir. Video yalnız maşın dayananda göstərilir. Maşınınızı yoxlamaq üçün Android Auto ayarlarında «Parked video playback available» yazısını axtarın."
+  ],
+  "niye": "Elektromobil doldurarkən və ya kimisə gözləyərkən böyük ekran nəhayət işə yarayır.",
+  "cixis": "2026-12-23T09:00",
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "Google", "url": "https://support.google.com/androidauto/answer/19093605"},
+    {"ad": "9to5Google", "url": "https://9to5google.com/2026/12/21/google-confirms-what-vehicles-support-android-auto-video-apps-and-how-to-check/"}
+  ]
+}

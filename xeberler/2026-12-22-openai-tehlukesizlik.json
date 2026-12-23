@@ -1,0 +1,18 @@
+{
+  "id": "openai-tehlukesizlik",
+  "tarix": "2026-12-22",
+  "movzu": "Süni intellekt",
+  "basliq": "OpenAI üç ayda modellərin işini ən azı 41 dəfə dayandırdığını açıqladı",
+  "xulase": "Şirkətdə tədqiqat işi indi təhlükəsizlik əsaslandırması təsdiqlənmədən başlaya bilmir.",
+  "metn": [
+    "OpenAI daxili təhlükəsizlik qaydaları barədə yeni hesabat yayımladı. Artıq modelin işlədildiyi hər tədqiqat tapşırığı üçün əvvəlcədən təsdiqlənmiş təhlükəsizlik əsaslandırması lazımdır. Qaydaya Control Room adlı sistem avtomatik nəzarət edir.",
+    "Sentyabrdan noyabra qədər qabaqcıl modellərin təlimi zamanı işin ən azı 41 dəfə dayandırıldığı bildirilir. Bunlardan 33-nün səbəbi monitorinq və ya başqa nəzarət vasitələrindəki nasazlıq olub. Qalan 8 fasilə modelin davranışı ilə bağlı araşdırmalara görədir.",
+    "Şirkət bir təlim prosesinin təhlükəsizlik sənədini də bəzi hissələrini gizlətməklə ictimaiyyətə açıb."
+  ],
+  "niye": "Laboratoriyaların daxildə nə qədər problem gördüyü adətən bilinmir. Belə rəqəmlər kənar müşahidəçilərə mənzərəni qiymətləndirməyə kömək edir.",
+  "cixis": "2026-12-23T09:00",
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "OpenAI", "url": "https://openai.com/index/openai-safety-cases-update"}
+  ]
+}
