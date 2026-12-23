@@ -14,6 +14,7 @@
   "niye": "Agentlərə getdikcə daha çox iş tapşırılır, ona görə nəzarətin özünü də kənardan yoxlamaq lazımdır. Belə yoxlama zəif yerləri real problem yaranmamışdan üzə çıxarır.",
   "qeyd": "Rəqəmlər METR-in öz hesabatındandır. Bu mətn Anthropic-in Claude modeli ilə hazırlanıb.",
   "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Racks_Amravati_Data_Center.jpg/960px-Racks_Amravati_Data_Center.jpg", "ad": "PiDatacenters, CC BY-SA 4.0", "sehife": "https://commons.wikimedia.org/wiki/File:Racks_Amravati_Data_Center.jpg", "izah": "Arxiv fotosu: başqa şirkətin server zalı"},
+  "cixis": "2026-12-23T13:01",
   "etibar": "iki mənbə",
   "menbeler": [
     {"ad": "METR", "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"},
