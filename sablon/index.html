@@ -89,24 +89,24 @@ const AY="yanvar fevral mart aprel may iyun iyul avqust sentyabr oktyabr noyabr 
 const e=s=>String(s??"").replace(/[&<>"']/g,c=>"&#"+c.charCodeAt()+";");
 const url=u=>/^https:\/\//.test(u)?e(u):"#lent",host=u=>{try{return new URL(u).hostname.replace(/^www\./,"")}catch{return""}};
 const gun=t=>{const[y,m,d]=t.slice(0,10).split("-").map(Number);return{ad:d+" "+AY[m-1],il:y,hg:HG[new Date(y,m-1,d).getDay()]}};
-const saat=t=>t.length>10?t.slice(11,16):"",acar=x=>x.tarix.length>10?x.tarix:x.tarix+"T99";
+const saat=t=>t.length>10?t.slice(11,16):"",acar=x=>x.tarix.length>10?x.tarix:x.tarix+"T00";
 const c=x=>`--c:var(--${R[x.movzu]||"ai"})`,kicik=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ı/g,"i").replace(/ə/g,"e");
 HAMI.sort((a,b)=>acar(a)<acar(b)?-1:acar(a)>acar(b)?1:0);
 // Bakı vaxtı ilə yyyy-MM-ddTHH:mm; "cixis" vaxtı çatmayan xəbər hələ göstərilmir
 const baki=(ferq=0)=>new Date(Date.now()+144e5-ferq).toISOString().slice(0,16);
-let arxiv=false,movzu="",vid=false,tez=false,q="";
-const bas=()=>{if(X.length){const N=X.filter(x=>x.tarix>=hedd()),a=gun(N[0].tarix),b=gun(N[N.length-1].tarix);$("giris").textContent=`${a.ad} – ${b.ad} ${b.il}: ${N.length} xəbər, ən köhnədən ən təzəyə. Yeniliklər, trendlər və müsahibələr bir lentdə.`}
+let arxiv=false,movzu="",vid=false,tez=true,q="";
+const bas=()=>{if(X.length){const N=X.filter(x=>x.tarix>=hedd()),a=gun(N[0].tarix),b=gun(N[N.length-1].tarix);$("giris").textContent=`${a.ad} – ${b.ad} ${b.il}: ${N.length} xəbər, ən yenilər yuxarıda. Yeniliklər, trendlər və müsahibələr bir lentdə.`}
 const gozleyen=HAMI.filter(x=>x.cixis>baki()).sort((a,b)=>a.cixis<b.cixis?-1:1);
 $("novbe").textContent=gozleyen.length?`Növbəti xəbər: ${gozleyen[0].cixis.slice(11)}. Növbədə ${gozleyen.length} xəbər var.`:"Yeni xəbərlər gündə dörd dəfə hazırlanır.";
 { // çip lövhəsi: hər kvadrat bir xəbər
-const son=X.slice(-48),n=son.length,K=Math.max(4,Math.ceil(Math.sqrt(n*1.05))),S=Math.max(4,Math.ceil(n/K)),W=344/K,H=316/S,z=Math.min(W,H)/80;let s='<rect x="20" y="14" width="400" height="372" rx="34" fill="#cfc0ee"/><rect x="20" y="6" width="400" height="372" rx="34" fill="#f8f4ff"/>';
+const son=X.slice(-48).reverse(),n=son.length,K=Math.max(4,Math.ceil(Math.sqrt(n*1.05))),S=Math.max(4,Math.ceil(n/K)),W=344/K,H=316/S,z=Math.min(W,H)/80;let s='<rect x="20" y="14" width="400" height="372" rx="34" fill="#cfc0ee"/><rect x="20" y="6" width="400" height="372" rx="34" fill="#f8f4ff"/>';
 for(let i=0;i<7;i++){const p=62+i*50;s+=`<path d="M0 ${p}h20M420 ${p}h20" stroke="#b7a4e2" stroke-width="10"/>`}
 son.forEach((x,i)=>{const cx=48+(i%K)*W+W*.06,cy=34+Math.floor(i/K)*H+H*.06,w=W*.88,h=H*.88,l=(f,v)=>`M${cx+w*.2} ${cy+h*f}h${w*v}`;s+=`<a href="#${e(x.id)}" aria-label="${e(x.basliq)}"><title>${e(x.basliq)}</title><rect x="${cx}" y="${cy}" width="${w}" height="${h}" rx="${14*z}" style="fill:var(--${R[x.movzu]||"ai"})"/><path d="${l(.34,.6)}${l(.52,.28+i*7%24/80)}${l(.7,.18+i*11%30/80)}" stroke="#2d2540" stroke-opacity=".5" stroke-width="${4*z}" stroke-linecap="round"/></a>`});
 $("dies").innerHTML=s}};
 $("tools").innerHTML=["",...Object.keys(R)].map(m=>`<button type="button" data-m="${e(m)}" ${m?`style="--c:var(--${R[m]});--t:var(--ink)"`:""}>${m?e(m):"Hamısı"}</button>`).join("")+'<button type="button" id="vid">Videolu</button><button type="button" id="sira"></button><input id="axtar" type="search" placeholder="Xəbərlərdə axtar" aria-label="Xəbərlərdə axtar">';
 const lent=()=>{
  document.querySelectorAll("[data-m]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.m===movzu));
- $("vid").setAttribute("aria-pressed",vid);$("sira").textContent=tez?"Sıra: əvvəl təzə":"Sıra: əvvəl köhnə";
+ $("vid").setAttribute("aria-pressed",vid);$("sira").textContent=tez?"Sıra: əvvəl yeni":"Sıra: əvvəl köhnə";
  let L=X.filter(x=>(arxiv||q||x.tarix>=hedd())&&(!movzu||x.movzu===movzu)&&(!vid||x.video)&&(!q||kicik([x.basliq,x.xulase,...x.metn].join(" ")).includes(q)));
  if(tez)L=L.reverse();
  const G=new Map;L.forEach(x=>{const k=x.tarix.slice(0,10);G.has(k)?G.get(k).push(x):G.set(k,[x])});
