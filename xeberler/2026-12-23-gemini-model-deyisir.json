@@ -1,0 +1,19 @@
+{
+  "id": "gemini-model-deyisir",
+  "tarix": "2026-12-23T10:42",
+  "movzu": "İstifadəçi yenilikləri",
+  "vaciblik": 4,
+  "basliq": "Gemini istifadəçiləri seçdikləri modelin öz-özünə dəyişməsindən şikayətlənir",
+  "xulase": "Şikayətlərə görə, model və düşünmə səviyyəsi «Auto» və ya «Low»a qayıdır. Google problemi təsdiqləməyib.",
+  "metn": [
+    "Bəzi Gemini istifadəçiləri deyir ki, seçdikləri model və düşünmə səviyyəsi (modelin cavab üzərində nə qədər düşünəcəyini təyin edən ayar) öz-özünə «Auto» və ya «Low»a keçir. Şikayətlər Plus, Pro və Ultra abunəçilərindən gəlir, Android, iOS və veb versiyaya aiddir.",
+    "Deyilənə görə, problem söhbət tarixçəsi söndürüləndə və Temporary Chats-də, yəni müvəqqəti söhbətlərdə görünür. Android Authority-nin müəllifi bunu özündə görməyib. Hələlik ən sadə yol sual göndərməzdən əvvəl hansı modelin seçili olduğuna baxmaqdır."
+  ],
+  "niye": "Daha güclü model üçün pul ödəyirsinizsə, cavabı hansı modelin verdiyini bilmək vacibdir.",
+  "qeyd": "Məlumat istifadəçi şikayətlərinə əsaslanır. Google problemi təsdiqləməyib.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Googleplex_-_June_2019_%285881%29.jpg/960px-Googleplex_-_June_2019_%285881%29.jpg", "ad": "Gregory Varnum, CC BY-SA 4.0", "sehife": "https://commons.wikimedia.org/wiki/File:Googleplex_-_June_2019_(5881).jpg", "izah": "Arxiv fotosu: Google-un baş ofisi"},
+  "etibar": "qeyri-rəsmi",
+  "menbeler": [
+    {"ad": "Android Authority", "url": "https://www.androidauthority.com/gemini-model-selection-auto-switching-bug-3749481/"}
+  ]
+}

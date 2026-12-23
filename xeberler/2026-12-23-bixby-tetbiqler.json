@@ -1,0 +1,19 @@
+{
+  "id": "bixby-tetbiqler",
+  "tarix": "2026-12-23T10:36",
+  "movzu": "Trendlər",
+  "vaciblik": 4,
+  "basliq": "Sızmaya görə, Bixby tətbiqləri sizin yerinizə idarə etməyi öyrənir",
+  "xulase": "Bixby 5.0-ın test versiyasında köməkçinin tətbiqdə özü toxunub yaza bildiyi funksiya tapılıb. O, hələ işləmir.",
+  "metn": [
+    "SammyGuru-nun tapıntısına görə, Samsung-un köməkçisi Bixby-nin 5.0 test versiyasında «App automation» funksiyası var. İddia olunur ki, köməkçi tətbiqi özü açacaq, toxunacaq, yazacaq, ekranı sürüşdürəcək, siz isə izləyəcəksiniz. Hər tətbiqə ayrıca icazə veriləcək, «Take over» düyməsi nəzarəti sizə qaytaracaq.",
+    "Test versiyasında 22 tətbiq üçün təlimat tapılıb, aralarında Amazon, Uber və WhatsApp da var. Təlimata görə, köməkçi ödənişdən əvvəl dayanmalıdır. Funksiya hələ işləmir, Galaxy S27 ilə birlikdə çıxa bilər."
+  ],
+  "niye": "Köməkçilər sual cavablandırmaqdan iş görməyə keçir. Belə olanda icazə və ödəniş qaydaları funksiyanın özü qədər vacibdir.",
+  "qeyd": "Samsung-un təsdiqi barədə məlumatımız yoxdur. Test versiyasında görünən funksiya dəyişə və ya heç çıxmaya bilər.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Galaxy_S26_series.jpg/960px-Galaxy_S26_series.jpg", "ad": "Kyu3a, CC BY-SA 4.0", "sehife": "https://commons.wikimedia.org/wiki/File:Galaxy_S26_series.jpg", "izah": "Arxiv fotosu: indiki Galaxy S26 telefonları"},
+  "etibar": "qeyri-rəsmi",
+  "menbeler": [
+    {"ad": "Android Authority", "url": "https://www.androidauthority.com/bixby-app-automation-3749477/"}
+  ]
+}

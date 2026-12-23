@@ -1,0 +1,21 @@
+{
+  "id": "intel-cin-cipleri",
+  "tarix": "2026-12-22T20:46",
+  "movzu": "Siyasət və çiplər",
+  "vaciblik": 6,
+  "basliq": "Reuters: Çin şirkətləri Intel-in 2 milyondan çox süni intellekt çipi üçün öhdəlik götürüb",
+  "xulase": "Mənbələrə görə, müştərilər arasında ByteDance, Alibaba və Tencent var. Qəti sifariş hələ yoxdur.",
+  "metn": [
+    "Reuters adı açıqlanmayan mənbələrə istinadən yazır ki, bir qrup müştəri Intel-in Crescent Island adlı süni intellekt çiplərindən 2 milyondan çox almaq üçün öhdəlik götürüb. Onların arasında ByteDance, Alibaba və Tencent-in olduğu iddia edilir. Bu, hələ qəti sifariş deyil.",
+    "Mənbələrin məlumatına görə, bir çipin qiyməti 8–11 min dollardır. 2 milyon çip üçün bu, 16–22 milyard dollar edir. Kütləvi istehsal 2027-nin ikinci rübündə gözlənilir. Intel ildə 500 mindən çox çip verə biləcəyini deyib, hədəfi isə 1 milyondur. Yəni bu həcmi bir ilə çatdırmaq çətin görünür.",
+    "Intel adının açıqlanmasına razılıq verməyən müştəriləri şərh etməyib, o biri şirkətlər sorğuya cavab verməyib. ABŞ-ın yeni çip qanununun bu satışa necə təsir edəcəyi də aydın deyil."
+  ],
+  "niye": "Öhdəliklər sifarişə çevrilsə, Intel süni intellekt çipləri bazarında ciddi yer tuta bilər. Amma nəticə həm istehsal gücündən, həm də siyasətdən asılıdır.",
+  "qeyd": "Məlumat adı açıqlanmayan mənbələrə əsaslanır, şirkətlər onu təsdiqləməyib.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Intel_HQ.jpg/960px-Intel_HQ.jpg", "ad": "Sixflashphoto, CC BY-SA 4.0", "sehife": "https://commons.wikimedia.org/wiki/File:Intel_HQ.jpg", "izah": "Arxiv fotosu: Intel-in baş ofisi"},
+  "etibar": "qeyri-rəsmi",
+  "menbeler": [
+    {"ad": "Reuters (Investing.com)", "url": "https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561"},
+    {"ad": "TNW", "url": "https://thenextweb.com/news/intel-crescent-island-china-ai-chips-bytedance-alibaba-tencent-reuters"}
+  ]
+}

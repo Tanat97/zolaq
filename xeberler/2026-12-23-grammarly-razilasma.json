@@ -1,0 +1,22 @@
+{
+  "id": "grammarly-razilasma",
+  "tarix": "2026-12-23T06:37",
+  "movzu": "Şirkətlər və startaplar",
+  "vaciblik": 6,
+  "basliq": "Grammarly müəlliflərin adını icazəsiz işlətmək iddiasını 3–3,5 milyon dollarla bağlayır",
+  "xulase": "Alət süni intellektin məsləhətini tanınmış müəlliflərin adı ilə göstərirdi. Razılaşmanı hələ hakim təsdiqləməlidir.",
+  "metn": [
+    "Grammarly-nin ana şirkəti Superhuman «Expert Review» aləti ilə bağlı kollektiv iddianı bağlamağa razılaşıb. Əsas fond 3 milyon dollardır, üstünə ən çoxu 500 min dollar da gələ bilər. Son sözü hakim deyəcək.",
+    "Alət yazınıza süni intellektin hazırladığı məsləhəti verir, yanında isə tanınmış müəllifin adını göstərirdi. Müəlliflərdən icazə alınmamışdı. Təxminən 279 min ad göstərilib, aralarında Stephen King, Neil deGrasse Tyson və Kara Swisher də var idi. Bu rəqəm kompensasiya alacaq adamların sayı demək deyil.",
+    "İddianı jurnalist Julia Angwin qaldırıb. Funksiya martda söndürülüb. Superhuman pozuntuya yol verdiyini inkar edir, razılaşma təqsirin etirafı sayılmır. Engadget-in yazdığına görə, şirkət üç il ərzində oxşar funksiyanı qaytarsa, müəllifin razılığını almalı və ona haqq ödəməlidir."
+  ],
+  "niye": "Süni intellekt alətləri real adamların adından danışmağa başlayanda razılıq və haqq məsələsi ortaya çıxır. Bu iş həmin sərhədin harada çəkilə biləcəyini göstərir.",
+  "qeyd": "Nəşrlər 279 min rəqəmini fərqli izah edir: Unite.AI bunu göstərilən adların sayı kimi verir, Gizmodo isə modelin öyrədildiyi arxivlərlə bağlayır.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/IMAGES-2151_18.jpg/960px-IMAGES-2151_18.jpg", "ad": "Antony Trivet, CC BY-SA 4.0", "sehife": "https://commons.wikimedia.org/wiki/File:IMAGES-2151_18.jpg", "izah": "Arxiv fotosu: kompüterdə işləyən adam"},
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "Engadget", "url": "https://www.engadget.com/2354978/grammarly-settle-lawsuit-expert-review-ai-tool/"},
+    {"ad": "Gizmodo", "url": "https://gizmodo.com/grammarly-settles-with-authors-who-sued-it-for-creating-ai-doppelgangers-without-permission-2000855819"},
+    {"ad": "Unite.AI", "url": "https://www.unite.ai/superhuman-reaches-proposed-settlement-over-grammarlys-ai-experts/"}
+  ]
+}

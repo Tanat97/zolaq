@@ -1,0 +1,20 @@
+{
+  "id": "oss-scanner",
+  "tarix": "2026-12-22",
+  "movzu": "Süni intellekt",
+  "vaciblik": 5,
+  "basliq": "Anthropic: OSS Scanner-in açıq kodda göstərdiyi 21 min problem düzəldilib",
+  "xulase": "Şirkətin hesabatına görə, bu, göndərilən hesabatların 25 faizidir. Proqrama 594 açıq kodlu layihə qoşulub.",
+  "metn": [
+    "Anthropic OSS Scanner proqramının nəticələrini açıqlayıb. Skaner açıq kodlu layihələri, yəni kodu hamıya açıq olan proqramları yoxlayır və tapdığı problemi layihə sahiblərinə bildirir. Proqrama 594 layihə qoşulub.",
+    "Şirkətin dediyinə görə, 15 dekabra qədər 85 077 hesabat göndərilib, 21 337 problem düzəldilib. Skanerin yüksək və ya kritik saydığı 12 253 hesabatdan isə 4 378-i, yəni 36 faizi həll olunub. Düzəldilən problemlərdə median müddət 6,6 gündür: yarısı bundan tez, yarısı gec bağlanıb.",
+    "Düzəlişi qəbul edib koda əlavə edən layihə sahibləridir, amma hesabatların 84 faizi Claude-un yoxladığı hazır yamaqla, yəni düzəliş kodu ilə göndərilib. Onlar bu yamağı 17 faiz halda olduğu kimi, 49 faiz halda az dəyişikliklə qəbul ediblər. Rəqəmlərə ehtiyatla baxmaq lazımdır: bunlar skanerin hesabatlarıdır, ciddilik dərəcəsini də o verib. Anthropic özü də qeyd edir ki, proqrama qoşulan layihələr düzəliş etməyə daha meyilli ola bilər."
+  ],
+  "niye": "Gündəlik işlətdiyimiz proqramların çoxu açıq koda söykənir. Problemi tapmaq işin yarısıdır, onu düzəltməyə insanların vaxtı çatmalıdır.",
+  "qeyd": "Rəqəmlər Anthropic-in öz hesablamasıdır. Bu mətn Anthropic-in Claude modeli ilə hazırlanıb.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Html_php_java_source_code_%2838891650224%29.jpg/960px-Html_php_java_source_code_%2838891650224%29.jpg", "ad": "Markus Spiske from Forchheim, Bavaria Upper Franconia, CC0", "sehife": "https://commons.wikimedia.org/wiki/File:Html_php_java_source_code_(38891650224).jpg", "izah": "Arxiv fotosu: ekranda proqram kodu"},
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "Anthropic", "url": "https://www.anthropic.com/research/oss-scanner-dec-2026"}
+  ]
+}

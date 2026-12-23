@@ -1,0 +1,20 @@
+{
+  "id": "levine-robot",
+  "tarix": "2026-12-22",
+  "movzu": "İnvestorlar və müsahibələr",
+  "vaciblik": 5,
+  "basliq": "Sergey Levine: robot bir ilə IKEA mebelini yığa bilər, mənzil yığışdırmaq isə qat-qat çətindir",
+  "xulase": "Physical Intelligence-in həmtəsisçisi robotların yaxın gələcəyindən danışıb. Onun fikrincə, əsas məsələ alqoritmdən çox datadır.",
+  "metn": [
+    "UC Berkeley professoru, Physical Intelligence-in həmtəsisçisi Sergey Levine Dwarkesh Patel-in podkastına qonaq olub. O, robotun bir il ərzində qutudan çıxan IKEA mebelini yığmasını mümkün sayır, amma bunun çox şərti olduğunu da deyir. İstənilən mebeldən, yoxsa əvvəlcədən seçilmiş dəstdən söhbət getməsi çox şeyi dəyişir.",
+    "Mənzil yığışdırmaq isə onun gözündə bundan qat-qat çətin işdir. Levine əsas maneəni ümumiləşdirmədə görür: robot öyrəndiyini tanış olmayan şəraitdə də tətbiq edə bilməlidir.",
+    "Onun fikrincə, robotun nə bacaracağını alqoritmdən çox data müəyyən edir. Artıq işə buraxılmış robotların təcrübəsi də vacib data mənbəyidir. Gələcəkdə isə o, tək bir insanabənzər robot yox, müxtəlif işlər üçün müxtəlif robotlar görür."
+  ],
+  "niye": "Robotlar haqqında böyük vədlər çoxdur. Sahənin içindən gələn bu baxış nəyin yaxın, nəyin uzaq olduğunu ayırmağa kömək edir.",
+  "qeyd": "Bunlar Levine-in şəxsi proqnozudur. O, robot sahəsində işləyən şirkətin həmtəsisçisidir.",
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "Dwarkesh Podcast", "url": "https://www.dwarkesh.com/p/sergey-levine-2"}
+  ],
+  "video": {"ad": "Are the big labs about to eat robotics? – Sergey Levine", "url": "https://www.youtube.com/watch?v=ZEheHVY89Iw"}
+}

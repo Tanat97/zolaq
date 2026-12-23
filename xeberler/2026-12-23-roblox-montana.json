@@ -1,0 +1,23 @@
+{
+  "id": "roblox-montana",
+  "tarix": "2026-12-23T09:25",
+  "movzu": "Şirkətlər və startaplar",
+  "vaciblik": 8,
+  "basliq": "Roblox uşaqların təhlükəsizliyi işində Montana ilə 11,1 milyon dollara razılaşıb",
+  "xulase": "Razılaşmanı hələ məhkəmə təsdiqləməlidir. Şirkətə qarşı ABŞ-da ayrıca federal iddia da qaldırılıb.",
+  "metn": [
+    "Montana ştatının baş prokuroru Austin Knudsen oyun platforması Roblox ilə razılaşma əldə olunduğunu elan edib. Ştatın iddiasına görə, böyüklər platformada yetkinlik yaşına çatmayanları hədəfə alıb. Şirkət 11,1 milyon dollar ödəməyə razılaşıb, amma sənəd məhkəmənin təsdiqini gözləyir.",
+    "Free Press Journal yazır ki, ödəniş dörd ilə bölünür, birinci il 3,6 milyon dollar nəzərdə tutulur. Yaşı yoxlamaq üçün istifadəçinin öz dediyi kifayət etməyəcək, böyüklərlə uşaqların yazışması da məhdudlaşacaq. Dinləmə 22 yanvardadır. Pulu Montana Online Safety Council idarə edəcək.",
+    "Bundan ayrı bir iş də var. ABŞ-ın Federal Ticarət Komissiyası (FTC), Pensilvaniya və Yuta ştatları Roblox-u və şirkətin rəhbəri David Baszucki-ni Yutadakı federal məhkəməyə verib. Onların iddiasına görə, şirkət çat filtrləri və valideyn nəzarəti barədə valideynləri çaşdırıb. Bu iddia sübut olunmayıb, Roblox onunla razı deyil."
+  ],
+  "niye": "Uşağınız Roblox oynayırsa, platformanın yaş yoxlaması və yazışma qaydalarının necə dəyişdiyini izləməyə dəyər. Belə razılaşmalar başqa platformalar üçün də nümunə ola bilər.",
+  "qeyd": "Rəsmi açıqlamada məbləğ yuvarlaq, 11 milyon dollar kimi göstərilib. Dəqiq məbləğ, böyüklərin uşaqları hədəfə alması iddiası, ödəniş qrafiki və dinləmə tarixi Free Press Journal-ın məlumatıdır.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/MK01795_Montana_State_Capitol.jpg/960px-MK01795_Montana_State_Capitol.jpg", "ad": "Martin Kraft, CC BY-SA 3.0", "sehife": "https://commons.wikimedia.org/wiki/File:MK01795_Montana_State_Capitol.jpg", "izah": "Arxiv fotosu: Montana ştatının Kapitoli binası"},
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "Montana Ədliyyə Departamenti (EIN Presswire)", "url": "https://www.einpresswire.com/article/964481245/attorney-general-knudsen-announces-11-million-settlement-with-a-video-game-developer-for-harming-minors"},
+    {"ad": "Free Press Journal", "url": "https://www.freepressjournal.in/tech/roblox-to-pay-111-million-to-settle-montana-child-safety-claims"},
+    {"ad": "FTC", "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety"},
+    {"ad": "TechCrunch", "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/"}
+  ]
+}
