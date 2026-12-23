@@ -78,7 +78,7 @@ async function gonder(d) {
 const kadr = x => x.sekil?.url || (yt(x.video?.url) ? `https://i.ytimg.com/vi/${yt(x.video.url)}/hqdefault.jpg` : "");
 const siyahi = () => {
   const q = kicik($("axtar").value.trim()), v = $("veziyyet").value, t = baki();
-  const L = X.filter(f => (!q || kicik(f.x.basliq).includes(q)) && (!v || (v === "n") === (f.x.cixis > t))).sort((a, b) => a.x.tarix < b.x.tarix ? 1 : -1);
+  const L = X.filter(f => (!q || kicik(f.x.basliq).includes(q)) && (!v || (v === "n") === (f.x.cixis > t))).sort((a, b) => ((a.x.cixis || "") + a.x.tarix) < ((b.x.cixis || "") + b.x.tarix) ? 1 : -1);
   $("say").textContent = `${X.length} xəbər, ${X.filter(f => f.x.cixis > t).length} növbədə`;
   $("siyahi").replaceChildren(...L.map(f => {
     const k = kadr(f.x), b = el("button", { className: "d", type: "button", textContent: "Redaktə et" });
