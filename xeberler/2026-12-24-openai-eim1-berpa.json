@@ -14,6 +14,7 @@
   "niye": "Söhbət təkcə modelin qəribə davranışından getmir. Qanuni girişi olan bir nəfər qorumanı dəyişə bilirsə, nəzarət insanları da əhatə etməlidir.",
   "qeyd": "Əvvəlki xəbərimizdə hadisə, OpenAI-ın ilk açıqlamasına uyğun olaraq, səhv ayar kimi təqdim olunmuşdu.",
   "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/OpenAI_logo_with_magnifying_glass_%2852916339167%29.jpg/960px-OpenAI_logo_with_magnifying_glass_%2852916339167%29.jpg", "ad": "Jernej Furman from Slovenia, CC BY 2.0", "sehife": "https://commons.wikimedia.org/wiki/File:OpenAI_logo_with_magnifying_glass_(52916339167).jpg", "izah": "Arxiv fotosu: OpenAI-ın saytı"},
+  "cixis": "2026-12-24T13:04",
   "etibar": "rəsmi mənbə",
   "menbeler": [
     {"ad": "OpenAI (insident hesabatı)", "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"},
