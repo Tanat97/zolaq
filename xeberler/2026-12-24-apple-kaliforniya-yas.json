@@ -1,0 +1,23 @@
+{
+  "id": "apple-kaliforniya-yas",
+  "tarix": "2026-12-24T03:10",
+  "movzu": "İstifadəçi yenilikləri",
+  "vaciblik": 7,
+  "basliq": "Kaliforniyada 18 yaşdan kiçiklərin yeni Apple hesabında yaşı valideyn təsdiqləyəcək",
+  "xulase": "Qayda 1 yanvar 2027-dən işə düşür. Tətbiqlər yaş kateqoriyasını öyrənə biləcək, dəqiq doğum tarixi isə paylaşılmayacaq.",
+  "metn": [
+    "1 yanvar 2027-dən Kaliforniyada 18 yaşdan kiçik istifadəçi yeni Apple hesabı açanda onun yaşını valideyn və ya qəyyum təsdiqləməlidir.",
+    "Həmin tarixdən açılan yeni hesabların yaş kateqoriyası tətbiqlərə də ötürüləcək: tərtibatçı soruşanda sistem onu avtomatik paylaşır. Bunun üçün Declared Age Range API adlı alət işləyir. 9to5Mac-ə görə, dəqiq doğum tarixi paylaşılmır.",
+    "Yenilik Kaliforniyada açılan yeni hesablara aiddir və hesab yaradılarkən qarşıya çıxır. Yaş kateqoriyasının paylaşılması üçün iOS, iPadOS və ya macOS-un 27.3 və daha yuxarı versiyası lazımdır.",
+    "Alabamada oxşar qanun 1 yanvarda qüvvəyə minir, amma ştatın qaydaları yekunlaşmadığı üçün Apple tətbiqi dayandırıb. İndoneziya və BƏƏ üçün də tələblər gözlənilir, tarix hələ yoxdur."
+  ],
+  "niye": "Yaş yoxlaması ayrı-ayrı tətbiqlərdən hesabın özünə keçir. Valideyn üçün bu daha sadə ola bilər, tətbiqlər isə uşaqla işlədiyini bilməyə daha yaxın olur.",
+  "qeyd": "Apple yazır ki, iOS 18, iPadOS 18 və daha köhnə versiyalarda işləyən mövcud hesablara təsir olmayacaq. Kaliforniyadakı digər mövcud hesablar barədə ayrıca cümlə tapmamışıq. Mənbələrdə Azərbaycanın adı çəkilmir.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Apple_Inc._Headquarters._Cupertino%2C_CA_-_panoramio.jpg/960px-Apple_Inc._Headquarters._Cupertino%2C_CA_-_panoramio.jpg", "ad": "Robert Barlow, CC BY 3.0", "sehife": "https://commons.wikimedia.org/wiki/File:Apple_Inc._Headquarters._Cupertino,_CA_-_panoramio.jpg", "izah": "Arxiv fotosu: Apple-ın Kaliforniyanın Cupertino şəhərindəki ofisi"},
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "Apple", "url": "https://developer.apple.com/support/age-assurance/"},
+    {"ad": "MacRumors", "url": "https://www.macrumors.com/2026/12/23/apple-account-rules-california/"},
+    {"ad": "9to5Mac", "url": "https://9to5mac.com/2026/12/23/apple-details-age-assurance-requirements-for-california-alabama-rollout-paused/"}
+  ]
+}

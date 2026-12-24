@@ -1,0 +1,25 @@
+{
+  "id": "abs-cin-barisiq",
+  "tarix": "2026-12-24T01:05",
+  "movzu": "Siyasət və çiplər",
+  "vaciblik": 9,
+  "basliq": "Bessent və Greer: ABŞ-ın Çinlə ticarət barışığı 6 ay uzadılır",
+  "xulase": "ABŞ tərəfinin dediyinə görə, barışıq 10 iyul 2027-yədək qüvvədə qalacaq. Al Jazeera xəbəri dərc edəndə Çin bunu hələ təsdiqləməmişdi.",
+  "metn": [
+    "ABŞ Çinlə ticarət barışığının 6 ay uzadıldığını açıqlayıb: yeni müddət 10 yanvar 2027-də başlayır, 10 iyulda bitir. Bunu maliyyə naziri Scott Bessent və ticarət nümayəndəsi Jamieson Greer birgə bəyanatla elan ediblər. Onların sözünə görə, bu addım iqtisadiyyatı lüzumsuz pozuntudan qoruyur.",
+    "İlkin razılaşma 2025-ci ilin oktyabrında Busanda əldə olunmuşdu. Trump deyir ki, tərəflər tariflərdə gərginliyi artırmaqdan çəkinəcək. Çinin Vaşinqtondakı səfirliyi isə Al Jazeera-nın sorğusuna dərhal cavab verməyib.",
+    "Çip mübahisəsi açıq qalır. Konqresin hər iki palatası Çinə qabaqcıl AI çiplərinin satışını məhdudlaşdıran qanun layihəsini qəbul edib. Trump onu imzalayacağına söz verməyib, Çin isə cavab tədbiri ilə hədələyib.",
+    "10 yanvarda daha bir müddət bitir. ABŞ qara siyahıya saldığı şirkətlərin törəmələrinə aid qaydanı həmin günədək dayandırıb. CNBC-yə görə, bu fasilənin uzadılıb-uzadılmayacağı bilinmir."
+  ],
+  "niye": "Barışıq iki ölkə arasında yeni tarif dalğası riskini azaldır. Amma çiplər ayrıca mübahisə mövzusu olaraq qalır və gərginliyi yenidən artıra bilər.",
+  "qeyd": "Çinin 2025-ci ilin oktyabrında elan etdiyi geniş nadir torpaq qaydalarının dayandırılması da 10 yanvarda bitir. Onun da uzadıldığını təsdiqləyən Çin mənbəyi tapmamışıq.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/P20260528AM-0092_Treasury_Secretary_Scott_Bessent_holds_a_White_House_Press_Briefing.jpg/960px-P20260528AM-0092_Treasury_Secretary_Scott_Bessent_holds_a_White_House_Press_Briefing.jpg", "ad": "The White House, Public domain", "sehife": "https://commons.wikimedia.org/wiki/File:P20260528AM-0092_Treasury_Secretary_Scott_Bessent_holds_a_White_House_Press_Briefing.jpg", "izah": "Arxiv fotosu: Scott Bessent Ağ Evdə, may 2026"},
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "CNBC", "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"},
+    {"ad": "Reuters (Yahoo Finance)", "url": "https://ca.finance.yahoo.com/news/us-china-agree-6-month-211850006.html"},
+    {"ad": "Al Jazeera", "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"},
+    {"ad": "Reuters (nadir torpaq)", "url": "https://finance.yahoo.com/energy/articles/exclusive-china-weighs-broader-rare-083943847.html"}
+  ],
+  "video": {"ad": "Bessent and Greer announce six-month extension of U.S.-China trade truce", "url": "https://www.cnbc.com/video/2026/12/23/bessent-and-greer-announce-six-month-extension-of-u-s-china-trade-truce.html"}
+}

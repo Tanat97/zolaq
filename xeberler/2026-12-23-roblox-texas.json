@@ -1,0 +1,24 @@
+{
+  "id": "roblox-texas",
+  "tarix": "2026-12-23T23:55",
+  "movzu": "Şirkətlər və startaplar",
+  "vaciblik": 8,
+  "basliq": "Roblox Texasla 75 milyon dollarlıq razılaşmaya gedir, çat üçün yaş yoxlaması tələb olunacaq",
+  "xulase": "Razılaşmanı Texasın baş prokuroru Ken Paxton elan edib. Roblox iddiaları rədd edir, sənədi isə hakim hələ imzalamalıdır.",
+  "metn": [
+    "Texasın baş prokuroru Ken Paxton oyun platforması Roblox-la 75 milyon dollarlıq razılaşma elan edib. Ştat şirkəti 2025-ci ilin noyabrında aldadıcı ticarət qanunu əsasında məhkəməyə vermişdi. Şirkətin şərtlərə necə əməl etdiyini müstəqil tərəf yoxlayacaq.",
+    "PPC Land-ın oxuduğu sənədə görə, çatdan istifadə etmək istəyən hər kəs yaş yoxlamasından keçməlidir, doğum tarixini yazmaq yetmir. Böyüklər 16 yaşdan kiçiklərlə yalnız «Trusted Friends» (etibarlı dostlar) siyahısında olduqda yazışa bilər.",
+    "Pul beş hissəyə bölünüb: ilk 15 milyon dollar 3 fevral 2027-dək, sonra 2027–2030-cu illərdə hər sentyabrın 1-də daha 15 milyon. Başqa böyük ştat uşaq başına daha çox pul alsa, müəyyən şərtlərlə Roblox fərqi Texasa da ödəyəcək. Müqayisə üçün: daha əvvəl yazdığımız Montana razılaşması 11,1 milyon dollar idi.",
+    "Həmin sənəddə Roblox iddiaları rədd edir və günahını etiraf etmir. Razılaşmanı hakim hələ imzalamalıdır."
+  ],
+  "niye": "Ştatlar bir-birinin ardınca Roblox-dan həm pul, həm də uşaqlar üçün konkret qoruma tələb edir. Texas şərtləri növbəti razılaşmalar üçün ölçü ola bilər.",
+  "qeyd": "Prokurorluq 13 yaşdan kiçiklərə standart ekran vaxtı həddi olacağını deyir. PPC Land-a görə isə sənəddə həddi valideyn qoya bilər.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Roblox_HQ_at_2850_South_Delaware_Street.jpg/960px-Roblox_HQ_at_2850_South_Delaware_Street.jpg", "ad": "BrokenSegue, CC BY-SA 4.0", "sehife": "https://commons.wikimedia.org/wiki/File:Roblox_HQ_at_2850_South_Delaware_Street.jpg", "izah": "Roblox-un baş ofisi"},
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "Texas baş prokurorluğu (WTAW)", "url": "https://wtaw.com/attorney-general-paxton-secures-75-million-settlement-with-roblox-to-protect-children-from-online-exploitation-by-requiring-sweeping-child-safety-reforms/"},
+    {"ad": "PPC Land", "url": "https://ppc.land/roblox-to-pay-texas-75m-and-more-if-another-state-bargains-better/"},
+    {"ad": "Free Press Journal (Montana)", "url": "https://www.freepressjournal.in/tech/roblox-to-pay-111-million-to-settle-montana-child-safety-claims"},
+    {"ad": "TipRanks", "url": "https://www.tipranks.com/news/the-fly/texas-ag-announces-75m-settlement-with-roblox-over-child-safety-reforms-thefly-news"}
+  ]
+}

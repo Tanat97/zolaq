@@ -1,0 +1,21 @@
+{
+  "id": "openai-intel-mac",
+  "tarix": "2026-12-24T02:26",
+  "movzu": "İstifadəçi yenilikləri",
+  "vaciblik": 6,
+  "basliq": "OpenAI yanvarın 15-də Intel çipli Mac-lərdə ChatGPT tətbiqinin dəstəyini bitirir",
+  "xulase": "Quraşdırılmış versiyalar söndürülmür, amma uyğunluq və düzəlişlərə zəmanət qalmır. Qərar Codex alətlərinə də aiddir.",
+  "metn": [
+    "OpenAI 15 yanvar 2027-də Intel çipli Mac-lərdə üç məhsulun rəsmi dəstəyini dayandırır: ChatGPT masaüstü tətbiqi, proqramçılar üçün Codex CLI və kod redaktorlarına qoşulan Codex IDE əlavəsi.",
+    "Artıq quraşdırdığınız versiya söndürülmür. Sadəcə, həmin gündən sonra uyğunluğa və xətaların düzəldilməsinə zəmanət yoxdur. OpenAI-a görə, adi söhbətlər üçün ChatGPT-nin veb versiyası qalır.",
+    "Mac-inizin hansı çiplə işlədiyini belə yoxlayın: Apple menyusu > About This Mac. «Chip» yazılıbsa, kompüter Apple silicon-dur, yəni Apple-ın öz çipi ilə işləyir. «Processor» yazılıbsa, Intel-dir. Apple silicon Mac-də tətbiqin Intel versiyasını işlədirsinizsə, yerli versiyanı qura bilərsiniz."
+  ],
+  "niye": "Köhnə Mac istifadəçisinin hazırlaşmağa az vaxtı qalıb. Xüsusən işini Codex üzərində quranlar alternativi əvvəlcədən düşünməlidir.",
+  "qeyd": "Elan yeni deyil: 9to5Mac-ə görə, buraxılış qeydi 18 dekabr tarixlidir.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/OpenAI_OpenAI_on_a_phone.jpg/960px-OpenAI_OpenAI_on_a_phone.jpg", "ad": "Focal Foto, CC BY-SA 4.0", "sehife": "https://commons.wikimedia.org/wiki/File:OpenAI_OpenAI_on_a_phone.jpg", "izah": "Təsviri foto: OpenAI loqosu telefonda"},
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "OpenAI", "url": "https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex"},
+    {"ad": "9to5Mac", "url": "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month/"}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "aether-android-mac",
+  "tarix": "2026-12-24T02:35",
+  "movzu": "Trendlər",
+  "vaciblik": 4,
+  "basliq": "Aether bəzi sadə Android tətbiqlərini Mac-də emulyatorsuz açır",
+  "xulase": "Açıq mənbəli eksperimental layihənin ilk açıq betası 14 tətbiqi işlədir. Gündəlik istifadəyə hələ hazır deyil.",
+  "metn": [
+    "Tərtibatçı Italo Souza Matos-un açıq mənbəli Aether layihəsi bəzi Android tətbiqlərini Apple silicon Mac-lərdə (Apple-ın öz çipi ilə işləyən modellərdə) emulyator və virtual maşın olmadan açır. İlk açıq beta 14 sadə tətbiqi işlədir, o cümlədən Fossify Calculator, Markor və Fossify Gallery. Hər tətbiqin öz ikonu və pəncərəsi var, onu Dock-a da qoymaq olur.",
+    "Google Play xidmətləri, səs-video, kamera və şəbəkə hələ plandadır. Sınamaq üçün macOS 27 və Terminal-la işləmək bacarığı lazımdır, layihə GitHub-dadır. Səhifəsində gündəlik istifadəyə hazır olmadığı yazılıb və etibarsız APK, yəni Android quraşdırma faylı açmamaq tövsiyə olunur."
+  ],
+  "niye": "Layihə böyüsə, Android tətbiqləri Mac-də adi proqram kimi işləyə bilər. Hələlik bu, maraqlı təcrübədir, hazır alət yox.",
+  "etibar": "qeyri-rəsmi",
+  "menbeler": [
+    {"ad": "Android Authority", "url": "https://www.androidauthority.com/aether-android-apps-macos-without-emulator-3749865/"},
+    {"ad": "GitHub", "url": "https://github.com/DIMAAGR/Aether"}
+  ],
+  "video": {"ad": "Mostrando meu projeto Aether: Rodando Apps android diretamente no Mac - Atualização #2", "url": "https://www.youtube.com/watch?v=gexnh5C6oqQ"}
+}

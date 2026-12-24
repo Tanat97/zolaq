@@ -1,0 +1,19 @@
+{
+  "id": "youtube-bufer",
+  "tarix": "2026-12-24T00:26",
+  "movzu": "Trendlər",
+  "vaciblik": 5,
+  "basliq": "Bəzi istifadəçilər YouTube-da videoların yavaş yükləndiyindən şikayətlənir",
+  "xulase": "Şikayətlər bir neçə ölkədən gəlir, Premium abunəçiləri də var. Google problemi təsdiqləməyib.",
+  "metn": [
+    "Reddit-də və Google-un dəstək forumunda istifadəçilər YouTube-un yavaş yükləndiyini, videonun tez-tez dayanıb buferləndiyini (növbəti hissəni gözlədiyini) və keyfiyyətin düşdüyünü yazır. Şikayətlər ABŞ, Kanada, Almaniya və Avstraliyadandır, həm kompüterə, həm də mobil cihazlara aiddir. Çoxunun dediyinə görə, interneti sürətlidir və başqa xidmətlər normal işləyir.",
+    "Problem reklam bloklayıcısı işlətməyən bəzi Premium abunəçilərində də var. Bir istifadəçidə sürət təxminən 250 Kbps-ə düşüb. VPN bəzilərinə kömək edib, amma müvəqqəti. Google problemi təsdiqləməyib, səbəbi və miqyası məlum deyil."
+  ],
+  "niye": "Sizdə də video ilişirsə, günah mütləq internetinizdə olmaya bilər. Başqa xidmətləri yoxlamaq fərqi görməyə kömək edir.",
+  "qeyd": "Xəbər istifadəçi şikayətlərinə əsaslanır, onları müstəqil yoxlamamışıq.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/YouTube_2024.svg/960px-YouTube_2024.svg.png", "ad": "Google, Inc., Public domain", "sehife": "https://commons.wikimedia.org/wiki/File:YouTube_2024.svg", "logo": true},
+  "etibar": "qeyri-rəsmi",
+  "menbeler": [
+    {"ad": "Android Authority", "url": "https://www.androidauthority.com/youtube-buffering-playback-issues-3749843/"}
+  ]
+}

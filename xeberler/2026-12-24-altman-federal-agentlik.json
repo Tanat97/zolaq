@@ -1,0 +1,23 @@
+{
+  "id": "altman-federal-agentlik",
+  "tarix": "2026-12-24T02:19",
+  "movzu": "Süni intellekt",
+  "vaciblik": 8,
+  "basliq": "Sam Altman ABŞ-da ən güclü AI sistemlərinə nəzarət edən federal agentlik təklif edir",
+  "xulase": "OpenAI rəhbəri istəyir ki, imkan həddini keçən şirkət əvvəlcə sisteminin təhlükəsizliyini əsaslandırsın. Bu, hələ yalnız təklifdir.",
+  "metn": [
+    "Sam Altman X-də ABŞ-da süni intellekt üzrə federal agentlik yaratmaq təklifini açıqlayıb. Onun iki vəzifəsi olmalıdır: insanları ciddi zərərdən qorumaq və AI-ın faydasını geniş kütləyə çatdırmaq.",
+    "Altman-ın təklifinə görə, nəzarət hamıya aid olmamalıdır. Söhbət ən qabaqcıl sistemləri quran bir neçə şirkətdən və fəlakətli zərər vura biləcək sistemlərdən gedir. Agentlik imkan hədləri qoymalıdır. Həddi keçmək istəyən şirkət «safety case», yəni sistemin təhlükəsizliyini əsaslandıran sənəd təqdim etməlidir.",
+    "Altman-a görə, agentlik nəticədə AI-ın insandan nə qədər ağıllı ola biləcəyinə də hədd qoymalı olacaq. İnsanın öz imkanları artdıqca bu hədd qalxa bilər.",
+    "O, agentliyi sabit qanundan üstün sayır, çünki texnologiya tez dəyişir. Altman ayrı-ayrı ştat qaydaları əvəzinə milli çərçivəni dəstəkləyir. Belə çərçivə olmasa, Kaliforniya və digər ştatlarla işləməyə davam edəcəyini deyir."
+  ],
+  "niye": "Təklif nəzarət altına düşəcək şirkətlərdən birinin rəhbərindən gəlir. Ona görə hədləri kimin və necə müəyyən edəcəyi əsas sual olacaq.",
+  "qeyd": "Altman-ın postunu birbaşa yox, nəşrlər vasitəsilə oxumuşuq.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Isaac_Herzog_meeting_with_Sam_Altman%2C_June_2023_%28GPOABG539%29.jpeg/960px-Isaac_Herzog_meeting_with_Sam_Altman%2C_June_2023_%28GPOABG539%29.jpeg", "ad": "Amos Ben Gershom, CC BY-SA 3.0", "sehife": "https://commons.wikimedia.org/wiki/File:Isaac_Herzog_meeting_with_Sam_Altman,_June_2023_(GPOABG539).jpeg", "izah": "Arxiv fotosu: Sam Altman (sağda) İsrail prezidenti Isaac Herzog ilə, iyun 2023"},
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "TechCrunch", "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"},
+    {"ad": "SiliconANGLE", "url": "https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/"},
+    {"ad": "TheWrap", "url": "https://thewrap.com/industry-news/tech/sam-altman-calls-for-ai-federal-oversight"}
+  ]
+}
