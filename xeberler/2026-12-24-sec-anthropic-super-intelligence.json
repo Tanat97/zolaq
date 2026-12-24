@@ -1,0 +1,22 @@
+{
+  "id": "sec-anthropic-super-intelligence",
+  "tarix": "2026-12-24T17:26",
+  "movzu": "Siyasət və çiplər",
+  "vaciblik": 6,
+  "basliq": "SEC Anthropic-ə birja sənədində «super intelligence» terminini işlətməyi təklif edib",
+  "xulase": "ABŞ qiymətli kağızlar komissiyası «SI» qısaltmasının çaşqınlıq yarada biləcəyini yazıb. TNW-nin sayımına görə, termin sənəddə 1 dəfədən 27 dəfəyə çıxıb.",
+  "metn": [
+    "ABŞ-ın qiymətli kağızlar komissiyası SEC 6 noyabr tarixli məktubunda Anthropic-in birjaya çıxış sənədinə dair 15 qeyd göndərib. Dördüncü qeyd bir qısaltma haqqındadır: sənəddə «SI» «systems integrator», yəni sistemləri birləşdirib quran şirkət mənasında işlənirdi. SEC-in qeydinə görə, «super intelligence» (superintellekt) termini 14434 nömrəli fərmandakı mənada işlədilməmişdi.",
+    "SEC hesab edib ki, bu, oxucunu çaşdıra bilər və şirkətdən bunu azaltmağı xahiş edib. Yollardan biri kimi termini bütün sənəddə işlətməyi göstərib. Anthropic-in vəkilləri 10 noyabrda cavab verib ki, bu qeydi nəzərə alaraq ikinci düzəlişdə sənəd boyu müvafiq dəyişikliklər edilib.",
+    "TNW-nin sayımına görə, «super intelligence» sənəddə əvvəl 1 dəfə, sonra 27 dəfə işlənib. «AI» isə 570-dən çox yerdə qalıb. Trampın 29 sentyabrda imzaladığı fərman federal qurumlara aiddir, özəl şirkətləri bu termini işlətməyə məcbur etmir.",
+    "Məktub haqqında ilk olaraq Washington Post yazıb. TNW-yə görə, SEC qəzetə şərh verməyib, Anthropic isə dərhal cavab verməyib."
+  ],
+  "niye": "Birja sənədini investorlar oxuyur, ona görə bir qısaltmanın iki mənası xırda məsələ deyil. Hadisə həm də göstərir ki, dövlətin seçdiyi söz özəl şirkətlərin sənədlərinə də yol tapa bilir.",
+  "qeyd": "Terminlərin sayı TNW-nin hesablamasıdır, ayrıca yoxlanmayıb. TNW-nin əvvəlki mətndə saydığı 1 dəfə bir dövlət qurumunun adındadır, SEC isə terminin fərmandakı mənada işlədilmədiyini yazır. Bu mətn Anthropic-in Claude modeli ilə hazırlanıb.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Anthropic_logo.svg/960px-Anthropic_logo.svg.png", "ad": "Anthropic, Public domain", "sehife": "https://commons.wikimedia.org/wiki/File:Anthropic_logo.svg", "logo": true},
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "SEC EDGAR", "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072486/filename1.htm"},
+    {"ad": "TNW", "url": "https://thenextweb.com/news/sec-letter-anthropic-super-intelligence-ipo-prospectus"}
+  ]
+}

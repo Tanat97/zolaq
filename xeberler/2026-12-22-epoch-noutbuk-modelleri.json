@@ -1,0 +1,21 @@
+{
+  "id": "epoch-noutbuk-modelleri",
+  "tarix": "2026-12-22",
+  "movzu": "Süni intellekt",
+  "vaciblik": 6,
+  "basliq": "Epoch AI: noutbukda işləyən modellər ən güclülərdən təxminən 16 ay geri qalır",
+  "xulase": "2024-ün yanvarında fərq 6,3 ay idi, yəni ara açılır. Bütün dövr üzrə orta göstərici 11,2 aydır.",
+  "metn": [
+    "Epoch AI noutbukda işlədilə bilən açıq modellərin ən güclü modellərdən nə qədər geri qaldığını hesablayıb. Hazırda fərq təxminən 16 aydır (dəqiq desək, 16,2). 2024-ün yanvarında 6,3 ay idi, o vaxtdan bəri orta hesabla 11,2 ay olub.",
+    "Tədqiqat 40 milyarddan az parametri olan modelləri götürür. Parametr modelin təlim zamanı öyrəndiyi daxili ədədlərdir, sayı artdıqca daha çox yaddaş lazım olur. Sınaq 48 GB yaddaşlı MacBook Pro-da aparılıb. Bu kateqoriyanın ən güclüsü Meta-nın 18 dekabrda çıxan 30 milyard parametrli Muse Glimmer 1.5 modelidir.",
+    "Geriləmə hər işdə eyni deyil. Ayrı üsulla aparılan hesablamada fərq bir proqramlaşdırma testində 6,4 ay, digərində ən azı 5 ay, internetsiz fakt bilməkdə isə 28,5 ay çıxıb. Üsul başqa olduğundan bu rəqəmləri ümumi göstərici ilə birbaşa müqayisə etmək olmaz.",
+    "Epoch AI-ın proqnozuna görə, trend davam etsə, noutbuk modeli Claude Fable 5 səviyyəsinə təxminən 2027-nin ortasında, may–noyabr aralığında çata bilər."
+  ],
+  "niye": "Noutbukda işləyən model internetsiz də işləyə bilər və məlumatı cihazdan çıxarmamağa imkan verir. Fərqi bilmək hansı işi yerli modelə, hansını buluda verməyi seçməyə kömək edir.",
+  "qeyd": "Noutbuk sınağı bir tapşırıqla aparılıb. Mətndə Anthropic modelinin adı çəkilir və mətn Anthropic-in Claude modeli ilə hazırlanıb.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Apple_MacBook_Pro_M1.jpeg/960px-Apple_MacBook_Pro_M1.jpeg", "ad": "Frankee 67, CC BY-SA 4.0", "sehife": "https://commons.wikimedia.org/wiki/File:Apple_MacBook_Pro_M1.jpeg", "izah": "M1 çipli MacBook Pro, sınaqda işlədilən model deyil"},
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "Epoch AI", "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"}
+  ]
+}

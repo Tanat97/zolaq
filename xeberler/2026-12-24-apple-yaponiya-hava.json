@@ -1,0 +1,23 @@
+{
+  "id": "apple-yaponiya-hava",
+  "tarix": "2026-12-24T13:23",
+  "movzu": "İstifadəçi yenilikləri",
+  "vaciblik": 5,
+  "basliq": "Apple və Microsoft Yaponiyada hava proqnozu üçün lazım olan icazəni indi alıb",
+  "xulase": "Yaponiya Meteorologiya Agentliyi bildirib ki, iki şirkət proqnozu lazımi icazə olmadan verib. 24 dekabrda hər ikisi icazə alıb.",
+  "metn": [
+    "Yaponiya Meteorologiya Agentliyinin bildirdiyinə görə, Apple və Microsoft ölkədə hava proqnozunu lazımi icazə olmadan verib. 24 dekabrda hər ikisi icazə alıb: Microsoft 257 nömrəli, Apple-ın yerli şirkəti iTunes isə 258 nömrəli. Microsoft 1952-ci ildən bəri belə icazə alan ilk xarici şirkətdir.",
+    "İcazə öz proqnozunu hazırlayanlara lazımdır. Agentliyin proqnozunu olduğu kimi göstərən xidmətdən bu tələb olunmur. Impress-ə görə, agentlik nümayəndəsi deyib ki, şirkətlər rəsmiləşdirmə prosesində idi və bu, qanunsuz fəaliyyət sayılmır. Apple-ın nə vaxtdan icazəsiz proqnoz verdiyi bilinmir.",
+    "İstifadəçi üçün: xəbər yalnız Yaponiyadakı hava proqnozu xidmətinə aiddir. Oxuduğumuz mənbələrdə tətbiqdə dəyişiklik elan olunduğunu görməmişik, yəni axtarılası yeni funksiya və ya ayar yoxdur."
+  ],
+  "niye": "Telefondakı hava proqnozu adi görünür, amma bəzi ölkələrdə onu hazırlamaq üçün dövlət icazəsi lazımdır. Qlobal xidmət hər ölkədə yerli qaydaya uyğunlaşmalı olur.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Apple_Store_Omotesando.jpg/960px-Apple_Store_Omotesando.jpg", "ad": "bfishadow, CC BY 2.0", "sehife": "https://commons.wikimedia.org/wiki/File:Apple_Store_Omotesando.jpg", "izah": "Tokiodakı Apple mağazası, arxiv fotosu"},
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "Kyodo (Kumanichi)", "url": "https://www.kumanichi.com/articles/2072540"},
+    {"ad": "Impress", "url": "https://k-tai.watch.impress.co.jp/docs/news/2167794.html"},
+    {"ad": "FNN (tenki.jp)", "url": "https://tenki.jp/news/fnn/585e1abb-b99a-4ec6-9bf4-f324c0609dbe.html"},
+    {"ad": "Yaponiya Meteorologiya Agentliyi", "url": "https://www.jma.go.jp/jma/kishou/minkan/minkan.html"},
+    {"ad": "MacRumors", "url": "https://www.macrumors.com/2026/12/24/apple-weather-forecasts-in-japan-without-license/"}
+  ]
+}

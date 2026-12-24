@@ -1,0 +1,21 @@
+{
+  "id": "broker-ai-ticaret",
+  "tarix": "2026-12-24T16:26",
+  "movzu": "İnvestorlar və müsahibələr",
+  "vaciblik": 5,
+  "basliq": "Webull, Robinhood və daha iki brokerdə müştərilərin təxminən 6 faizi AI alətindən istifadə edib",
+  "xulase": "Söhbət 2 milyondan çox adamdan gedir. Webull və eToro deyir ki, onlar daha çox əməliyyat edir, amma bunun AI-a görə olduğu sübut olunmayıb.",
+  "metn": [
+    "Finance Magnates Bloomberg-ə istinadən yazır ki, Robinhood, SoFi, Webull və eToro-da bu il 2 milyondan çox müştəri süni intellekt alətindən istifadə edib. Bu, onların müştərilərinin təxminən 6 faizidir.",
+    "Webull-un dediyinə görə, müştərilər Vega köməkçisini ilk dəfə sınayandan sonra 40 faizdən çox artıq sifariş verir. eToro-nun dediyinə görə, AI istifadəçiləri 30–50 dəfə çox əməliyyat edir. Amma AI-dan istifadə etməyənlər əvvəldən az aktiv ola bilər, yəni bu, səbəb-nəticə sübutu deyil. İki şirkətin rəqəmləri fərqli üsulla ölçülüb, onları yan-yana qoymaq olmaz.",
+    "Robinhood-da təxminən 200 000 müştəri AI agenti, yəni tapşırığı özü icra edən proqram üçün hesab açıb. Oktyabrın sonunadək bu hesablardan 1,6 milyard dollardan çox əməliyyat keçib. Bu, dövriyyədir, hesablardakı pul və ya şirkətin gəliri deyil.",
+    "NYU professoru Vasant Dhar hesab edir ki, brokerlərə uzunmüddətli investor yox, tez-tez alıb-satan müştəri sərfəlidir. Schwab-ın rəhbəri Rick Wurster də gəliri əməliyyat sayından asılı olan şirkətlərin agent ticarətini təşviq etməsinə şübhə ilə yanaşır."
+  ],
+  "niye": "Çox əməliyyat brokerə qazanc gətirə bilər, amma müştərinin də qazandığı demək deyil. Alətin kimin marağına işlədiyini soruşmaq yerinə düşür.",
+  "qeyd": "Webull və eToro-nun rəqəmləri şirkətlərin öz iddiasıdır. İnvestisiya tövsiyəsi deyil.",
+  "sekil": {"url": "https://live.staticflickr.com/65535/51657333506_9d8c3783b9_b.jpg", "ad": "PiggyBank Canada, CC BY 2.0", "sehife": "https://www.flickr.com/photos/194322287@N05/51657333506", "izah": "Arxiv fotosu: Webull-un saytı"},
+  "etibar": "tək mənbə",
+  "menbeler": [
+    {"ad": "Finance Magnates", "url": "https://www.financemagnates.com/forex/brokers/brokers-ai-users-trade-more-often-but-they-are-only-6-of-clients/"}
+  ]
+}

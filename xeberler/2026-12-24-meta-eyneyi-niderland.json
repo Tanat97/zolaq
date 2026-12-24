@@ -1,0 +1,24 @@
+{
+  "id": "meta-eyneyi-niderland",
+  "tarix": "2026-12-24T15:39",
+  "movzu": "Siyasət və çiplər",
+  "vaciblik": 8,
+  "basliq": "Niderlandda məhkəmə Meta-nın ağıllı eynəklərinin satışını qadağan edib",
+  "xulase": "Qadağa dərhal qüvvəyə minir və Ray-Ban, Oakley, Meta modellərinə aiddir. Meta qərarla razı deyil, apellyasiya verəcək.",
+  "metn": [
+    "Amsterdam məhkəməsi 24 dekabrda təcili icraatda, yəni aralıq qərarla Meta-nın ağıllı eynəklərinin Niderlandda satışını dayandırıb. Qadağa Ray-Ban, Oakley və Meta modellərini əhatə edir, başqa mağazalardakı satışa da aiddir. Apellyasiya verilməsi onu dayandırmır.",
+    "Meta Niderlandda yaşayanların bu eynəklərlə çəkilmiş görüntülərini emal edə və süni intellektin təlimində işlədə də bilməz. Şirkət qərara əməl etməsə, 18 yanvardan gündə 100 000 avro cərimə hesablanacaq, yuxarı hədd 10 milyon avrodur.",
+    "Məhkəməyə istehlakçı təşkilatı Consumentenbond, eləcə də Offlimits və The Firewall müraciət etmişdi. Eynəkdə çəkiliş getdiyini ətrafdakılara bildirən işıq var, amma məhkəmə onu kifayət qədər etibarlı saymayıb.",
+    "İddiaçıların hər istəyi yerinə yetməyib: artıq satılmış eynəklərin dəyişdirilməsi tələbi rədd olunub."
+  ],
+  "niye": "Söhbət təkcə eynəyi alandan yox, onun qarşısında duran adamdan gedir. Qərar göstərir ki, kameralı geyilən cihazlarda ətrafdakıların məxfiliyi satışın taleyini həll edə bilər.",
+  "qeyd": "Cərimə həddi barədə rəqəmlər fərqlidir: TNW-nin hesablamasına görə, ayrı-ayrı göstərişlər üzrə məbləğ cəmi 30 milyon avroya çata bilər, digər nəşrlər 10 milyon avro yazır.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Ray-Ban_Meta_Gen_1_smart_glasses_with_charging_case.jpg/960px-Ray-Ban_Meta_Gen_1_smart_glasses_with_charging_case.jpg", "ad": "CCadio, CC BY 4.0", "sehife": "https://commons.wikimedia.org/wiki/File:Ray-Ban_Meta_Gen_1_smart_glasses_with_charging_case.jpg", "izah": "Birinci nəsil Ray-Ban Meta eynəyi"},
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "CNBC", "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html"},
+    {"ad": "TNW", "url": "https://thenextweb.com/news/dutch-court-bans-meta-smart-glasses-sales-netherlands"},
+    {"ad": "TechCrunch", "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"},
+    {"ad": "The Firewall", "url": "https://www.thefirewall.eu/artikelen/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct"}
+  ]
+}

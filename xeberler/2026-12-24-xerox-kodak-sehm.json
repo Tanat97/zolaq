@@ -1,0 +1,25 @@
+{
+  "id": "xerox-kodak-sehm",
+  "tarix": "2026-12-24",
+  "movzu": "İnvestorlar və müsahibələr",
+  "vaciblik": 5,
+  "basliq": "Xerox səhmi beş sessiyada 111 faiz bahalaşıb, sonra 6,8 faiz enib",
+  "xulase": "Xerox artımı izah edən heç nə elan etməyib. Kodak səhmi də mikrofilmə qayıdış xəbərindən sonra 40 faizdən çox artmışdı.",
+  "metn": [
+    "Xerox səhmi 22 dekabradək beş ticarət sessiyasında 111 faiz bahalaşaraq 1,25 dollara çatıb. Şirkət bununla bağlı heç nə elan etməyib. 23 dekabrda səhm 6,8 faiz ucuzlaşıb və 1,165 dollarda bağlanıb.",
+    "Kodak-ın isə konkret xəbəri var. Şirkət 8 dekabrda mikrofilmə, yəni sənədlərin kiçildilmiş surətini saxlayan plyonkaya qayıtdığını elan edib, satış 2027-də başlayır. Səhm 40 faizdən çox artıb, 23 dekabrda 2,2 faiz enib.",
+    "Bazarda belə izah gəzir: süni intellektlə kiberhücum qorxusu kağıza və analoq saxlamaya marağı artırıb. Bu, sübut olunmuş səbəb deyil. Reuters-ə görə, 21 dekabrda Xerox-un sərbəst səhmlərinin təxminən 47,5 faizi şort mövqedə idi, yəni səhmin ucuzlaşacağına mərc qoyulmuşdu. Cherry Lane Investments-dən Rick Meckler agentliyə deyib ki, artımı qısamüddətli alqı-satqı edənlər və şort mövqelərin bağlanması da gücləndirib.",
+    "Xerox-un maliyyə vəziyyəti isə ağırdır: üçüncü rübdə təxminən 1 milyard dollar zərər edib (bunun 955 milyonu alınmış bizneslərin balans dəyərinin silinməsidir) və dividendi dayandırıb."
+  ],
+  "niye": "Səhmin qiyməti şirkətin işi dəyişmədən də kəskin qalxıb-enə bilər. Cəlbedici izahın olması onun doğru olduğunu göstərmir.",
+  "qeyd": "İnvestisiya tövsiyəsi deyil.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Xerox_logo.svg/960px-Xerox_logo.svg.png", "ad": "Xerox Corporation, Public domain", "sehife": "https://commons.wikimedia.org/wiki/File:Xerox_logo.svg", "logo": true},
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "StockAnalysis", "url": "https://stockanalysis.com/news/xerox-kodak-surge-cyberattack-paper-microfilm/"},
+    {"ad": "Reuters (GalvNews)", "url": "https://www.galvnews.com/news_reuters/business/retail-traders-flock-to-xerox-kodak-as-cyberattacks-revive-analog-bets/article_05604516-9519-5a38-b465-4f17ba073eed.html"},
+    {"ad": "Kodak", "url": "https://www.webwire.com/ViewPressRel.asp?aId=365248"},
+    {"ad": "StockAnalysis (Xerox qiyməti)", "url": "https://stockanalysis.com/stocks/xrx/"},
+    {"ad": "StockAnalysis (Kodak qiymətləri)", "url": "https://stockanalysis.com/stocks/kodk/history/"}
+  ]
+}

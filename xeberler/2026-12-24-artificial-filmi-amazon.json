@@ -1,0 +1,20 @@
+{
+  "id": "artificial-filmi-amazon",
+  "tarix": "2026-12-24T16:48",
+  "movzu": "Trendlər",
+  "vaciblik": 4,
+  "basliq": "WSJ-yə görə, Amazon-un rəhbəri şirkətin imtina etdiyi Altman filminə özü də baxıb",
+  "xulase": "İddiaya görə, Andy Jassy «Artificial» filmindən imtinanı studiya rəhbəri ilə müzakirə edib. WSJ qərarı onun əmr etdiyini yazmır.",
+  "metn": [
+    "TNW WSJ-yə istinadən yazır ki, iddiaya görə, Amazon-un baş direktoru Andy Jassy Sam Altman haqqında «Artificial» filminə baxıb və ondan imtinanı studiya rəhbəri Mike Hopkins ilə müzakirə edib. WSJ nə Jassy-nin bu qərarı əmr etdiyini, nə də OpenAI-ın bunu istədiyini yazır.",
+    "Hopkins-in izahına görə, film gözləntilərə tam uyğun gəlməyib. Altman isə Vanity Fair-ə deyib ki, bu məsələ ilə bağlı Amazon-la əlaqə saxlamayıb və bunu edən kimsəni də tanımır. Amazon OpenAI-a sərmayə qoyan şirkətdir, amma bunun imtinaya təsir etdiyi göstərilmir.",
+    "Filmi indi Neon yayır. O, 25 dekabrda Nyu-York və Los-Ancelesdə, 8 yanvarda bütün ABŞ-da nümayişə çıxır. Rejissor Luca Guadagnino-dur, Altman-ı Andrew Garfield oynayır."
+  ],
+  "niye": "Texnologiya şirkətləri həm film buraxır, həm də filmlərin mövzusuna çevrilir. Belə hallarda yaradıcı qərarla biznes marağını ayırmaq çətinləşir, ona görə nəyin sübut olunduğuna diqqət etmək lazımdır.",
+  "qeyd": "WSJ-nin öz məqaləsi oxunmayıb, məlumat TNW-nin xülasəsinə əsaslanır.",
+  "video": {"ad": "Artificial - Official Teaser Trailer (NEON)", "url": "https://www.youtube.com/watch?v=rDZplZFnbOk"},
+  "etibar": "qeyri-rəsmi",
+  "menbeler": [
+    {"ad": "TNW", "url": "https://thenextweb.com/news/amazon-artificial-openai-film-jassy-watched"}
+  ]
+}

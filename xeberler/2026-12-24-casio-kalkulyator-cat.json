@@ -1,0 +1,18 @@
+{
+  "id": "casio-kalkulyator-cat",
+  "tarix": "2026-12-22",
+  "movzu": "Trendlər",
+  "vaciblik": 2,
+  "basliq": "Casio kalkulyatorunda işləyən kiçik AI modeli paylaşılıb",
+  "xulase": "USTM-1 modelinin faylları cəmi 98 KB-dır və fx-9750GIII qrafik kalkulyatorunda işləyir. Cavabı saniyədə təxminən 1,1 token sürətlə yazır.",
+  "metn": [
+    "Reddit-in r/LocalLLaMA bölməsində maraqlı bir layihə paylaşılıb: USTM-1 adlı kiçik süni intellekt modeli Casio fx-9750GIII qrafik kalkulyatorunda işləyir. Modelin 155 000 parametri var, faylları cəmi 98 KB yer tutur. Saniyədə təxminən 1,1 token, yəni söz parçası yazır.",
+    "Model ingiliscə danışır, özü də «tsundere» xarakteri ilə: bu, animelərdə kobud görünən, amma içi yumşaq obrazdır. Kod və model açıqdır, fx-GIII kalkulyatoru olanlar yükləyib sınaya bilər."
+  ],
+  "niye": "Bundan ciddi köməkçi gözləməyə dəyməz, bu, əyləncəli təcrübədir. Amma dil modelinin nə qədər kiçik cihaza sığa bildiyini yaxşı göstərir.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Casio_logo.svg/960px-Casio_logo.svg.png", "ad": "Tkgd2007, Public domain", "sehife": "https://commons.wikimedia.org/wiki/File:Casio_logo.svg", "logo": true},
+  "etibar": "qeyri-rəsmi",
+  "menbeler": [
+    {"ad": "Wccftech", "url": "https://wccftech.com/155k-parameter-llm-runs-on-casio-calculator/"}
+  ]
+}
