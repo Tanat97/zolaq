@@ -10,6 +10,7 @@
     "Google Play xidmətləri, səs-video, kamera və şəbəkə hələ plandadır. Sınamaq üçün macOS 27 və Terminal-la işləmək bacarığı lazımdır, layihə GitHub-dadır. Səhifəsində gündəlik istifadəyə hazır olmadığı yazılıb və etibarsız APK, yəni Android quraşdırma faylı açmamaq tövsiyə olunur."
   ],
   "niye": "Layihə böyüsə, Android tətbiqləri Mac-də adi proqram kimi işləyə bilər. Hələlik bu, maraqlı təcrübədir, hazır alət yox.",
+  "cixis": "2026-12-24T11:47",
   "etibar": "qeyri-rəsmi",
   "menbeler": [
     {"ad": "Android Authority", "url": "https://www.androidauthority.com/aether-android-apps-macos-without-emulator-3749865/"},
