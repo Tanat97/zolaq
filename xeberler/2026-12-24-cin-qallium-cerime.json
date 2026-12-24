@@ -1,0 +1,23 @@
+{
+  "id": "cin-qallium-cerime",
+  "tarix": "2026-12-23T14:45",
+  "movzu": "Siyasət və çiplər",
+  "vaciblik": 7,
+  "basliq": "Çin qallium ixracına görə Yaponiya ilə bağlı iki müəssisəni 77 milyon dollar cərimələdi",
+  "xulase": "Kommersiya Nazirliyi müəssisələrin çip istehsalında işlənən metalı icazəsiz ixrac etdiyini deyir. Ən böyük cərimə Shin-Etsu-ya bağlı müəssisəyə düşüb.",
+  "metn": [
+    "Çin Kommersiya Nazirliyi 23 dekabrda Yaponiya şirkətlərinə bağlı iki müəssisəni cərimələyib. Nazirliyin qənaətinə görə, onlar çip istehsalında işlənən qallium metalını icazəsiz ixrac edib.",
+    "Shin-Etsu (Changting) Technology təxminən 445 milyon yuan (66 milyon dollar), Ganzhou Santoku Rare Earth Industries isə 73,55 milyon yuan ödəməlidir. Birlikdə bu, təxminən 77 milyon dollar edir.",
+    "Nazirliyin dediyinə görə, qanunsuz gəlir müsadirə olunub və müəssisələrə bu fəaliyyəti dayandırmaq əmr edilib. Araşdırma iyun və iyulda başlayıb. Nazirlik böyük miqdarda qalliumdan danışır, amma oxuduğumuz mənbələrdə dəqiq rəqəm yoxdur.",
+    "Shin-Etsu Chemical bildirişi öyrəndiyini deyib."
+  ],
+  "niye": "Çip zavodu təkcə avadanlıqdan yox, belə metallardan da asılıdır. Çin ixrac icazəsini ciddi tələb etdikcə alıcılar üçün təchizat riski artır.",
+  "qeyd": "Pozuntu barədə məlumat Çin nazirliyinin qənaətidir.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Gallium_crystals.jpg/960px-Gallium_crystals.jpg", "ad": "en:user:foobar, CC BY-SA 3.0", "sehife": "https://commons.wikimedia.org/wiki/File:Gallium_crystals.jpg", "izah": "Qallium kristalları"},
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "Reuters (Devdiscourse)", "url": "https://www.devdiscourse.com/article/international/4025057-china-fines-two-japanese-firms-over-gallium-exports"},
+    {"ad": "3News", "url": "https://3news.com/news/world/china-fines-japanese-linked-firms-gallium-exports"},
+    {"ad": "Reuters (Korea Herald)", "url": "https://www.koreaherald.com/article/10979021"}
+  ]
+}

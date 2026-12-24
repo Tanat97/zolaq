@@ -1,0 +1,22 @@
+{
+  "id": "amazon-ai-oyuncaq",
+  "tarix": "2026-12-24",
+  "movzu": "İstifadəçi yenilikləri",
+  "vaciblik": 7,
+  "basliq": "Amazon Avstraliyada AI çatbotlu uşaq oyuncaqlarını satışdan çıxarır",
+  "xulase": "ABC-nin yoxladığı iki oyuncaq uyğunsuz və ya potensial təhlükəli məlumat verib. İndi belə brendlər əvvəlcədən təsdiqlənməlidir.",
+  "metn": [
+    "Amazon Avstraliya mağazasından içində AI çatbot olan, uşağın səslə danışdığı bir sıra oyuncaqları çıxarıb. ABC News bundan əvvəl ikisini, Alilo Smart AI Bunny və Jiawu AI Robot-u alıb yoxlamışdı. Hər ikisi uyğunsuz və ya potensial təhlükəli məlumat verib.",
+    "Amazon-un dediyinə görə, belə oyuncaq satan brendlər indi əvvəlcədən təsdiq almalı, əlavə təhlükəsizlik və məxfilik tələblərini ödəməlidir. Ümumi qayda dekabrın əvvəlində elan olunub, Avstraliyada bu həftədən tətbiq edilir.",
+    "Təmizləmə hələ tam deyil: ABC bundan sonra da saytda başqa AI oyuncaqları tapıb. Yəni oyuncağın Amazon-da satılması onun yoxlandığına zəmanət deyil.",
+    "Bu xəbər Amazon-un Avstraliya mağazasına aiddir, oxşar məhdudiyyət ABŞ-da daha əvvəl tətbiq olunub. Evdə belə oyuncaq varsa, azyaşlını onunla tək qoymayın: ABC-yə danışan professor Tama Leaver valideynə uşaqla birlikdə, qısa müddət oynamağı məsləhət görür."
+  ],
+  "niye": "Çatbotun cavabını əvvəlcədən tam bilmək olmur, uşaq isə ona dost kimi inana bilər. Bayram hədiyyəsi seçəndə bunu nəzərə almağa dəyər.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Amazon_Fulfillment_Center_Warehouse_in_Thornton%2C_Denver%2C_Colorado_%28DEN3%29_%2855253052895%29.jpg/960px-Amazon_Fulfillment_Center_Warehouse_in_Thornton%2C_Denver%2C_Colorado_%28DEN3%29_%2855253052895%29.jpg", "ad": "Tony Webster, CC BY 4.0", "sehife": "https://commons.wikimedia.org/wiki/File:Amazon_Fulfillment_Center_Warehouse_in_Thornton,_Denver,_Colorado_(DEN3)_(55253052895).jpg", "izah": "Arxiv fotosu: Amazon-un ABŞ-dakı anbarı"},
+  "etibar": "tək mənbə",
+  "menbeler": [
+    {"ad": "ABC News Australia", "url": "https://www.abc.net.au/news/2026-12-24/amazon-pulls-ai-toys-for-children-after-inappropriate-behaviour/107534202"},
+    {"ad": "Digital Trends", "url": "https://www.digitaltrends.com/computing/amazon-restricts-ai-toys-after-safety-tests/"},
+    {"ad": "The Next Web", "url": "https://thenextweb.com/news/amazon-removes-ai-toys-unapproved-brands-safety"}
+  ]
+}

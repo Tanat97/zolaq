@@ -1,0 +1,20 @@
+{
+  "id": "macos-xiaomi-planset",
+  "tarix": "2026-12-24",
+  "movzu": "Trendlər",
+  "vaciblik": 4,
+  "basliq": "Çinli proqramçılar macOS-u Xiaomi planşetində emulyatorsuz işə salıb",
+  "xulase": "UniXNU layihəsi macOS 27.3-ün beta versiyasını Xiaomi Pad 6S Pro-da açır. Layihə yarımçıqdır və yalnız bu modelə aiddir.",
+  "metn": [
+    "Çinli UniXNU komandası macOS 27.3-ün beta versiyasını Xiaomi Pad 6S Pro planşetində işə salıb. Emulyator, yəni başqa cihazı təqlid edən proqram işlədilmir, sistem birbaşa planşetin öz üzərində açılır. Layihənin kodu GitHub-da açıqdır.",
+    "Komandanın öz cədvəlinə görə, qrafika, 120 Hz ekran, toxunuş, Wi-Fi, Bluetooth və səs işləyir. Bunu müstəqil yoxlayan test görməmişik. Layihə yarımçıqdır, başqa planşetlərə aid deyil, iPadOS versiyası isə artıq dəstəklənmir. Quraşdırma planşetdəki məlumatı silir, ona görə gündəlik cihaz üçün uyğun deyil."
+  ],
+  "niye": "Apple sistemini başqa şirkətin planşetində görmək texniki baxımdan maraqlıdır. Adi istifadəçi üçün isə bu, hələlik alternativ yox, təcrübədir.",
+  "qeyd": "İşləyən funksiyaların siyahısı layihə müəlliflərinin öz məlumatıdır.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Xiaomi_Pad_6S_Pro.jpg/960px-Xiaomi_Pad_6S_Pro.jpg", "ad": "茅野ふたば, CC BY-SA 4.0", "sehife": "https://commons.wikimedia.org/wiki/File:Xiaomi_Pad_6S_Pro.jpg", "izah": "Xiaomi Pad 6S Pro, adi proqramı ilə"},
+  "etibar": "qeyri-rəsmi",
+  "menbeler": [
+    {"ad": "TechNode", "url": "https://technode.com/2026/12/24/chinese-developers-bring-apples-ipados-and-macos-to-android-tablets/"},
+    {"ad": "GitHub (UniXNU)", "url": "https://github.com/UniXNU/UniXNU-sheng"}
+  ]
+}

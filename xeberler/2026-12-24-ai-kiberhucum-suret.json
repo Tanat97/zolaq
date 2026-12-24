@@ -1,0 +1,22 @@
+{
+  "id": "ai-kiberhucum-suret",
+  "tarix": "2026-12-24T10:00",
+  "movzu": "Süni intellekt",
+  "vaciblik": 7,
+  "basliq": "FTB: AI ilə kibermüdaxilədə həftələrlə çəkən işlər indi üç saatdan az vaxt aparır",
+  "xulase": "CrowdStrike iki ayda təxminən 600 AI köməkli müdaxilə gördüyünü deyir. Microsoft isə belə bir alətin təxminən 30 dollara necə işlədiyini göstərib.",
+  "metn": [
+    "FTB rəsmisi Jason Bilnoski CNBC-yə deyib ki, AI əsaslı müdaxilələrdə əvvəllər həftələr, hətta aylar tələb edən işlər indi üç saatdan az çəkir.",
+    "Kibertəhlükəsizlik şirkəti CrowdStrike Axios-a deyib ki, oktyabr və noyabrda AI-ın kömək etdiyi təxminən 600 müdaxilə görüb.",
+    "Microsoft 23 dekabrda konkret nümunə dərc edib. CyberStrikeAI adlı alətin bir quraşdırması beş gündən bir az qısa müddətdə AI modellərinə 17 mindən çox sorğu göndərib. Şirkətin təxmininə görə, bu, cəmi 30 dollara başa gəlib. Hədəfdə maliyyə qurumlarına aid 25 host adı, yəni şəbəkədəki server ünvanı olub."
+  ],
+  "niye": "Hücum ucuzlaşıb sürətlənəndə müdafiə tərəfinin reaksiya vaxtı azalır. Yeniləməni «sonra edərəm» demək şirkətlərə daha baha başa gələ bilər.",
+  "qeyd": "600 müdaxilə CrowdStrike-ın, 30 dollar isə Microsoft-un öz hesablamasıdır.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Fbi_headquarters.jpg/960px-Fbi_headquarters.jpg", "ad": "User:Aude, CC BY-SA 3.0", "sehife": "https://commons.wikimedia.org/wiki/File:Fbi_headquarters.jpg", "izah": "Arxiv fotosu: FTB-nin Vaşinqtondakı baş qərargahı"},
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "CNBC", "url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html"},
+    {"ad": "Microsoft", "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/"},
+    {"ad": "Newsweek", "url": "https://newsweek.com/fbi-warns-ai-can-carry-out-cyber-attacks-in-hours-that-take-humans-weeks-12808907"}
+  ]
+}

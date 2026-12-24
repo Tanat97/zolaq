@@ -1,0 +1,23 @@
+{
+  "id": "megaspeed-ittiham",
+  "tarix": "2026-12-24T09:15",
+  "movzu": "Siyasət və çiplər",
+  "vaciblik": 8,
+  "basliq": "Sinqapur Megaspeed-ə cinayət gəliri ilə bağlı iki ittiham irəli sürəcək",
+  "xulase": "İttihamlar 28 dekabrda gözlənilir. Nvidia çiplərinin Çinə yönəldilməsi iddiası ayrıca məsələdir, bu maddələrin məzmunu deyil.",
+  "metn": [
+    "Sinqapur Megaspeed International şirkətini məhkəməyə çıxarır. Məhkəmə qeydlərinə görə, 28 dekabr, bazar ertəsi ona iki maddə üzrə ittiham irəli sürüləcək. Hər ikisi cinayət yolu ilə əldə olunmuş gəlirin çevrilməsi və ya ötürülməsi ilə bağlıdır: birində gəlir şirkətin öz cinayət fəaliyyətindən, digərində başqasının cinayətindən gəlir.",
+    "Pulun hansı cinayətdən qazanıldığı və məbləği açıqlanmayıb. Polis və gömrük işi 2025-ci ilin fevralından araşdırır. Baxılan mövzulardan biri server alışında yalan bəyannamədir. Bu həftə Megaspeed və daha üç şirkətə müfəttiş də təyin olunub.",
+    "Megaspeed haqqında ayrıca bir iddia da var: şirkətin ABŞ-ın ixrac qaydalarını pozaraq Nvidia çiplərini Çinə yönəltdiyi deyilir. Gözlənilən iki ittiham maddəsi bu barədə deyil.",
+    "Şirkət pozuntuya yol verdiyini inkar edir. Reuters-in sorğusuna isə dərhal cavab verməyib."
+  ],
+  "niye": "ABŞ çip qadağalarının işləməsi üçüncü ölkələrdəki nəzarətdən də asılıdır. Ona görə Sinqapurun bu işdə nə tapacağı təkcə bir şirkətin məsələsi deyil.",
+  "qeyd": "Mətn hazırlananda ittiham hələ rəsmən irəli sürülməmişdi. İttiham günahın sübutu demək deyil.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Supreme_Court_of_Singapore.jpg/960px-Supreme_Court_of_Singapore.jpg", "ad": "Ray Smith ., CC BY 2.0", "sehife": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Singapore.jpg", "izah": "Arxiv fotosu: Sinqapur Ali Məhkəməsinin binası"},
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "Reuters (Yahoo Finance)", "url": "https://finance.yahoo.com/news/megaspeed-international-charged-singapore-court-051034203.html"},
+    {"ad": "AFP (Gulf News)", "url": "https://gulfnews.com/world/asia/singapore-says-megaspeed-to-be-charged-after-nvidia-chips-diversion-allegations-1.500794807"},
+    {"ad": "StockAnalysis", "url": "https://stockanalysis.com/news/singapore-to-charge-megaspeed-criminal-proceeds/"}
+  ]
+}

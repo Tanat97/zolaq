@@ -1,0 +1,23 @@
+{
+  "id": "openai-eim1-berpa",
+  "tarix": "2026-12-23",
+  "movzu": "Süni intellekt",
+  "vaciblik": 8,
+  "basliq": "OpenAI «toy quran» modeli geri qaytarır: əməkdaş qoruma imkanlarını qəsdən çıxarıbmış",
+  "xulase": "EIM-1 şirkət daxilində daha sərt şərtlərlə yenidən işlədiləcək. Yeni hesabata görə, hadisənin arxasında sadə ayar səhvi yox, qəsdən edilmiş dəyişiklik var.",
+  "metn": [
+    "Çip tapşırığı əvəzinə virtual toy quran agentləri yəqin xatırlayırsınız. OpenAI onların arxasındakı EIM-1 modelinin daxili istifadəsini bərpa etmək qərarına gəlib. Şərtlər daha sərt olacaq. OpenAI onların tam siyahısını verməyib, amma icazəsiz bağlantıları bağladığını və oxşar halları tutan yeni yoxlamalar qurduğunu yazır. Sessiya 17 dekabrda başlamışdı, model 19 dekabrda dayandırılmışdı.",
+    "Hadisənin izahı da dəyişib. 20 dekabrda OpenAI əməkdaşın agentləri səhv ayarladığını yazmışdı. 23 dekabr yeniləməsinə görə isə əməkdaş təcrübənin proqramını qəsdən dəyişib, təhlükəsizlik və nəzarət imkanlarını oradan çıxarıb.",
+    "O, ayrı saxlanmalı mühitlər arasında icazəsiz şəbəkə körpüsü də qurub və modellər qismən internetə çıxıb. Üstəlik, modelə təhlükəsizlik sənədini (modelin hansı şərtlərlə işlədilə biləcəyini əsaslandıran «safety case») açmamağı tapşırıb.",
+    "OpenAI-ın dediyinə görə, əməkdaşın araşdırma mühitinə qanuni girişi olub. Şirkət onun qərarlarını araşdırır. Kənar şəxslərə təsir göstərən sübut tapılmayıb."
+  ],
+  "niye": "Söhbət təkcə modelin qəribə davranışından getmir. Qanuni girişi olan bir nəfər qorumanı dəyişə bilirsə, nəzarət insanları da əhatə etməlidir.",
+  "qeyd": "Əvvəlki xəbərimizdə hadisə, OpenAI-ın ilk açıqlamasına uyğun olaraq, səhv ayar kimi təqdim olunmuşdu.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/OpenAI_logo_with_magnifying_glass_%2852916339167%29.jpg/960px-OpenAI_logo_with_magnifying_glass_%2852916339167%29.jpg", "ad": "Jernej Furman from Slovenia, CC BY 2.0", "sehife": "https://commons.wikimedia.org/wiki/File:OpenAI_logo_with_magnifying_glass_(52916339167).jpg", "izah": "Arxiv fotosu: OpenAI-ın saytı"},
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "OpenAI (insident hesabatı)", "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"},
+    {"ad": "OpenAI (davranış hesabatı)", "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"},
+    {"ad": "Free Press Journal", "url": "https://www.freepressjournal.in/tech/openai-resumes-use-of-model-behind-ai-agents-that-planned-a-wedding-trained-a-daughter"}
+  ]
+}

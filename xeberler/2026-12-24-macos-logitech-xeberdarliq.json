@@ -1,0 +1,24 @@
+{
+  "id": "macos-logitech-xeberdarliq",
+  "tarix": "2026-12-23T23:05",
+  "movzu": "İstifadəçi yenilikləri",
+  "vaciblik": 6,
+  "basliq": "macOS 27.3 Logitech proqramı üçün niyə xəbərdarlıq göstərir və icazə verməsəniz nə olar",
+  "xulase": "Mac deyir ki, icazə versəniz, məlumatınızı Logi Options+ proqramından qoruya bilməyəcək. Siçan və klaviaturanın adi funksiyaları icazəsiz də işləyir.",
+  "metn": [
+    "Logitech siçan və ya klaviaturası olan Mac sahibləri macOS 27.3-də narahat edən bir pəncərə görə bilər. Sistem xəbərdarlıq edir ki, məlumatınızı Logi Options+ proqramından (Logitech cihazlarının ayar proqramı) qoruya bilməyəcək. Bu, virus və ya sızma xəbəri deyil: pəncərəni macOS özü göstərir.",
+    "Səbəb macOS 27.3-də icazələrin yenidən qurulmasıdır. Logi Options+ əvvəllər də oxşar icazə istəyirdi, indi o, System & App Protection Override adlanır və daha sərt xəbərdarlıqla göstərilir. Logitech-in dediyinə görə, icazə qısayollar və hansı proqramın açıq olduğunu tanımaq üçün lazımdır. Şirkət foto, mesaj, e-poçt və brauzer tarixçəsinə baxmadığını bildirir.",
+    "İcazə verməsəniz, siçan və klaviatura adi qaydada işləyəcək. Xüsusi düymələr, jestlər, hamar sürüşdürmə və hər proqram üçün ayrıca ayarlar isə icazə tələb edir.",
+    "macOS 27.3 14 dekabrdan hamıya açıqdır. İcazəni sistem ayarlarının Privacy & Security bölməsində idarə etmək olar."
+  ],
+  "niye": "Geniş icazə istəyən proqrama «hə» deməzdən əvvəl nə qazandığınızı bilmək yaxşıdır. Xüsusi düymələri işlətmirsinizsə, icazə sizə lazım olmaya bilər.",
+  "qeyd": "Proqramın şəxsi məlumata baxmadığı Logitech-in öz açıqlamasıdır.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Logitech_Mouse_%283870034178%29.jpg/960px-Logitech_Mouse_%283870034178%29.jpg", "ad": "Yos C. Wiranata from Vancouver, Canada, CC BY 2.0", "sehife": "https://commons.wikimedia.org/wiki/File:Logitech_Mouse_(3870034178).jpg", "izah": "Arxiv fotosu: köhnə Logitech siçanı"},
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "Logitech", "url": "https://support.logi.com/hc/en-us/articles/45853627680023-How-to-proceed-with-macOS-27-3-permission-prompts-for-Logi-Options"},
+    {"ad": "Apple", "url": "https://support.apple.com/en-us/149699"},
+    {"ad": "9to5Mac", "url": "https://9to5mac.com/2026/12/23/why-macos-27-3-has-a-scary-new-warning-for-logitech-mouse-and-keyboard-users/"},
+    {"ad": "9to5Mac (macOS 27.3)", "url": "https://9to5mac.com/2026/12/14/apple-releases-macos-27-3-golden-gate-heres-everything-new/"}
+  ]
+}
