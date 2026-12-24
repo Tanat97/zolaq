@@ -1,0 +1,24 @@
+{
+  "id": "tramp-cip-imza",
+  "tarix": "2026-12-24T21:38",
+  "movzu": "Siyasət və çiplər",
+  "vaciblik": 9,
+  "basliq": "Trump çip ixracı qanununu imzalayacağını deyir, veto qoymayacaq",
+  "xulase": "Trump NBC News-a deyib ki, qanun «çox problem yarada bilsə də», onu imzalayacaq. Sənəd hələ imzalanmayıb.",
+  "metn": [
+    "Donald Trump NBC News-a telefonla deyib ki, çip ixracına nəzarət qanununu (Export Controls Modernization Act) imzalayacaq və veto qoymayacaq. Onun sözünə görə, sənəd ona göndəriləndən sonra bu, tezliklə olacaq. Əvvəl yazmışdıq ki, Trump imza üçün söz vermir: indi mövqeyini dəyişib.",
+    "Qanun Çinə qabaqcıl AI çiplərinin satışını məhdudlaşdırır. ABC News-a görə, Blackwell səviyyəli çiplər üçün Çindəki şirkətlərə lisenziya verilə bilməz. Çindən kənardakı Çin şirkətlərinə isə bəzi satışlara nəzəri olaraq icazə verilə bilər. H200 kimi çiplərdə isə Konqresə 15 gün əvvəl bildiriş lazımdır. Nümayəndələr Palatası sənədi 331-0 səslə, Senat isə yekdilliklə qəbul edib.",
+    "Trump-ın narazılığı qalır. Dekabrın 23-də WSJ-yə yazıb ki, çip bazarı çökür və qanun böyük ticarət müharibəsi yarada bilər. Ertəsi gün bazarda mənzərə qarışıq idi: ASML 1,5 faiz, Micron və AMD də ucuzlaşıb, Nvidia isə cüzi bahalaşıb.",
+    "Çin Xarici İşlər Nazirliyi qanunu ikitərəfli əlaqələrə zərərli sayır. Nazirlik ABŞ dayanmasa, qəti cavab tədbirləri görüləcəyi ilə hədələyir."
+  ],
+  "niye": "Veto ehtimalı azalırsa, Çinə çip satışına məhdudiyyətlər prezidentin qərarından daha az asılı olub qanunla möhkəmlənə bilər. Bu, həm çip istehsalçılarına, həm də ABŞ-Çin münasibətlərinə təsir edər.",
+  "qeyd": "İmza sözü yalnız NBC News müsahibəsindən məlumdur, başqa nəşrlər ona istinad edir. «Çip bazarı çökür» Trump-ın öz sözüdür.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/President_Trump_and_the_First_Lady_in_India_%2849580847647%29.jpg/960px-President_Trump_and_the_First_Lady_in_India_%2849580847647%29.jpg", "ad": "The White House from Washington, DC, Public domain", "sehife": "https://commons.wikimedia.org/wiki/File:President_Trump_and_the_First_Lady_in_India_(49580847647).jpg", "izah": "Arxiv fotosu: Donald Trump Hindistan səfərində, 2020. Çip qanunu hələ imzalanmayıb"},
+  "etibar": "tək mənbə",
+  "menbeler": [
+    {"ad": "NBC News", "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"},
+    {"ad": "ABC News", "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"},
+    {"ad": "Seoul Economic Daily", "url": "https://en.sedaily.com/world/2026/12/25/wall-street-rallies-on-santa-hopes-but-chip-stocks-slip"}
+  ],
+  "video": {"ad": "Trump tells NBC News he won't veto chip export controls bill", "url": "https://www.nbcnews.com/now/video/trump-tells-nbc-news-he-won-t-veto-chip-export-controls-bill-275849797917"}
+}

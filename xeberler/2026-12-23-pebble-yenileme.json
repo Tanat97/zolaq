@@ -1,0 +1,23 @@
+{
+  "id": "pebble-yenileme",
+  "tarix": "2026-12-23",
+  "movzu": "İstifadəçi yenilikləri",
+  "vaciblik": 4,
+  "basliq": "Pebble: 2 Duo saatının batareya ömrü proqram yeniləməsi ilə 35 günə çatıb",
+  "xulase": "Pebble son aylarda çıxan yenilikləri bir yerdə təqdim edib: daha uzun batareya ömrü, telefonu tapmaq, plaginlər və tünd rejim.",
+  "metn": [
+    "Pebble ağıllı saatları üçün son aylarda çıxardığı yenilikləri bir yerə toplayıb. Yəni bunların hamısı bu gün çıxmayıb. 9to5Google-a görə, yeniliklər Pebble 2 Duo, Time 2 və Round 2 üçündür.",
+    "Ən böyük fərq batareyadadır. Şirkətin öz ölçməsinə görə, Pebble 2 Duo-nun median batareya ömrü iyundan dekabra 19,5 gündən 35,4 günə qalxıb. Median o deməkdir ki, saatların yarısı bundan çox, yarısı az işləyir. Android Authority artımı proqramın optimallaşdırılması ilə izah edir. Time 2 isə təxminən 3 gün qazanıb.",
+    "Find My Phone tətbiqi telefon vibrasiyada olsa da, zəng çaldırır, onu ayrıca quraşdırmaq lazımdır. Təqvim, hava və telefon plaginləri Pebble tətbiqində Apps → Plugins → Add bölməsindədir, musiqi və bildiriş plaginləri yalnız Android-də işləyir. Tünd rejimi saatda Settings → Themes → Dark Mode ilə açmaq, ekran işığını isə ovucla söndürmək olur.",
+    "Saatın özü yenilənsin deyə tətbiqdə Settings → Phone → General → Update PebbleOS Automatically seçimini yandırın. Time 2-də telefon zəngləri və yeni Chat tətbiqi hələ plandadır, tarixi açıqlanmayıb."
+  ],
+  "niye": "Saat alındıqdan sonra da yaxşılaşa bilər: burada batareya ömrünü yeni cihaz yox, proqram uzadıb. Bu, köhnə modeli dəyişmək ehtiyacını azaldır.",
+  "qeyd": "Batareya rəqəmləri Pebble-ın öz ölçməsidir.",
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "Pebble", "url": "https://repebble.com/blog/mega-pebble-software-update"},
+    {"ad": "9to5Google", "url": "https://9to5google.com/2026/12/24/pebble-smartwatch-major-update/"},
+    {"ad": "Android Authority", "url": "https://www.androidauthority.com/pebble-plugins-battery-life-upgrades-3749915/"}
+  ],
+  "video": {"ad": "Mega Pebble software update!", "url": "https://www.youtube.com/watch?v=jakJXBgNlQA"}
+}

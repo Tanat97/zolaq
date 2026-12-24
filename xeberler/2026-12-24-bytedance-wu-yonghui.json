@@ -1,0 +1,22 @@
+{
+  "id": "bytedance-wu-yonghui",
+  "tarix": "2026-12-24",
+  "movzu": "Süni intellekt",
+  "vaciblik": 5,
+  "basliq": "İddia: ByteDance-in keçmiş AI rəhbəri Wu Yonghui şirkətdən gedir",
+  "xulase": "The Information və Çin nəşrləri adsız mənbələrə istinadən Wu Yonghui-nin ByteDance-dən ayrıldığını yazır. Şirkət bunu təsdiqləməyib.",
+  "metn": [
+    "İddia olunur ki, TikTok-un sahibi ByteDance-in keçmiş AI rəhbəri Wu Yonghui şirkətdən gedir. PYMNTS bu xəbəri The Information-a istinadən ötürür, o isə adsız mənbələrə söykənir. Çinin Guancha və Kechuangban Daily nəşrləri də öz adsız mənbələrindən oxşar məlumat verib. ByteDance xəbəri təsdiqləməyib.",
+    "PYMNTS-ə görə, Wu işçilərə şəxsi səbəblərlə getdiyini deyib. Təxminən iki həftə əvvəl Seed-in, yəni ByteDance-in AI modelləri üzrə komandasının rəhbərliyini baş direktor Liang Rubo öz üzərinə götürüb.",
+    "Wu ByteDance-ə 2025-in əvvəlində Google DeepMind-dan gəlmişdi. Guancha yazır ki, o, Silikon Vadisinə qayıda bilər."
+  ],
+  "niye": "Xəbər doğrudursa, ByteDance AI modellərini quran komandanın keçmiş rəhbərini tamam itirir. Bu, AI sahəsində təcrübəli adamların şirkətlər arasında nə qədər tez yer dəyişdiyini də göstərir.",
+  "qeyd": "Xəbər adsız mənbələrə əsaslanır, ByteDance-in rəsmi təsdiqi yoxdur.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/ByteDance_logo_English.svg/960px-ByteDance_logo_English.svg.png", "ad": "ByteDance, Public domain", "sehife": "https://commons.wikimedia.org/wiki/File:ByteDance_logo_English.svg", "logo": true},
+  "etibar": "qeyri-rəsmi",
+  "menbeler": [
+    {"ad": "PYMNTS", "url": "https://www.pymnts.com/news/artificial-intelligence/2026/bytedance-ai-chief-leave-2-weeks-after-ceo-takes-over-division/"},
+    {"ad": "Guancha (Tencent News)", "url": "https://news.qq.com/rain/a/20261224A0HVT100"},
+    {"ad": "The Paper", "url": "https://www.thepaper.cn/newsDetail_forward_34780750"}
+  ]
+}

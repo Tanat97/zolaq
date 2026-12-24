@@ -1,0 +1,21 @@
+{
+  "id": "pentaqon-3d-printer",
+  "tarix": "2026-12-23",
+  "movzu": "Siyasət və çiplər",
+  "vaciblik": 5,
+  "basliq": "Pentaqon Çinlə bağlı 3D printerlərin satınalmasını dayandırır",
+  "xulase": "Qadağa Rusiya, İran və KXDR ilə bağlı printerlərə də aiddir və dekabrın 18-dən qüvvədədir. Adi alıcılara satışa toxunmur.",
+  "metn": [
+    "Pentaqon müqavilə məmurlarına Çin, Rusiya, İran və KXDR ilə bağlı 3D printerləri almağı qadağan edib. Göstəriş dekabrın 16-da verilib, qadağa isə 18-dən qüvvədədir. Əsası 2026 maliyyə ilinin müdafiə qanununun 849-cu bölməsidir.",
+    "Meyar istehsalçının özüdür: ABŞ-ın məhdudiyyət siyahılarında olub-olmadığına, harada qeydiyyatdan keçdiyinə, kimə məxsus olduğuna və kimin nəzarətində olduğuna baxılır. Kəşfiyyat, elektron və informasiya müharibəsi üzrə işlər, o cümlədən sınaq və təlim istisnadır.",
+    "Tom's Hardware təsirlənən markalar sırasında Bambu Lab, Creality və Elegoo-nun adını çəkir. Qanunun özündə isə marka adı yoxdur, yalnız meyarlar var. Qadağa Pentaqonun satınalmasına aiddir, adi alıcı bu printerləri yenə ala bilər."
+  ],
+  "niye": "ABŞ təchizatda Çindən asılılığı azaltmaq xəttini çiplərdən kənara, istehsal avadanlığına da yayır. Sahibliyin də yoxlanması qadağadan yan keçməyi çətinləşdirir.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Creality-K1C.jpg/960px-Creality-K1C.jpg", "ad": "Mortymore, CC BY 2.0", "sehife": "https://commons.wikimedia.org/wiki/File:Creality-K1C.jpg", "izah": "Creality K1C printeri: Tom's Hardware markanı təsirlənənlər sırasında çəkir"},
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "3D Printing Industry", "url": "https://3dprintingindustry.com/news/pentagon-memo-blocks-purchases-of-certain-foreign-linked-3d-printers-with-three-exceptions-290653/"},
+    {"ad": "Tom's Hardware (Yahoo)", "url": "https://www.yahoo.com/news/politics/articles/pentagon-bans-us-military-buying-152000528.html"},
+    {"ad": "VoxelMatters", "url": "https://www.voxelmatters.com/pentagon-ban-on-3d-printers-tied-to-china-takes-effect/"}
+  ]
+}

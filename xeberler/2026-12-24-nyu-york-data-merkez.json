@@ -1,0 +1,23 @@
+{
+  "id": "nyu-york-data-merkez",
+  "tarix": "2026-12-24",
+  "movzu": "Siyasət və çiplər",
+  "vaciblik": 7,
+  "basliq": "Nyu-York data mərkəzləri qanununu imzaladı: iri mərkəzlər satış vergisi güzəştini itirir",
+  "xulase": "Qubernatorluğa görə, iri data mərkəzləri 2040-a qədər enerjisinin ən azı 70 faizini bərpa olunan mənbələrdən almalıdır. FingerLakes1 isə yazır ki, imzalanan mətndə rəqəmlər başqadır.",
+  "metn": [
+    "Nyu-York qubernatoru Kathy Hochul data mərkəzləri haqqında qanunu (Responsible Data Center Development Act) imzalayıb. Bu, dekabrın 24-də elan olunub. Qubernatorluğun açıqladığı şərtlərə görə, gücü 20 MVt və daha çox olan mərkəzlər 2040-a qədər enerjisinin ən azı 70 faizini bərpa olunan mənbələrdən almalıdır. Onlar satış vergisi güzəştini və ştatın ucuz hidroenerjisini də itirir.",
+    "36 MVt-dan başlayan mərkəzlər hər icmada ən azı iki ictimai dinləmə keçirməli və icma ilə məcburi saziş bağlamalıdır. Hiper miqyaslı, yəni ən nəhəng mərkəzlər isə hər MVt üçün icma fonduna ən azı 1 milyon dollar verir.",
+    "Ştat yeni hiper miqyaslı mərkəzlərə ekoloji icazələri iyulda dayandırmışdı, FingerLakes1-ə görə, onda hədd 50 MVt idi. Qubernatorluq deyir ki, yeni qanunla fasilə 36 MVt və daha böyük mərkəzlərə aid olacaq, ekoloji rəy bitib yeni qaydalar qüvvəyə minəndən sonra daha 6 ay çəkəcək. Dəqiq son tarix yoxdur, qanunun müəllifləri isə 2027-nin sonunu deyir.",
+    "Rəqəmlərdə isə ziddiyyət var. FingerLakes1 yazır ki, imzalanan mətndə gücü 5 MVt və daha çox olan mərkəzlər üçün 2040-a qədər 90 faiz bərpa olunan enerji, 20 MVt-dan başlayanlar üçün 1 illik fasilə nəzərdə tutulub. Nəşrə görə, elan olunan yeni şərtlər (20 MVt-dan 70 faiz, 36 MVt-dan fasilə) yanvarda ayrıca düzəlişlə qanunvericilərdən keçməlidir. Qubernatorluq bu şərtləri artıq qanunun bir hissəsi kimi təqdim edir."
+  ],
+  "niye": "AI böyüdükcə data mərkəzlərinə tələbat da artır, onların enerji yükünü kimin daşıyacağı isə mübahisəlidir. Nyu-York bu yükün bir hissəsini şirkətlərin üzərinə qoymağa çalışır.",
+  "qeyd": "Mənbələr hədlərdə fərqlənir. Qubernatorluq 20 MVt+ üçün 70 faiz, 36 MVt+ üçün fasilə deyir, FingerLakes1-ə görə isə imzalanan mətndə 5 MVt+ üçün 90 faiz, 20 MVt+ üçün 1 illik fasilə yazılıb və yeni rəqəmlər yanvarda ayrıca düzəliş tələb edir.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/New_York_State_Governor_Kathy_Hochul_meets_with_Cathaoirleach%2C_Senator_Jerry_Buttimer%2C_in_Leinster_House._17_May_2024_%2853726335277%29.jpg/960px-New_York_State_Governor_Kathy_Hochul_meets_with_Cathaoirleach%2C_Senator_Jerry_Buttimer%2C_in_Leinster_House._17_May_2024_%2853726335277%29.jpg", "ad": "Houses of the Oireachtas from Ireland, CC BY 2.0", "sehife": "https://commons.wikimedia.org/wiki/File:New_York_State_Governor_Kathy_Hochul_meets_with_Cathaoirleach,_Senator_Jerry_Buttimer,_in_Leinster_House._17_May_2024_(53726335277).jpg", "izah": "Arxiv fotosu: qubernator Kathy Hochul (solda) İrlandiya səfərində, may 2024"},
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "Nyu-York qubernatorluğu", "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law"},
+    {"ad": "FingerLakes1", "url": "https://www.fingerlakes1.com/2026/12/24/hochul-signs-data-center-law-protections-limitations/"},
+    {"ad": "ABC7", "url": "https://abc7ny.com/story/ny-gov-hochul-signs-new-data-center-protections-law/20193163/"}
+  ]
+}

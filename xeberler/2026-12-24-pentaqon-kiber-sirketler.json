@@ -1,0 +1,20 @@
+{
+  "id": "pentaqon-kiber-sirketler",
+  "tarix": "2026-12-24T19:00",
+  "movzu": "Siyasət və çiplər",
+  "vaciblik": 7,
+  "basliq": "Pentaqon özəl şirkətləri kiberəməliyyatlara cəlb etməyi planlaşdırır",
+  "xulase": "Yeni kiberstrategiyaya görə, hədəfi nazirlik seçəcək, şirkətlər onun nəzarəti altında işləyəcək. Şirkətlərin necə seçiləcəyi hələ açıqlanmayıb.",
+  "metn": [
+    "Pentaqon yeni kiberstrategiyasının açıq variantını yayıb. Əvvəlki strategiya 2023-cü ildən idi. The Record-a görə, sənəd 15 səhifədir və 9 bəndlik plandan ibarətdir.",
+    "Ən diqqətçəkən hissə «Cyber Effects as a Service» təşəbbüsüdür: özəl şirkətlər kiberəməliyyatlara cəlb olunacaq. Nazirin kibersiyasət üzrə köməkçisi Katie Sutton deyir ki, hədəfi nazirlik seçəcək, şirkət isə işi onun nəzarəti altında görəcək. O vurğulayır ki, söhbət şirkətlərin özbaşına «cavab hücumu»ndan getmir.",
+    "Suallar qalır. The Record yazır ki, hansı qurumun nəzarət edəcəyi və şirkətlərin necə seçiləcəyi açıqlanmayıb. Defense One isə diqqət çəkir ki, açıq xülasədə Rusiya, İran və KXDR-in adı yoxdur."
+  ],
+  "niye": "Plan həyata keçsə, dövlətin kiberəməliyyatları ilə özəl biznes arasındakı sərhəd incələcək. Ona görə nəzarətin kimdə olacağı əsas sualdır.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Aerial_view_of_the_Pentagon%2C_Arlington%2C_VA_%2838285035892%29.jpg/960px-Aerial_view_of_the_Pentagon%2C_Arlington%2C_VA_%2838285035892%29.jpg", "ad": "mariordo59 from Santo Domingo, Dominican Republic, CC BY-SA 2.0", "sehife": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Pentagon,_Arlington,_VA_(38285035892).jpg", "izah": "Arxiv fotosu: Pentaqonun binası"},
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "Defense One", "url": "https://www.defenseone.com/policy/2026/12/pentagon-firms-cyber-operations-strategy/417984/"},
+    {"ad": "The Record", "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking"}
+  ]
+}

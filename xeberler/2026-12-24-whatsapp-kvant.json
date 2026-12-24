@@ -1,0 +1,21 @@
+{
+  "id": "whatsapp-kvant",
+  "tarix": "2026-12-24T18:56",
+  "movzu": "İstifadəçi yenilikləri",
+  "vaciblik": 7,
+  "basliq": "WhatsApp mesajları kvant kompüterlərindən də qorumağa başlayır",
+  "xulase": "Mövcud şifrələmənin üstünə kvant kompüterlərinə davamlı əlavə qat gəlir. Yenilik mərhələli yayılır, istifadəçi heç nə etməli deyil.",
+  "metn": [
+    "WhatsApp uçdan-uca şifrələməsinə yeni qoruma qatı əlavə edir. Uçdan-uca şifrələmə o deməkdir ki, mesajı yalnız yazan və alan oxuya bilir. Meta yeniliyi dekabrın 21-də elan edib. Köhnə şifrələmə yerində qalır, yeni qat onun üstünə gəlir.",
+    "Səbəb gələcəyin təhlükəsidir. Güclü kvant kompüterləri yaransa, bugünkü şifrələri aça bilər. Yeni qat məhz buna davamlı olmaq üçün qurulub.",
+    "Yenilik iPhone, Android və veb üçündür və əvvəlcə təkbətək mesajları əhatə edir. Daha bir neçə hissə və platformanın 2027-nin birinci yarısında əlavə olunması planlaşdırılır. Meta-nın dediyinə görə, tətbiqlə mesaj serverləri arasındakı bağlantı artıq belə qorunur.",
+    "Ayarlarda bunun üçün açar axtarmayın, yoxdur: qoruma özü qoşulur. Yayılma mərhələlidir, WABetaInfo-ya görə, hələlik bəzi istifadəçilərə çatıb."
+  ],
+  "niye": "Şifrələməni təhlükə yaranandan sonra dəyişmək gec ola bilər. Ona görə qorumanı kvant kompüterləri hələ güclənməmiş qurmaq məntiqlidir.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/WhatsApp_Logo_green.svg/960px-WhatsApp_Logo_green.svg.png", "ad": "WhatsApp, Public domain", "sehife": "https://commons.wikimedia.org/wiki/File:WhatsApp_Logo_green.svg", "logo": true},
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "Meta", "url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/"},
+    {"ad": "MacRumors", "url": "https://www.macrumors.com/2026/12/24/whatsapp-rolls-out-quantum-resistant-encryption/"}
+  ]
+}

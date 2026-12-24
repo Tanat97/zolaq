@@ -1,0 +1,20 @@
+{
+  "id": "macos-raspberry-pi",
+  "tarix": "2026-12-24",
+  "movzu": "Trendlər",
+  "vaciblik": 3,
+  "basliq": "Texnobloqer macOS-u Raspberry Pi 5-də və 128 nüvəli Arm kompüterində işə salıb",
+  "xulase": "Jeff Geerling macOS-u Apple-ın dəstəkləmədiyi iki cihazda açıb. Təcrübə maraqlıdır, amma gündəlik istifadə üçün ciddi məhdudiyyətləri var.",
+  "metn": [
+    "Texnobloqer Jeff Geerling macOS-u balaca lövhə-kompüter Raspberry Pi 5-də və 128 nüvəli Arm kompüteri System76 Thelio Astra-da işə salıb. Astra-da sistemi açmaq üçün açıq layihə olan Project Malum-a əsaslanıb, 128 nüvədən 126-sı işləyir. AMD videokartları üçün «Windfall» adlı drayveri isə AI köməyi ilə, başqa bir açıq layihənin, Pectin-in üzərində hazırlayıb.",
+    "Evdə təkrarlamaq istəyənlər üçün xəbərdarlıq: Apple bunu dəstəkləmir və macOS-un sistem qorumasını (SIP) söndürmək lazım gəlir. Messages, Apple Music və Apple TV işləmir, tətbiqlər də yavaş açılır."
+  ],
+  "niye": "Təcrübə göstərir ki, həvəskarlar açıq layihələr və AI köməyi ilə çətin drayver işinə də girişə bilir. Praktik alternativdən çox, texniki maraq üçündür.",
+  "qeyd": "Məlumat Geerling-in öz bloquna və layihə səhifəsinə əsaslanır.",
+  "etibar": "qeyri-rəsmi",
+  "menbeler": [
+    {"ad": "Jeff Geerling", "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"},
+    {"ad": "Windfall (GitHub)", "url": "https://github.com/geerlingguy/windfall"}
+  ],
+  "video": {"ad": "macOS 27.2 boots on a Raspberry Pi 5 (bare metal)", "url": "https://www.youtube.com/watch?v=L3oUDz2OC5E"}
+}
