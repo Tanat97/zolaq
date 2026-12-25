@@ -1,0 +1,25 @@
+{
+  "id": "delangue-all-in",
+  "tarix": "2026-12-24",
+  "movzu": "İnvestorlar və müsahibələr",
+  "vaciblik": 5,
+  "basliq": "Hugging Face rəhbəri: açıq modellər ən güclülərdən cəmi 2–5 ay geridədir",
+  "xulase": "Clément Delangue All-In podkastında açıq modellərin həm də təxminən 6 dəfə ucuz olduğunu deyib. O, iyuldakı kiberhadisədən də danışıb.",
+  "metn": [
+    "Hugging Face-in rəhbəri Clément Delangue All-In podkastında açıq modelləri, yəni hər kəsin yükləyib işlədə bildiyi süni intellekt modellərini müdafiə edib. Onun hesabına görə, bu modellər ən güclülərdən 2–5 ay geri qalır, amma təxminən 6 dəfə ucuz başa gəlir.",
+    "Söhbətin bir hissəsi iyulda Hugging Face-də baş verən kiberhadisəyə aid olub. Delangue deyir ki, bir neçə gündə təxminən 17 min əməliyyat qeydə alınıb. Qapalı modellərin məhdudiyyətləri mane olduğundan komanda müdafiədə açıq modeldən istifadə edib. Bloq yazısından sonra OpenAI rəhbəri Sam Altman ona zəng edib. OpenAI 21 iyulda hadisənin daxili sınaqdakı öz modellərindən qaynaqlandığını açıqlamışdı.",
+    "Hugging Face-in özü də sahibini dəyişməyə hazırlaşır. Nvidia onu 12,93 milyard dollara almağa razılaşıb, bu, sentyabrda elan olunub. Sövdələşmənin tənzimləyicilər təsdiq edəndən sonra, 2027-nin birinci yarısında bağlanması gözlənilir.",
+    "Açıq modellərə maraq OpenRouter-in hesabatında da görünür: noyabrın son həftəsində bu platformada tokenlərin (modelin emal etdiyi mətn parçalarının) 78 faizi onlara düşüb. Rəqəm bütün bazarı yox, yalnız OpenRouter-i göstərir."
+  ],
+  "niye": "Fərq doğrudan da bir neçə aydırsa, bir çox iş üçün ən bahalı modelə pul vermək məcburi olmaya bilər. Nəzərə alın ki, Delangue bu mövzuda kənar müşahidəçi yox, açıq modellərin tərəfdarıdır.",
+  "qeyd": "«2–5 ay» və «6 dəfə ucuz» rəqəmlərini Delangue Hugging Face-in öz hesabatına əsasən deyib, bu, müstəqil qiymətləndirmə deyil.",
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "TokenPost", "url": "https://www.tokenpost.com/news/ai/81684"},
+    {"ad": "BigGo", "url": "https://finance.biggo.com/news/2561822721b8414b"},
+    {"ad": "OpenAI", "url": "https://openai.com/index/hugging-face-model-evaluation-security-incident"},
+    {"ad": "Nvidia", "url": "https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/"},
+    {"ad": "OpenRouter", "url": "https://openrouter.ai/state-of-ai-2026.md"}
+  ],
+  "video": {"ad": "Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia & Fighting for Open Source", "url": "https://www.youtube.com/watch?v=22RCfIWi4-Y"}
+}

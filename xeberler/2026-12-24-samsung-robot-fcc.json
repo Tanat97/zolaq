@@ -1,0 +1,21 @@
+{
+  "id": "samsung-robot-fcc",
+  "tarix": "2026-12-24T12:01",
+  "movzu": "Siyasət və çiplər",
+  "vaciblik": 5,
+  "basliq": "ABŞ Samsung-un törəməsinin RB-Y1 robotuna şərti icazə verib",
+  "xulase": "FCC Rainbow Robotics-in robotunu təhlükəsizlik riski siyahısından çıxarıb. Satış üçün hələ yekun sertifikat lazımdır.",
+  "metn": [
+    "Samsung-un törəməsi Rainbow Robotics ABŞ bazarına bir addım yaxınlaşıb. ABŞ-ın rabitə tənzimləyicisi FCC 23 dekabr tarixli bildirişində şirkətin RB-Y1 robotunu Covered List-dən, yəni təhlükəsizlik riski sayılan avadanlıq siyahısından çıxarıb. Qərar ABŞ Müharibə Nazirliyinin (Pentaqon) rəyinə əsaslanır. RB-Y1 təkərli baza üzərində qurulmuş iki qollu robotdur.",
+    "FCC xaricdə istehsal olunan qabaqcıl robotlara məhdudiyyəti iyulda qoyub. RB-Y1-ə verilən icazə şərtlidir: istehsalı ABŞ-a köçürmə planına əməl olunmalıdır, pozulsa, icazə ləğv edilə bilər. Güzəşt yalnız bu modelə aiddir.",
+    "Məhdudiyyətdən sonra RB-Y1-in ABŞ-a göndərişləri dayanmışdı, satış üçün hələ yekun sertifikat lazımdır. Şirkət FCC-nin yekun sertifikatını 2–4 həftəyə gözləyir."
+  ],
+  "niye": "Qərar göstərir ki, xarici robot istehsalçıları üçün ABŞ bazarının qapısı tam bağlı deyil. Amma giriş haqqı istehsalı ABŞ-a köçürmək ola bilər.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Samsung_wordmark.svg/960px-Samsung_wordmark.svg.png", "ad": "Samsung, Public domain", "sehife": "https://commons.wikimedia.org/wiki/File:Samsung_wordmark.svg", "logo": true},
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "FCC", "url": "https://docs.fcc.gov/public/attachments/DA-26-1382A1.txt"},
+    {"ad": "Seoul Economic Daily", "url": "https://en.sedaily.com/business/2026/12/24/samsung-opens-us-humanoid-path-as-rainbow-robotics-clears"},
+    {"ad": "Edaily", "url": "https://en.edaily.co.kr/news/eda202612245213/"}
+  ]
+}

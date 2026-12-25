@@ -1,0 +1,25 @@
+{
+  "id": "sb-energy-ipo",
+  "tarix": "2026-12-25T06:03",
+  "movzu": "Şirkətlər və startaplar",
+  "vaciblik": 6,
+  "basliq": "Bloomberg: SoftBank SB Energy-nin birjaya çıxışını müvəqqəti dayandırıb",
+  "xulase": "Bloomberg-in məlumatına görə, data mərkəzi şirkəti SB Energy-nin IPO-su (birjaya çıxışı) müvəqqəti saxlanılıb. Rəsmi təsdiq hələ yoxdur.",
+  "metn": [
+    "Bloomberg yazır ki, SoftBank data mərkəzi şirkəti SB Energy-nin IPO-sunu, yəni birjaya çıxışını müvəqqəti dayandırıb. Bu məlumatın rəsmi təsdiqini görməmişik.",
+    "SB Energy ABŞ-ın Ohayo ştatında, Piketon yaxınlığında data mərkəzi layihəsi üzərində işləyir. Layihənin elan edilmiş ümumi miqyası 500 milyard dollardır, amma bu, xərclənmiş pul deyil. Şirkət tikintini mərhələlərlə aparacağını, birinci mərhələnin 2028-də işə düşəcəyini deyir.",
+    "OpenAI təxminən 8 GVt güc üçün 20 illik icarə müqaviləsi imzalayıb. Nvidia ilkin 4,25 GVt üçün zəmanət verir, bu zəmanətin yuxarı həddi 105 milyard dollardır.",
+    "IPO sənədlərinə görə, SB Energy 2026-nın birinci yarısında təxminən 139 milyon dollar gəlir əldə edib. Xalis zərəri isə təxminən 3,2 milyard dollar olub."
+  ],
+  "niye": "Süni intellekt üçün data mərkəzləri çox böyük pul tələb edir və birja bu pulun mümkün mənbələrindən biridir. Fasilə təsdiqlənsə, belə layihələrin necə maliyyələşəcəyi sualı daha da aktuallaşar.",
+  "qeyd": "Dayandırma xəbəri Bloomberg-in məlumatına əsaslanır. Orijinal yazını oxumamışıq, onu təkrar nəşrlərdən götürmüşük.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/SoftBank_Group_logo.svg/960px-SoftBank_Group_logo.svg.png", "ad": "Unknown author Unknown author, Public domain", "sehife": "https://commons.wikimedia.org/wiki/File:SoftBank_Group_logo.svg", "logo": true},
+  "etibar": "qeyri-rəsmi",
+  "menbeler": [
+    {"ad": "Investing.com", "url": "https://in.investing.com/news/stock-market-news/softbank-puts-ai-data-center-ipo-plans-on-hold-amid-funding-questions-bloomberg-5773145"},
+    {"ad": "Traders Web (Yahoo Japan)", "url": "https://finance.yahoo.co.jp/news/detail/dae965c9b21b2c4b42eca3532154a2a61d492ffa"},
+    {"ad": "Data Center Frontier", "url": "https://www.datacenterfrontier.com/hyperscale/article/55398883/ports-pike-takes-shape-as-an-8-gw-ai-infrastructure-model"},
+    {"ad": "IBTimes", "url": "https://www.ibtimes.com/softbanks-sb-energy-files-ipo-openai-dependence-emerges-major-risk-3807039"},
+    {"ad": "IBTimes MX", "url": "https://mx.ibtimes.com/softbank-sb-energy-ipo-ohio-ai-project-8953"}
+  ]
+}

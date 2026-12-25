@@ -1,0 +1,23 @@
+{
+  "id": "grok-4-8",
+  "tarix": "2026-12-25T02:08",
+  "movzu": "Süni intellekt",
+  "vaciblik": 5,
+  "basliq": "Musk: Grok 4.8 üçün daha böyük, 1,8 trilyon parametrli model seçilib",
+  "xulase": "Elon Musk-ın dediyinə görə, yeni model daxili müqayisədə xeyli yaxşı nəticə verib. Ən azı beta versiya Miladdan az sonra vəd olunur, dəqiq tarix yoxdur.",
+  "metn": [
+    "xAI Grok 4.8-in əsasını dəyişib. Musk X-də yazıb ki, 1,7 trilyon parametrli model əvəzinə 1,8 trilyon parametrli «looped» (dövrəli) model seçilib. Parametr modelin öyrənmə zamanı tənzimlənən daxili ədədləridir. Əvvəlki planda bu böyük model Grok 4.9 adı ilə çıxmalı idi.",
+    "Musk-ın sözünə görə, model daxili müqayisədə xeyli yaxşı çıxıb və indi gücləndirmə ilə öyrətmə mərhələsindədir, yəni cavablarına verilən qiymətlə təkmilləşdirilir. Miladdan az sonra ən azı beta versiya vəd edilir. Qiymət və test nəticələri açıqlanmayıb.",
+    "«Looped» sözünün nə demək olduğunu xAI izah etməyib. Gigazine ehtimal edir ki, söhbət eyni qatların təkrar işlədildiyi Looped Transformer quruluşundan gedə bilər.",
+    "Növbəti addım da başlayıb: Musk 3,6 trilyon parametrli modelin təlimə buraxıldığını və bunun təxminən 20 gün çəkəcəyini deyir."
+  ],
+  "niye": "Buraxılışa az qalmış modelin dəyişdirilməsi xAI-ın planlarının nə qədər tez dəyişdiyini göstərir. Real fərqi isə yalnız model çıxandan sonra müstəqil testlər göstərəcək.",
+  "qeyd": "Modellə bağlı məlumatlar Musk-ın öz sözləridir, müstəqil təsdiqi yoxdur.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/SpaceXAI_logo.svg/960px-SpaceXAI_logo.svg.png", "ad": "Space Exploration Technologies Corp., Public domain", "sehife": "https://commons.wikimedia.org/wiki/File:SpaceXAI_logo.svg", "logo": true, "izah": "Grok-u hazırlayan xAI-ın loqosu"},
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "Gigazine", "url": "https://gigazine.net/gsc_news/en/20261225-grok-4-8-looped-model/"},
+    {"ad": "TokenPost", "url": "https://www.tokenpost.com/news/technology/82092"},
+    {"ad": "Business Upturn", "url": "https://businessupturn.com/technology/xai-swaps-grok-4-8-to-a-bigger-looped-model-days-before-its-beta/"}
+  ]
+}

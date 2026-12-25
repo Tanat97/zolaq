@@ -1,0 +1,23 @@
+{
+  "id": "meta-entrepreneur",
+  "tarix": "2026-12-24",
+  "movzu": "Süni intellekt",
+  "vaciblik": 7,
+  "basliq": "Məhkəmə sənədi: Meta əməkdaşları AI cavablarının saytları kənarda qoyduğunu yazıb",
+  "xulase": "Entrepreneur Media-nın Meta-ya qarşı müəllif hüququ işində daxili yazışmaların daha çox hissəsi açılıb. Meta pozuntunu inkar edir, məhkəmə hələ qərar verməyib.",
+  "metn": [
+    "Entrepreneur Media Meta-nı müəllif hüququnu pozmaqda ittiham edir. San-Fransiskoda hakim Vince Chhabria-nın baxdığı bu işdə 23 dekabrda daha az qaralanmış sənəd açılıb. Oradakı daxili yazışmalarda Meta əməkdaşları Meta AI cavablarının saytları aradan çıxardığını qeyd edir, şirkətin başqalarının kontentindən faydalandığını, gəliri isə bölüşmədiyini yazırlar.",
+    "Sənədə görə, bir daxili testdə Meta AI cavablarının yalnız 0,24 faizində kənar mənbəyə istinad olub. Orada o da yazılıb ki, Meta Entrepreneur saytlarından təxminən 715 min veb-səhifə qeydinin Llama 4-ün təlimində istifadə olunduğunu etiraf edib.",
+    "Entrepreneur Media iddia edir ki, kitabları pirat kitabxanalardan götürülüb. İş 597 əsəri əhatə edir: 424 kitab və 173 jurnal sayı.",
+    "Meta pozuntunu inkar edir və «ədalətli istifadə»yə (fair use, müəllif icazəsi olmadan məhdud istifadəyə yol verən hüquqi prinsip) istinad edir. Cavab üçün son tarix 12 yanvar, dinləmə isə 25 fevral 2027-dir."
+  ],
+  "niye": "Süni intellekt cavabı birbaşa verəndə oxucu mənbə sayta keçməyə bilər, saytlar isə oxucu ilə yaşayır. Bu iş naşirlərlə AI şirkətləri arasındakı mübahisənin gedişinə təsir edə bilər.",
+  "qeyd": "Yazışmalardan sitatları iddiaçı tərəf seçib, tam kontekst görünmür.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Meta_AI_Logo_%282026%29.svg/960px-Meta_AI_Logo_%282026%29.svg.png", "ad": "Meta Platforms, Inc., Public domain", "sehife": "https://commons.wikimedia.org/wiki/File:Meta_AI_Logo_(2026).svg", "logo": true},
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "PPC Land", "url": "https://ppc.land/meta-wanted-an-answer-machine-entrepreneur-says-its-books-paid-for-it/"},
+    {"ad": "Entangled Text", "url": "https://www.entangledtext.com/news/entrepreneur-media-says-books-tracked-most-closely-by-meta-s-llama-lost-60-of-sales"},
+    {"ad": "WFB News", "url": "https://wfbnews.com/meta-employees-knew-ai-answers-might-drive-traffic-away-from-publishers/"}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "zerotier-sizma",
+  "tarix": "2026-12-25T05:00",
+  "movzu": "Şirkətlər və startaplar",
+  "vaciblik": 8,
+  "basliq": "ZeroTier-ə icazəsiz giriş olub: istifadəçilərə şəbəkələrini yenidən qurmaq tövsiyə edilir",
+  "xulase": "Hücumçu şirkətin serverlərindəki şəbəkə açarlarına çata bilərdi. ZeroTier bunun baş verdiyinə sübut görmədiyini deyir, amma istisna da etmir.",
+  "metn": [
+    "Uzaqdakı cihazları bir virtual şəbəkədə birləşdirən ZeroTier sistemlərinə icazəsiz giriş aşkarlayıb. Şirkətin ilkin məlumatına görə, kənar şəxs 18–22 dekabrda daxili şəbəkəyə, verilənlər bazalarına və məhdud ödəniş məlumatına çatıb. Kod anbarları da təsirlənmiş ola bilər.",
+    "Əsas risk ZeroTier-in öz serverlərində saxladığı nəzarətçi açarlarıdır. Onları ələ keçirən təcrübəli hücumçu şəbəkənin ayarlarını dəyişə, ora yad cihaz əlavə edə bilər. Şirkət açarlara toxunulub-toxunulmadığını təsdiqləyə bilmir, bunun əlamətini də görməyib. Şəbəkədən keçən məlumat isə uçdan-uca şifrələnir və ZeroTier-in dediyinə görə, kənardan oxuna bilməz.",
+    "İstifadəçilərə üç addım tövsiyə olunur: yeni şəbəkə yaradıb bütün cihazları ora köçürmək, iki mərhələli girişi silib yenidən qurmaq, hesabda tanımadığınız cihaz, administrator və ya ayar olub-olmadığını yoxlamaq. Bildirişdən sonra yaradılan şəbəkələr yeni açarlarla işləyir və hadisədən təsirlənmir.",
+    "Şirkət bütün daxili parol və açarlarını dəyişdiyini, boşluqları bağladığını bildirir. Araşdırma davam edir, məlumatı təsirlənmiş ola biləcək müştərilərlə ayrıca əlaqə saxlanılır."
+  ],
+  "niye": "ZeroTier ilə evdəki və ya işdəki cihazlarına uzaqdan qoşulanlar üçün bu, gözləməli xəbər deyil: şəbəkəni yeniləmək istifadəçinin öz işidir.",
+  "sekil": {"url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/ZeroTier_Logo.png", "ad": "ZeroTier, Public domain", "sehife": "https://commons.wikimedia.org/wiki/File:ZeroTier_Logo.png", "logo": true},
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "ZeroTier", "url": "https://status.zerotier.com/posts/details/PEAUZTB"},
+    {"ad": "The CyberSec Guru", "url": "https://thecybersecguru.com/news/zerotier-breach-controller-keys-rebuild-networks/"}
+  ]
+}
