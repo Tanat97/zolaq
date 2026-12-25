@@ -1,0 +1,24 @@
+{
+  "id": "koreya-gomruk-ai-hucum",
+  "tarix": "2026-12-25",
+  "movzu": "Süni intellekt",
+  "vaciblik": 8,
+  "basliq": "Cənubi Koreya gömrüyünə hücum: 860 min səyahətçinin məlumatı ifşa olunmuş ola bilər",
+  "xulase": "Onlayn bəyannamə sisteminə icazəsiz giriş olub. Gömrük xidməti hücumda süni intellektdən istifadə edildiyini ehtimal edir, amma əsasını açıqlamayıb.",
+  "metn": [
+    "Cənubi Koreya Gömrük Xidməti səyahətçilərin bəyannamə doldurduğu onlayn sistemə icazəsiz giriş olduğunu bildirib. İlkin təxminə görə, bu, təxminən 860 min nəfərin məlumatına toxuna bilər. Araşdırma davam edir, rəqəm hələ yekun deyil.",
+    "Söhbət ad, doğum tarixi, pasport nömrəsinin ilk üç simvolu və bəyannamədəki məlumatın bir hissəsindən gedir. Siyahıda birgə gedən ailə üzvlərinin sayı və adamın ekipaj üzvü olub-olmaması da var.",
+    "Giriş 22 dekabrda aşkarlanıb və bloklanıb, ictimaiyyətə isə 25 dekabrda deyilib. Süni intellekt ehtimalı gömrüyün öz qənaətidir: qurum bu nəticəyə necə gəldiyini izah etməyib, şübhəli barədə də məlumat verməyib. Gömrük xidməti baş verənlərə görə üzr istəyib.",
+    "Dekabrda başqa bir hadisə də olub. 13 dekabr tarixli həmin hadisə K-ETA sisteminə, yəni əcnəbilərə elektron səyahət icazəsi verən xidmətə aiddir və təxminən 12 min əcnəbiyə toxunub. İki hadisənin bir-birinə bağlı olduğu təsdiqlənməyib."
+  ],
+  "niye": "Sərhəd sistemlərində insanların vermək məcburiyyətində olduğu şəxsi məlumat toplanır. Süni intellekt ehtimalı təsdiqlənsə, dövlət qurumları müdafiəni bu cür hücumlara görə yenidən düşünməli olacaq.",
+  "qeyd": "860 min ilkin təxmindir. Süni intellektdən istifadə gömrüyün ehtimalıdır, sübutu açıqlanmayıb.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/2025-10-22_06.09.10_Incheon_Airport_Regional_Customs.jpg/960px-2025-10-22_06.09.10_Incheon_Airport_Regional_Customs.jpg", "ad": "Choikwangmo25, CC0", "sehife": "https://commons.wikimedia.org/wiki/File:2025-10-22_06.09.10_Incheon_Airport_Regional_Customs.jpg", "izah": "Arxiv fotosu: Cənubi Koreyanın İnçon hava limanında gömrük"},
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "Kathmandu Post (Reuters)", "url": "https://kathmandupost.com/world/2026/12/25/south-korea-says-suspected-ai-hack-exposes-data-of-860-000-travellers"},
+    {"ad": "Asia Economy", "url": "https://view.asiae.co.kr/article/2026122514591631231"},
+    {"ad": "TNW", "url": "https://thenextweb.com/news/south-korea-customs-hack-ai-860000-travellers"},
+    {"ad": "Kyunghyang Shinmun", "url": "https://www.khan.co.kr/en/article/202612142234007/"}
+  ]
+}

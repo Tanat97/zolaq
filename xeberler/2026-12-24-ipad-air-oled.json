@@ -1,0 +1,20 @@
+{
+  "id": "ipad-air-oled",
+  "tarix": "2026-12-24T16:23",
+  "movzu": "Trendlər",
+  "vaciblik": 3,
+  "basliq": "Sızma: OLED ekranlı iPad Air üçün panellərin kütləvi istehsalı başlayıb",
+  "xulase": "ZDNet Korea-ya görə, BOE 11 düymlük modelin panellərini istehsal etməyə başlayıb. Yeni iPad Air 2027-nin birinci yarısında gözlənilir, Apple bunu təsdiqləməyib.",
+  "metn": [
+    "ZDNet Korea yazır ki, ekran istehsalçısı BOE Apple-ın təsdiqini alandan sonra 11 düymlük iPad Air üçün OLED panellərin kütləvi istehsalına başlayıb. OLED elə ekrandır ki, orada hər piksel özü işıq saçır.",
+    "İddiaya görə, 11 düymlük panelləri BOE ilə Samsung Display bölüşəcək, 13 düymlükləri isə yalnız Samsung Display verəcək. Hər iki ölçünün 2027-nin birinci yarısında çıxacağı gözlənilir. Apple bu məlumatı təsdiqləməyib."
+  ],
+  "niye": "Doğru çıxsa, OLED ekran iPad Air xəttinə də gələcək. Planşet almağa tələsməyənlər üçün bu, nəzərə alınası məlumatdır, amma hələ rəsmi deyil.",
+  "qeyd": "Məlumat ZDNet Korea-nın xəbərinə əsaslanır, Apple təsdiqləməyib.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/IPad_mini_Air_Pro.png/960px-IPad_mini_Air_Pro.png", "ad": "KA KIT, Public domain", "sehife": "https://commons.wikimedia.org/wiki/File:IPad_mini_Air_Pro.png", "izah": "İllüstrasiya: iPad mini, iPad Air və iPad Pro"},
+  "etibar": "qeyri-rəsmi",
+  "menbeler": [
+    {"ad": "MacRumors", "url": "https://www.macrumors.com/2026/12/24/oled-displays-for-ipad-air-enter-production/"},
+    {"ad": "ZDNet Korea", "url": "https://zdnet.co.kr/view/?no=20261223174328"}
+  ]
+}

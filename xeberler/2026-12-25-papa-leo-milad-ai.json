@@ -1,0 +1,23 @@
+{
+  "id": "papa-leo-milad-ai",
+  "tarix": "2026-12-25T13:51",
+  "movzu": "Süni intellekt",
+  "vaciblik": 5,
+  "basliq": "Papa XIV Leo Milad messasında: tərəqqinin meyarı insan olmalıdır",
+  "xulase": "Papa süni intellektin yaratdığı çağırışların getdikcə mürəkkəbləşdiyini və təcililəşdiyini deyib. Onun fikrincə, insanı meyar saymayan inkişaf həqiqi tərəqqi deyil.",
+  "metn": [
+    "Papa XIV Leo 25 dekabrda Müqəddəs Pyotr bazilikasında keçirdiyi gündüz messasında süni intellektdən də danışıb. Onun sözlərinə görə, bu texnologiyanın və ümumən texnoloji tərəqqinin qarşıya qoyduğu suallar həm çətinləşir, həm də daha təcili cavab istəyir.",
+    "Papa üçün ölçü sadədir: inkişafın meyarı insan deyilsə, ona həqiqi tərəqqi demək olmaz. O, eyni messada insan həyatının iqtisadi maraqlara və hakimiyyət ehtirasına tabe edilməsi meylindən də söz açıb.",
+    "Sonra bazilikanın eyvanından ənənəvi «Urbi et Orbi» («Şəhərə və dünyaya») müraciəti səslənib. Papa orada texnoloji irəliləyiş dövrünün vicdanların oyanmasını tələb etdiyini deyib, amma süni intellektin adını çəkməyib.",
+    "Mövzu onun üçün yeni deyil. Crux-un yazdığına görə, 15 dekabrda yayılan Sülh Günü mesajında Papa ölümcül avtonom silahların qadağan edilməsini istəyib."
+  ],
+  "niye": "Süni intellekt mübahisəsi artıq təkcə şirkətlərin və hökumətlərin işi deyil. Papanın bu mövzunu Milad messasına salması onu çox geniş auditoriyaya çatdırır.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Pope_Leo_XIV_3.jpg/960px-Pope_Leo_XIV_3.jpg", "ad": "Edgar Beltrán / The Pillar, CC BY-SA 4.0", "sehife": "https://commons.wikimedia.org/wiki/File:Pope_Leo_XIV_3.jpg", "izah": "Arxiv fotosu: Papa XIV Leo (ortada)"},
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "Vatikan (moizə)", "url": "https://www.vatican.va/content/leo-xiv/en/homilies/2026/documents/20261225-messa-natale.html"},
+    {"ad": "Vatikan (Urbi et Orbi)", "url": "https://www.vatican.va/content/leo-xiv/en/messages/urbi/documents/20261225-urbi-et-orbi-natale.html"},
+    {"ad": "EWTN News", "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-at-christmas-christ-is-free-from-every-logic-of-power"},
+    {"ad": "Crux", "url": "https://cruxnow.com/vatican/2026/12/pope-leo-speaks-about-ai-at-christmas/"}
+  ]
+}

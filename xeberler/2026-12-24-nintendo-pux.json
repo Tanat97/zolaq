@@ -1,0 +1,20 @@
+{
+  "id": "nintendo-pux",
+  "tarix": "2026-12-24",
+  "movzu": "Şirkətlər və startaplar",
+  "vaciblik": 3,
+  "basliq": "Nintendo təsvir tanıma şirkəti PUX-da payını 70 faizə qaldırmaq üçün müqavilə imzaladı",
+  "xulase": "Nintendo 210 milyon yenə PUX-un daha 20,78 faizini almağı planlaşdırır. Sövdələşmənin 1 aprel 2027-də bağlanması gözlənilir.",
+  "metn": [
+    "Nintendo 24 dekabrda Morpho, Inc. ilə müqavilə imzalayıb. Sənədə görə, o, təsvir tanıma texnologiyası hazırlayan PUX-un 374 səhmini, yəni şirkətin 20,78 faizini 210 milyon yenə alacaq.",
+    "Alış hələ baş tutmayıb. 1 aprel 2027-yə planlaşdırılıb və müəyyən şərtlərin yerinə yetirilməsindən asılıdır. Bağlansa, Nintendo-nun payı 49,22 faizdən 70 faizə qalxacaq və PUX onun törəmə şirkətinə çevriləcək. Qalan 30 faiz Panasonic Holdings-dədir.",
+    "Tərəflər çoxdan tanışdır: PUX 2012-ci ildə Panasonic-in daxili vençur proqramından yaranıb, Nintendo isə 2013-də onun 27 faizini almışdı. Nintendo sövdələşmənin maliyyə nəticələrinə az təsir edəcəyini gözləyir."
+  ],
+  "niye": "Məbləğ kiçikdir, amma sövdələşmə bağlansa, Nintendo PUX-da nəzarət payı alacaq. Şirkət bununla proqram təminatı və texnologiya hazırlığını gücləndirmək istədiyini deyir. PUX texnologiyasının konkret hansı məhsulda işlədiləcəyi barədə isə nəticə çıxarmaq tezdir.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Headquarters_of_Nintendo_Co.%2C_Ltd.jpg/960px-Headquarters_of_Nintendo_Co.%2C_Ltd.jpg", "ad": "Tokumeigakarinoaoshima, CC BY-SA 4.0", "sehife": "https://commons.wikimedia.org/wiki/File:Headquarters_of_Nintendo_Co.,_Ltd.jpg", "izah": "Arxiv fotosu: Nintendo-nun baş ofisi"},
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "Nintendo", "url": "https://www.nintendo.co.jp/corporate/release/en/2026/261224.html"},
+    {"ad": "Unite.AI", "url": "https://www.unite.ai/nintendo-signs-deal-for-majority-control-of-image-recognition-firm-pux/"}
+  ]
+}

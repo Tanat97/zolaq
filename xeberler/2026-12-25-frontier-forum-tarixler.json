@@ -1,0 +1,24 @@
+{
+  "id": "frontier-forum-tarixler",
+  "tarix": "2026-12-25T16:53",
+  "movzu": "Siyasət və çiplər",
+  "vaciblik": 6,
+  "basliq": "OpenAI, Google, Nvidia və daha beş şirkətin AI təhlükəsizliyi üçün vaxtı: 31 dekabr və 31 yanvar",
+  "xulase": "Frontier Model Forum üzvləri daxili nəzarət komandası qurmalı və müstəqil kənar firma ilə tərəfdaşlığa başlamalıdır. Birliyə Nvidia və SpaceXSI də qoşulub.",
+  "metn": [
+    "AI şirkətlərinin təhlükəsizlik birliyi olan Frontier Model Forum yaxın öhdəliklərin vaxtını açıqlayıb. Nvidia və SpaceXSI-ın qoşulması ilə üzvlərin sayı səkkizə çatıb. Digər altısı Amazon, Anthropic, Google, Meta, Microsoft və OpenAI-dır.",
+    "31 dekabradək hər şirkətdə təyin olunmuş daxili nəzarət komandası olmalı, tədbirləri qiymətləndirəcək müstəqil kənar firma ilə tərəfdaşlıq qurulmalıdır. 31 yanvaradək isə hər şirkətin minimum daxili standartları hazır olmalı, müstəqil şura komitəsi irəliləyişə baxmaq üçün iclas keçirməlidir.",
+    "Bu öhdəliklər Ağ Evlə könüllü razılaşmadan gəlir, onu səkkiz şirkətin hamısı imzalayıb. TNW yazır ki, vaxtı ötürməyə görə cəza göstərilmir, nəticələrin açıqlanıb-açıqlanmayacağı da deyilmir.",
+    "Hələ yeni üzvlər qoşulmazdan əvvəl Oksford İnternet İnstitutundan Huw Roberts bu modelin zəif yerini göstərmişdi: şirkətlər öz işini özü qiymətləndirir. Bununla belə, o, bu iş üçün hazırda daha uyğun qurum olmadığını da deyib."
+  ],
+  "niye": "Konkret tarix ümumi vəddən yaxşıdır, çünki yerinə yetirilib-yetirilmədiyini soruşmaq olur. Amma razılaşma könüllüdür və nəticələr açıqlanmasa, kənardan yoxlamaq çətin olacaq.",
+  "qeyd": "Mətn Anthropic-in Claude modeli ilə hazırlanıb, Anthropic forumun üzvüdür.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/OpenAI_logo_2025_%28wordmark%29.svg/960px-OpenAI_logo_2025_%28wordmark%29.svg.png", "ad": "OpenAI, Public domain", "sehife": "https://commons.wikimedia.org/wiki/File:OpenAI_logo_2025_(wordmark).svg", "logo": true, "izah": "OpenAI forumun səkkiz üzvündən biridir"},
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "Frontier Model Forum", "url": "https://www.frontiermodelforum.org/updates/progress-update-fmf-technical-committee-advances-implementation-of-white-house-accord-commitments/"},
+    {"ad": "Frontier Model Forum (yeni üzvlər)", "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/"},
+    {"ad": "TNW", "url": "https://thenextweb.com/news/frontier-model-forum-nvidia-spacex-ai-safety-rules"},
+    {"ad": "Tech Policy Press", "url": "https://www.techpolicy.press/the-frontier-model-forum-is-writing-ais-safety-rules-who-checks-its-work/"}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "nvidia-app-ssd",
+  "tarix": "2026-12-24",
+  "movzu": "Trendlər",
+  "vaciblik": 4,
+  "basliq": "İddia: Nvidia tətbiqi ekran şəklindən sonra SSD-yə lazımsız yerə çoxlu məlumat yazır",
+  "xulase": "GeForce forumunda bir istifadəçi iki aydan az müddətdə 6 971 GB yazı qeydə alındığını deyir. Digital Trends-in hesabına görə, diskə real çatan həcm xeyli azdır və panikaya əsas yoxdur.",
+  "metn": [
+    "23 dekabrda GeForce forumunda bir istifadəçi Nvidia tətbiqində qəribə xəta tapdığını yazıb. İddiaya görə, ekran şəkli çəkəndən sonra tətbiq növbəti açılışda bütün qalereyanın indeksini, yəni şəkillərin siyahısını sıfırdan qurur. Bu zaman 5,3 MB-lıq fayl təxminən 30 min dəfə yazılır. Bir kompüterdə 28 oktyabr–18 dekabr arasında 6 971 GB yazı qeydə alınıb.",
+    "Digital Trends müəllifinin hesabına görə, SSD-yə real çatan həcm 1,3–2,8 TB-dır. Bu, 600 TB yazı resursu olan diskin ömrünün təxminən 0,2–0,5 faizi deməkdir, yəni təşvişə səbəb yoxdur. Narahat olanlar üçün müvəqqəti həll tətbiqin overlay-ini, yəni oyunun üstündə açılan panelini söndürməkdir. 24 dekabradək Nvidia məsələyə cavab verməmişdi."
+  ],
+  "niye": "Rəqəm qorxulu görünsə də, diskin ömrünə təsiri kiçikdir. Yenə də arxa fonda işləyən tətbiqin belə israfçılığı düzəldilməli xətadır.",
+  "qeyd": "Xəta istifadəçi iddiasıdır, Nvidia təsdiqləməyib. Diskə real çatan həcm Digital Trends müəllifinin hesablamasıdır.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/2023_Adapter_NVIDIA_12VHPWR_%282%29.jpg/960px-2023_Adapter_NVIDIA_12VHPWR_%282%29.jpg", "ad": "Jacek Halicki, CC BY-SA 4.0", "sehife": "https://commons.wikimedia.org/wiki/File:2023_Adapter_NVIDIA_12VHPWR_(2).jpg", "izah": "Arxiv fotosu: Nvidia loqolu videokart adapteri"},
+  "etibar": "qeyri-rəsmi",
+  "menbeler": [
+    {"ad": "Digital Trends", "url": "https://www.digitaltrends.com/computing/nvidias-app-has-a-bizarre-screenshot-bug-and-your-ssd-might-be-paying-for-it/"}
+  ]
+}

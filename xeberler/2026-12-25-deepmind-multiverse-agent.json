@@ -1,0 +1,22 @@
+{
+  "id": "deepmind-multiverse-agent",
+  "tarix": "2026-12-25",
+  "movzu": "Süni intellekt",
+  "vaciblik": 5,
+  "basliq": "DeepMind testi: ən yaxşı AI agent də gündəlik tapşırıqların təxminən 30 faizini bacarmır",
+  "xulase": "MultiVerse testində 12 model Gmail və Slack kimi xidmətlərin surətlərində yoxlanıb. Ən yaxşı nəticə 70 faiz uğurdur.",
+  "metn": [
+    "DeepMind və tərəfdaşlarının MultiVerse testi AI agentlərin, yəni tapşırığı alətlərdən istifadə edərək özü yerinə yetirən proqramların adi işlərdə nə qədər etibarlı olduğunu ölçür. Bunun üçün Gmail və Slack daxil olmaqla 35 real xidmətin surəti qurulub. Agentlərin ixtiyarında 809 alət var.",
+    "Sınaqdan 12 model keçib. Ən yaxşı model və icra mühiti cütü, yəni modellə onu işlədən proqram birlikdə, 70 faiz uğur qazanıb. ZDNet Korea-ya görə, bu, GPT-6 Astra ilə OpenHands-dir. Açıq çəkili, yəni yüklənib işlədilə bilən modellərin ən yaxşı nəticəsi 52,4 faizdir.",
+    "Ayrıca bir zəiflik də üzə çıxıb: çoxgedişli rejimdə cəhdlərin 29,5 faizi lazımi məlumat istifadəçidən soruşulmadan bitib. The Decoder belə bir nümunə gətirir: şam yeməyinin yeni vaxtı heç yerdə yazılmayıb. Agent bunu soruşmalıdır, təxmin etsə, səhv sayılır.",
+    "Tədqiqat arXiv-də 27 noyabrda yerləşdirilib, hələ resenziyadan keçməyib."
+  ],
+  "niye": "Agentə poçtu və ya təqvimi tapşıranda əsas risk onun bilmədiyini deməməsidir. Vacib işlərdə nəticəni hələ də özünüz yoxlamalısınız.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Homepage_of_GOOGLE_DEEPMIND_Website_magnified_on_logo_with_magnifying_glass_%2853147449198%29.jpg/960px-Homepage_of_GOOGLE_DEEPMIND_Website_magnified_on_logo_with_magnifying_glass_%2853147449198%29.jpg", "ad": "Jernej Furman from Slovenia, CC BY 2.0", "sehife": "https://commons.wikimedia.org/wiki/File:Homepage_of_GOOGLE_DEEPMIND_Website_magnified_on_logo_with_magnifying_glass_%2853147449198%29.jpg"},
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "arXiv", "url": "https://arxiv.org/abs/2611.37957"},
+    {"ad": "The Decoder", "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/"},
+    {"ad": "ZDNet Korea", "url": "https://zdnet.co.kr/view?no=20261201200758"}
+  ]
+}

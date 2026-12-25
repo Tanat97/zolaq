@@ -1,0 +1,23 @@
+{
+  "id": "yaponiya-ai-cip-plani",
+  "tarix": "2026-12-25",
+  "movzu": "Siyasət və çiplər",
+  "vaciblik": 7,
+  "basliq": "Yaponiya çip, robot və digər sahələrə beş ildə 160 trilyon yenlik sərmayə planını təsdiqlədi",
+  "xulase": "Plan 17 sahəni əhatə edir və dövlətlə özəl sektorun sərmayəsini birlikdə hesablayır. Bunun 39,4 trilyon yeni yarımkeçiricilərə nəzərdə tutulub.",
+  "metn": [
+    "Yaponiya hökuməti 25 dekabrda beşillik sərmayə planını təsdiqləyib. Sənəddə 17 sahəyə təxminən 160 trilyon yen dövlət və özəl sərmayə nəzərdə tutulur. Bu, hələ xərclənmiş pul deyil, hədəfdir.",
+    "Yarımkeçiricilərə 39,4 trilyon yen düşür. Hökumət istəyir ki, 2030-cu ildə ölkədə istehsal olunan çiplərin satışı 15 trilyon yenə çatsın.",
+    "«Fiziki AI» üçün 4,6 trilyon yen planlaşdırılır. Bu, robotlar kimi real dünyada işləyən süni intellektdir. Bulud xidmətləri, data mərkəzləri və batareyalara isə birlikdə 21,9 trilyon yen ayrılması gözlənilir.",
+    "Dövlət xərcinin kadr hazırlığı kimi dəstək tədbirləri ilə birlikdə təxminən 38 trilyon yen olacağı gözlənilir. Daha uzaq hədəf də var: 2040-cı ilədək dövlət və özəl sərmayənin ümumi həcmini 370 trilyon yenə, TBS-ə görə isə bundan da yuxarı çatdırmaq."
+  ],
+  "niye": "Yaponiya çip və süni intellekti ayrı-ayrı layihə kimi yox, uzunmüddətli sənaye siyasətinin bir hissəsi kimi görür. Planın taleyi isə özəl şirkətlərin həqiqətən pul qoyub-qoymayacağından çox asılıdır.",
+  "qeyd": "Dövlət xərci mənbələrdə fərqlidir: Jiji 27,2 trilyon yen yazır, digər rəqəm təxminən 38 trilyondur. TBS-ə görə, fərq dəstək tədbirlərinin hesaba qatılmasından yaranır.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Rapidus_factory_under_construction.jpg/960px-Rapidus_factory_under_construction.jpg", "ad": "どういたしまして, CC BY-SA 4.0", "sehife": "https://commons.wikimedia.org/wiki/File:Rapidus_factory_under_construction.jpg", "izah": "Arxiv fotosu: Yaponiyanın Rapidus şirkətinin çip zavodunun tikintisi"},
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "Seoul Economic Daily", "url": "https://en.sedaily.com/world/2026/12/25/japan-to-invest-1320-trillion-won-in-chips-physical-ai-over"},
+    {"ad": "Jiji Press", "url": "https://jen.jiji.com/business/economy/2026122500311/"},
+    {"ad": "TBS", "url": "https://news.cube-soft.jp/article/4126557"}
+  ]
+}
