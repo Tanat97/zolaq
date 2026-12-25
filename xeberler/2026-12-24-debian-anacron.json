@@ -14,6 +14,7 @@
   "niye": "Açıq kodu hamı oxuya bilər, amma bu, kiminsə mütləq oxuduğu demək deyil. Bir paketə düşən zərərli kod ona əsaslanan digər sistemlərə də keçir.",
   "qeyd": "Səhv CVE-2026-159651 nömrəsi ilə qeydə alınıb. Təsdiqlənmiş hücum barədə məlumat yoxdur. Kodun kim tərəfindən və niyə yerləşdirildiyi açıqlanmayıb.",
   "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Debian_9_%28Stretch%29_with_GNOME_Shell_3.22.png/960px-Debian_9_%28Stretch%29_with_GNOME_Shell_3.22.png", "ad": "FredN, CC BY-SA 4.0", "sehife": "https://commons.wikimedia.org/wiki/File:Debian_9_(Stretch)_with_GNOME_Shell_3.22.png", "izah": "Arxiv görüntüsü: Debian-ın köhnə, 9-cu versiyası"},
+  "cixis": "2026-12-25T07:04",
   "etibar": "iki mənbə",
   "menbeler": [
     {"ad": "Google (oss-security)", "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"},
