@@ -1,0 +1,22 @@
+{
+  "id": "fransa-cerime-sayti",
+  "tarix": "2026-12-25",
+  "movzu": "Siyasət və çiplər",
+  "vaciblik": 7,
+  "basliq": "Fransa haker iddiasından sonra yol cərimələrinin onlayn ödənişini dayandırıb",
+  "xulase": "Haker 2,7 milyon cərimənin məlumatını yaydığını iddia edir. Nazirliyə görə, sızma podratçıdan gedə bilər, şəxsi məlumatlara isə toxunulmayıb.",
+  "metn": [
+    "Fransa Daxili İşlər Nazirliyi amendes.gouv.fr saytında cərimələrin onlayn ödənişini ehtiyat tədbiri kimi dayandırıb. Sayt dekabrın 24-ü axşam açılmırdı, 25-i günorta da vəziyyət dəyişməmişdi.",
+    "Bundan əvvəl bir haker forumda hücumu öz üzərinə götürüb və 2,7 milyon cərimənin məlumatını yaydığını yazıb. Bu, cərimələrin sayıdır, adamların yox: bir nəfərin bir neçə cəriməsi ola bilər.",
+    "franceinfo-nun yazdığına görə, nazirlik sızmanın cərimələri emal edən ANTAI agentliyinin podratçısından getdiyini ehtimal edir. Yayılanlar arasında cərimə nömrələri, məbləğlər, bank kartı nömrələrinin bir hissəsi və kartların bitmə tarixləri olduğu bildirilir. Bu natamam məlumatlarla saxta ödəniş etmək mümkün olmamalıdır.",
+    "Cəriməni hələlik çeklə, telefonla və ya tütün köşklərində ödəmək mümkündür."
+  ],
+  "niye": "Real cərimə nömrəsini bilən fırıldaqçının saxta mesajı daha inandırıcı görünür. Belə mesajdakı ödəniş linkinə girməmək yaxşıdır.",
+  "qeyd": "2,7 milyon rəqəmi hakerin iddiasıdır. ICI nəşri nazirliyə istinadən yazır ki, məlumatların icazəsiz girişlə əldə edildiyi hələ sübut olunmayıb.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Radar_tourelle_Annemasse.jpg/960px-Radar_tourelle_Annemasse.jpg", "ad": "Marc Mongenet, CC BY-SA 4.0", "sehife": "https://commons.wikimedia.org/wiki/File:Radar_tourelle_Annemasse.jpg", "izah": "Arxiv fotosu: Fransada yol radarı"},
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "franceinfo", "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/touche-par-une-cyberattaque-le-site-de-paiement-des-contraventions-est-a-l-arret_8344352.html"},
+    {"ad": "ICI", "url": "https://www.ici.fr/infos/faits-divers-justice/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-l-acces-au-site-suspendu-5305568"}
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "amazon-agent-danisiq",
+  "tarix": "2026-12-25T20:56",
+  "movzu": "Süni intellekt",
+  "vaciblik": 6,
+  "basliq": "FT: Amazon OpenAI və Meta-nın alış-veriş agentlərini buraxmağı müzakirə edir",
+  "xulase": "Danışıqların ləng getdiyi deyilir, razılaşma yoxdur. Amazon müştəri məlumatı və komissiya məsələsində Meta-ya ehtiyatla yanaşır.",
+  "metn": [
+    "Financial Times-ın məlumatına görə, Amazon OpenAI və Meta-nın AI agentlərinin öz platformasında işləməsi üçün danışıq aparır. Belə agent istifadəçinin əvəzinə məhsul axtarır və alış-verişə kömək edir.",
+    "İddiaya görə, danışıqlar ləng gedir. Amazon-u narahat edən Meta-nın hansı müştəri məlumatını istəyəcəyi və satışdan komissiya tuta bilməsidir. Amazon sentyabrda Meta-nın Muse agentini bloklamışdı.",
+    "Bu gün də Amazon-la işləyən kənar agent var: Instinct startapının agenti məhsul tövsiyə edir, ödəniş isə Amazon-un özündə tamamlanır."
+  ],
+  "niye": "Razılıq olsa, alış-verişin bir hissəsi mağaza saytından çatbota keçə bilər. O zaman hansı məhsulu birinci görəcəyinizi də agent həll edəcək.",
+  "qeyd": "Məlumat FT-nin yazısına əsaslanır, orijinal məqaləni aça bilmədik. Şirkətlər danışıqları rəsmi elan etməyib.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Amazon-Logo---Japan---2023-11-02.jpg/960px-Amazon-Logo---Japan---2023-11-02.jpg", "ad": "RuinDig/Yuki Uchida, CC BY 4.0", "sehife": "https://commons.wikimedia.org/wiki/File:Amazon-Logo---Japan---2023-11-02.jpg"},
+  "etibar": "qeyri-rəsmi",
+  "menbeler": [
+    {"ad": "AI Weekly", "url": "https://aiweekly.co/alerts/amazon-weighs-openai-meta-agent-tie-ins-wary-of-meta-terms"},
+    {"ad": "The News", "url": "https://www.thenews.com.pk/latest/1429025-amazon-reportedly-in-talks-with-meta-and-openai-over-ai-agent-partnerships"},
+    {"ad": "Fortune", "url": "https://fortune.com/2026/11/25/exclusive-amazon-meta-talks-deal-muse-ai-shopping-agent-blockade/"}
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "coinbase-ogurluq",
+  "tarix": "2026-12-25T18:24",
+  "movzu": "Şirkətlər və startaplar",
+  "vaciblik": 8,
+  "basliq": "Coinbase-dən şirkət pulu oğurlanıb, müştəri vəsaitlərinə toxunulmayıb",
+  "xulase": "Kripto birjası Milad günü depozit sistemindəki xətadan istifadə edildiyini təsdiqləyib. Məbləği açıqlamayıb, kənar analitiklər 80–86 milyon dollar deyir.",
+  "metn": [
+    "Coinbase dekabrın 25-də şirkətin öz vəsaitinin bir hissəsinin oğurlandığını təsdiqləyib. Təhlükəsizlik rəhbəri Jeff Lunglhofer-in X-də yazdığına görə, depozitlərin emalındakı proqram xətasından istifadə edilib və az miqdarda pul götürülüb.",
+    "Şirkətin sözlərinə görə, müştərilərin vəsaitinə təsir yoxdur, sistemlərə və hesablara giriş olmayıb. Xəta artıq aradan qaldırılıb, Coinbase pulu qaytarmağa çalışır.",
+    "Dəqiq məbləğ açıqlanmayıb. Blokçeyndəki köçürmələri izləyən MLM Onchain bir neçə saatda təxminən 80 milyon dollarlıq çıxarış görüb, Lookonchain isə təxminən 86 milyon dollar deyir. Coinbase bu çıxarışların hadisə ilə bağlı olduğunu təsdiqləməyib.",
+    "Müqayisə üçün: sentyabrın 30-da şirkətin 8,6 milyard dollar nağd vəsaiti və nağd pul ekvivalenti var idi."
+  ],
+  "niye": "Söhbət dünyanın ən tanınmış kripto birjalarından birindən gedir. «Az miqdar» sözü ilə kənar təxminlər arasındakı fərq isə hələ izah olunmayıb.",
+  "qeyd": "80–86 milyon dollar kənar analitiklərin təxminidir, şirkət bu rəqəmi təsdiqləməyib.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Coinbase.svg/960px-Coinbase.svg.png", "ad": "Coinbase, Public domain", "sehife": "https://commons.wikimedia.org/wiki/File:Coinbase.svg", "logo": true},
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "CoinDesk", "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million"},
+    {"ad": "Cointelegraph", "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"},
+    {"ad": "crypto.news", "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/"}
+  ]
+}

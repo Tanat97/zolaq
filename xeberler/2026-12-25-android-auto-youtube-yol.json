@@ -1,0 +1,18 @@
+{
+  "id": "android-auto-youtube-yol",
+  "tarix": "2026-12-25T20:30",
+  "movzu": "İstifadəçi yenilikləri",
+  "vaciblik": 4,
+  "basliq": "Android Auto-da YouTube-u dəstəklənməyən maşında açmağın qeyri-rəsmi yolu tapılıb",
+  "xulase": "Üsul AAWireless adapteri tələb edir. 9to5Google yazarı və başqa Kia sahibləri onun işlədiyini deyir, amma gələcək yeniləmələrdə dayana bilər.",
+  "metn": [
+    "9to5Google yazarı siyahıda olmayan maşında da YouTube-u Android Auto-da aça bilib. Bunun üçün telefonu maşına simsiz qoşan AAWireless adapteri lazımdır: onun tətbiqində Passthrough söndürülür və Developer Mode açılır. Sistem bağlantını proqramçıların sınaq ekranı (Desktop Head Unit) kimi tanıyır.",
+    "Yazar üsulu AAWireless Nano ilə öz Kia-sında yoxlayıb. Başqa Kia sahibləri də eyni nəticəni bildirib, digər maşınlarda necə işləyəcəyi aydın deyil. Google-un rəsmi qaydasında video yalnız maşın dayananda göstərilir. Üsulu sınasanız da, yalnız park edilmiş maşında baxın."
+  ],
+  "niye": "Rəsmi dəstək hələ az sayda markada var, ona görə belə dolayı yollara maraq böyükdür. Amma onlar növbəti yeniləmədə işləməyə bilər.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/YouTube_2024.svg/960px-YouTube_2024.svg.png", "ad": "Google, Inc., Public domain", "sehife": "https://commons.wikimedia.org/wiki/File:YouTube_2024.svg", "logo": true},
+  "etibar": "qeyri-rəsmi",
+  "menbeler": [
+    {"ad": "9to5Google", "url": "https://9to5google.com/2026/12/25/android-auto-youtube-app-workaround/"}
+  ]
+}
