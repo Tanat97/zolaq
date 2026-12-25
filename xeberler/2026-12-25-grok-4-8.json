@@ -14,6 +14,7 @@
   "niye": "Buraxılışa az qalmış modelin dəyişdirilməsi xAI-ın planlarının nə qədər tez dəyişdiyini göstərir. Real fərqi isə yalnız model çıxandan sonra müstəqil testlər göstərəcək.",
   "qeyd": "Modellə bağlı məlumatlar Musk-ın öz sözləridir, müstəqil təsdiqi yoxdur.",
   "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/SpaceXAI_logo.svg/960px-SpaceXAI_logo.svg.png", "ad": "Space Exploration Technologies Corp., Public domain", "sehife": "https://commons.wikimedia.org/wiki/File:SpaceXAI_logo.svg", "logo": true, "izah": "Grok-u hazırlayan xAI-ın loqosu"},
+  "cixis": "2026-12-25T15:25",
   "etibar": "iki mənbə",
   "menbeler": [
     {"ad": "Gigazine", "url": "https://gigazine.net/gsc_news/en/20261225-grok-4-8-looped-model/"},
