@@ -1,0 +1,25 @@
+{
+  "id": "debian-anacron",
+  "tarix": "2026-12-24",
+  "movzu": "Siyasət və çiplər",
+  "vaciblik": 7,
+  "basliq": "Google Debian-ın anacron paketində təxminən bir il gizli qalan arxa qapı tapıb",
+  "xulase": "Zərərli kod Ubuntu 26.10 və Kali-yə də keçib. Debian-ın stabil versiyası və Ubuntu 26.04 LTS təsirlənmir.",
+  "metn": [
+    "Google-un təhlükəsizlik komandası Linux dünyasının əsas sistemlərindən olan Debian-da arxa qapı aşkarlayıb. Kod anacron paketində olub: bu proqram vaxtı ötmüş planlı işləri kompüter yananda icra edir. Təsirlənən versiyalar 2.3-46-dan 2.3-53-ə qədərdir, ilki 2025-ci ilin dekabrına aiddir.",
+    "Google-un izahına görə, kod müvəqqəti fayllar qovluğunda xüsusi bir fayl axtarır. Fayl gizli «barmaq izinə» uyğun gəlsə, içindəkini sistemin ən yüksək hüququ ilə işlədir və bunu jurnalda gizlədir. Həmin faylda nə olmalı idi, bilinmir.",
+    "Debian kodu geri götürüb və unstable qolu üçün düzəlişi (2.3-53.1) dekabrın 24-də çıxarıb. Dekabrın 25-i səhər yoxlayanda Debian testing düzəlişi hələ gözləyirdi, Ubuntu 26.10 üçün düzəlmiş paket görünmürdü. Kali rolling də dekabrın 24-nə olan məlumata görə təsirlənənlər arasındadır.",
+    "Debian stable, Ubuntu 26.04 LTS və daha köhnə LTS versiyalarında bu kod yoxdur. Təsirlənən sistem işlədirsinizsə, anacron paketinin versiyasına baxın və düzəliş çıxan kimi yeniləyin."
+  ],
+  "niye": "Açıq kodu hamı oxuya bilər, amma bu, kiminsə mütləq oxuduğu demək deyil. Bir paketə düşən zərərli kod ona əsaslanan digər sistemlərə də keçir.",
+  "qeyd": "Səhv CVE-2026-159651 nömrəsi ilə qeydə alınıb. Təsdiqlənmiş hücum barədə məlumat yoxdur. Kodun kim tərəfindən və niyə yerləşdirildiyi açıqlanmayıb.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Debian_9_%28Stretch%29_with_GNOME_Shell_3.22.png/960px-Debian_9_%28Stretch%29_with_GNOME_Shell_3.22.png", "ad": "FredN, CC BY-SA 4.0", "sehife": "https://commons.wikimedia.org/wiki/File:Debian_9_(Stretch)_with_GNOME_Shell_3.22.png", "izah": "Arxiv görüntüsü: Debian-ın köhnə, 9-cu versiyası"},
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "Google (oss-security)", "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"},
+    {"ad": "Debian-ın cavabı (oss-sec)", "url": "https://seclists.org/oss-sec/2026/q4/1320"},
+    {"ad": "HOL", "url": "https://hol.org/blog/debian-anacron-backdoor"},
+    {"ad": "SecurityOnline", "url": "https://securityonline.info/anacron-backdoor-debian-ubuntu/"},
+    {"ad": "Ubuntu paketləri", "url": "https://packages.ubuntu.com/search?keywords=anacron&searchon=names&suite=all&section=all"}
+  ]
+}

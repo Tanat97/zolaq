@@ -1,0 +1,19 @@
+{
+  "id": "antigravity-kvota",
+  "tarix": "2026-12-25T04:28",
+  "movzu": "İstifadəçi yenilikləri",
+  "vaciblik": 4,
+  "basliq": "Google bayram hədiyyəsi kimi Antigravity-də Gemini limitini sıfırlayıb",
+  "xulase": "Kod yazmaq üçün AI alətində işlənmiş Gemini kvotası yenidən dolur. Həftəlik yenilənmə günü dəyişmir.",
+  "metn": [
+    "Google AI ilə kod yazmaq üçün olan Antigravity-də Gemini kvotasını bayram münasibətilə sıfırlayıb. Bu, adi həftəlik yenilənmənin yerini tutmur: limitiniz bir neçə günə yenilənəcəkdisə, o da öz vaxtında olacaq.",
+    "Sıfırlama sizə çatıbsa, sorğu xanasının yuxarı sol küncündə Santa papağı görünür. Qalan limitə Settings > Usage bölməsində baxmaq olar. Google-un bunu hansı tariflərə şamil etdiyi və son tarixi oxuduğumuz mənbələrdə göstərilmir."
+  ],
+  "niye": "Agentlə kod yazanda limit tez bitə bilər, ona görə bayram günlərində əlavə ehtiyat proqramçının işinə yarayar.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Google_Gemini_logo_2025.svg/960px-Google_Gemini_logo_2025.svg.png", "ad": "Google LLC, Public domain", "sehife": "https://commons.wikimedia.org/wiki/File:Google_Gemini_logo_2025.svg", "logo": true},
+  "etibar": "tək mənbə",
+  "menbeler": [
+    {"ad": "9to5Google", "url": "https://9to5google.com/2026/12/24/google-antigravity-holiday-quota-reset/"},
+    {"ad": "SPKE", "url": "https://www.spke.com/en/article/google-antigravity-gemini-christmas-quota-reset-weekly-refresh"}
+  ]
+}

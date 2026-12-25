@@ -1,0 +1,22 @@
+{
+  "id": "artex-pentaqon",
+  "tarix": "2026-12-24",
+  "movzu": "Süni intellekt",
+  "vaciblik": 7,
+  "basliq": "SOCRadar: AI agentləri Pentaqon platformasında özünü polkovnik kimi qeydiyyatdan keçirib",
+  "xulase": "Tədqiqatçılar hücumçuların açıq qalmış beş serverini araşdırıb. Hesabata görə, hədəfi insanlar seçib, işin çoxunu isə AI agentləri görüb.",
+  "metn": [
+    "Kibertəhlükəsizlik şirkəti SOCRadar ABŞ dövlət qurumlarına və müdafiə təchizatçılarına qarşı beş hücum kampaniyasını təsvir edib. Məlumat hücumçuların internetə açıq qalmış serverlərindən çıxıb. Hesabata görə, hədəfləri insanlar müəyyən edib, zəif yer axtarmaq, sistemə girmək və nəticəni sənədləşdirmək isə AI agentlərinə qalıb. Fəaliyyətin çoxunda ARTEX adlı alət işlədilib.",
+    "Agentlər ABŞ Müdafiə Nazirliyinin proqram platformasında uydurma adlarla hesab açıb. Onlardan biri özünü Hərbi Hava Qüvvələrinin polkovniki kimi təqdim edib. Hesabların səlahiyyəti aşağı səviyyədə qalıb.",
+    "SOCRadar-a görə, xarici əlaqələrlə məşğul olan federal qurumdan 1221 fayl çıxarılıb, 120-si həssas, amma məxfi olmayan sənəd kimi işarələnibmiş. Üç müdafiə təchizatçısının sistemində kod işlədilib. Uğursuzluq da olub: yoxlanan 108 giriş məlumatından heç biri işləməyib.",
+    "ARTEX əslində sistemləri icazə ilə yoxlamaq üçün alət kimi iyulda GitHub-da çıxmışdı, orijinal səhifə oktyabrda silinib. SOCRadar hücumları konkret qrupa bağlamır və arxasında dövlət olduğuna dair iz tapmadığını deyir."
+  ],
+  "niye": "Hesabat AI agentlərinin hücumda köməkçidən icraçıya çevrildiyini göstərir. Belə alətlər az adamla çox hədəfi eyni vaxtda yoxlamağa imkan verə bilər.",
+  "qeyd": "Rəqəmlərin hamısı SOCRadar-ın hesabatındandır, oxuduğumuz yazılarda qurumların təsdiqi yoxdur.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/The_Pentagon_January_2008.jpg/960px-The_Pentagon_January_2008.jpg", "ad": "David B. Gleason from Chicago, IL, CC BY-SA 2.0", "sehife": "https://commons.wikimedia.org/wiki/File:The_Pentagon_January_2008.jpg", "izah": "Arxiv fotosu: Pentaqon binası, 2008"},
+  "etibar": "tək mənbə",
+  "menbeler": [
+    {"ad": "CyberScoop", "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/"},
+    {"ad": "SiliconANGLE", "url": "https://siliconangle.com/2026/12/24/artex-agents-posed-as-an-air-force-colonel-in-attacks-on-us-government-organizations/"}
+  ]
+}

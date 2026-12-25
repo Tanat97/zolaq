@@ -1,0 +1,23 @@
+{
+  "id": "renesas-atom",
+  "tarix": "2026-12-24T06:00",
+  "movzu": "Şirkətlər və startaplar",
+  "vaciblik": 5,
+  "basliq": "Renesas və Atom insanabənzər robotlar üçün çip hazırlamağı planlaşdırır",
+  "xulase": "Yaponiyanın çip istehsalçısı ilə bir yaşlı robot startapı anlaşma memorandumu imzalayıb. Robotların Renesas-ın öz zavodlarında istifadəsi də nəzərdən keçirilir.",
+  "metn": [
+    "Yaponiyanın çip şirkəti Renesas və robot startapı Atom əməkdaşlıq memorandumu imzalayıb. Söhbət insanabənzər robotların AI ilə idarəsi, mühərrikləri, sensorları, rabitəsi və enerjisi üçün çiplərdən gedir. Renesas həm də hazır məhsullarını robotlara uyğunlaşdırmağı nəzərdən keçirir.",
+    "Atom robotun nəyə ehtiyacı olduğunu və sınaq nəticələrini bölüşəcək. Tərəflər robotların Renesas zavodlarında material daşımaqda və avadanlıq yoxlamasında istifadəsini nəzərdən keçirir. Əvvəlcə sınaq nəzərdə tutulur, tətbiq isə nəticəyə, təhlükəsizliyə və iqtisadi səmərəyə görə mərhələli həll olunacaq.",
+    "Atom 2025-ci ilin noyabrında qurulub və bu ilin mayında 3 milyard yen (təxminən 19 milyon dollar) cəlb edib. Reuters-in yazdığına görə, şirkət 2027 maliyyə ilinə qədər ildə 200, 2030-a qədər 10 min, 2040-a qədər isə 1 milyon robot hədəfləyir.",
+    "Bu, hələ hazır məhsul deyil. İstehsalın nə vaxt başlayacağı açıqlanmayıb, oxuduğumuz mənbələrdə maliyyə şərtləri də göstərilmir."
+  ],
+  "niye": "Robotun qiyməti və imkanı xeyli dərəcədə içindəki çiplərdən asılıdır. Çip istehsalçısı robotu öz zavodunda sınasa, real ehtiyac daha tez üzə çıxa bilər.",
+  "qeyd": "İstehsal rəqəmləri Atom-un öz hədəfləridir, əldə olunmuş nəticə deyil.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Renesas_Electronics_logo.svg/960px-Renesas_Electronics_logo.svg.png", "ad": "Renesas Electronics, Public domain", "sehife": "https://commons.wikimedia.org/wiki/File:Renesas_Electronics_logo.svg", "logo": true},
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "Renesas", "url": "https://www.renesas.com/ja/about/newsroom/atom-renesas-collaboration"},
+    {"ad": "Reuters (WHTC)", "url": "https://whtc.com/2026/12/24/renesas-and-robotics-startup-atom-agree-to-develop-humanoid-robot-chips/"},
+    {"ad": "TNW", "url": "https://thenextweb.com/news/renesas-atom-humanoid-robot-chips-mou"}
+  ]
+}

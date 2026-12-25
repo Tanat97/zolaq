@@ -1,0 +1,22 @@
+{
+  "id": "airdrop-hucum",
+  "tarix": "2026-12-24",
+  "movzu": "İstifadəçi yenilikləri",
+  "vaciblik": 9,
+  "basliq": "Tədqiqatçılar AirDrop-la iPhone-u toxunmadan ələ keçirib: iOS 27.3.1-ə yenilənin",
+  "xulase": "Calif şirkəti göstərib ki, iOS 27.3-də telefon sahibinin heç nəyə basmasına ehtiyac qalmayıb. Əsas boşluq 27.3.1-də bağlanıb, amma tədqiqatçılara görə, hər şey həll olunmayıb.",
+  "metn": [
+    "Kibertəhlükəsizlik şirkəti Calif AirDrop vasitəsilə iPhone-a nəzarəti ələ keçirən hücum nümayiş etdirib. Nümayişdə iOS 27.3 quraşdırılmış iPhone 18 Pro işlədilib, AirDrop isə standart «Contacts Only» (yalnız kontaktlar) rejimində olub. Noutbuk telefona Milad açıqcası kimi görünən PDF göndərib, telefon onu özü qəbul edib açıb.",
+    "Calif-in izahına görə, hücum beş halqalı zəncirdir. Birinci halqa sertifikat yoxlamasındakı səhvdir: noutbuk özünü telefon sahibinin öz cihazı kimi göstərir. Apple bu səhvi (CVE-2026-114015) iOS 27.3.1-də düzəldib. Hücumçuya əvvəlcədən hesabın bəzi AirDrop məlumatları da lazımdır.",
+    "Yeniləmə hər şeyi bağlamır. Calif deyir ki, cihazdan AirDrop açarı oğurlanıbsa, 27.3.1-li telefona da belə fayl göndərmək olur. Şirkət AirDrop-da ayrıca bir səhvi də Apple-a bildirir və zəncirin qalan hissələrinin təfərrüatını açıqlamayıb.",
+    "Nə etməli? Ayarlar > Ümumi > Proqram yeniləməsi bölməsindən iPhone-u 27.3.1-ə yeniləyin, eyni hesabdakı digər cihazları da unutmayın. Yenilənməyən cihazda AirDrop qəbulunu söndürün, gözləmədiyiniz AirDrop sorğusunu isə rədd edin."
+  ],
+  "niye": "Belə hücumda diqqətli olmaq kömək etmir, çünki istifadəçi heç nəyə basmır. Ona görə ən sadə müdafiə yeniləməni gecikdirməməkdir.",
+  "qeyd": "Hücum zəncirini Calif özü nümayiş etdirib, müstəqil təsdiqini tapmadıq. Apple sertifikat səhvinin tapılmasını Calif-ə yox, Substrate və başqa tədqiqatçılara aid edir və AirDrop-un adını çəkmir. Calif bu üsulun real hücumda işlədilib-işlədilmədiyini yazmır.",
+  "video": {"ad": "Calif: AirDrop hücumunun nümayişi", "url": "https://www.youtube.com/watch?v=m-ISd0yRGlQ"},
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "Calif", "url": "https://calif.io/research/airdrop"},
+    {"ad": "Apple", "url": "https://support.apple.com/en-us/150281"}
+  ]
+}

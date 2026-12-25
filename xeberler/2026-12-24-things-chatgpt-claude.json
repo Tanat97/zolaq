@@ -1,0 +1,23 @@
+{
+  "id": "things-chatgpt-claude",
+  "tarix": "2026-12-24T19:00",
+  "movzu": "İstifadəçi yenilikləri",
+  "vaciblik": 5,
+  "basliq": "Things tətbiqində tapşırıqları indi ChatGPT və Claude-a yazdırmaq olar",
+  "xulase": "Apple cihazları üçün məşhur tapşırıq siyahısı AI köməkçilərinə qoşulur. Funksiya açıq betadadır və standart olaraq söndürülüb.",
+  "metn": [
+    "Apple-ın 2026-cı ildə Mac üçün ilin tətbiqi seçdiyi Things AI köməkçiləri ilə işləməyə başlayıb. Hazırlayan Cultured Code yeniliyi dekabrın 22-də təqdim edib. Bağlantı MCP ilə qurulur: bu, AI-ın başqa proqramlarla danışması üçün ortaq standartdır.",
+    "İki yol var. Mac-dakı lokal bağlantıda AI siyahılarınızı oxuyur, tapşırıq və layihə yaradır, dəyişir, planlaşdırır. Bulud bağlantısı ChatGPT, Claude və Grok ilə iPhone, iPad və vebdən də işləyir, amma mövcud tapşırıqlarınızı oxuya bilmir, əsasən yenilərini əlavə edir.",
+    "Beta bütün Things istifadəçilərinə açıqdır, 3.26 versiyası lazımdır. ChatGPT-nin Mac tətbiqində Settings > Plugins bölməsinə baxın, Claude Desktop-da isə Things genişlənməsini quraşdırın. Bulud üçün Things Cloud hesabı tələb olunur və bütün cihazlar 3.26-ya yenilənməlidir.",
+    "Məxfiliyə diqqət edin: lokal bağlantı AI tətbiqinə bütün Things məlumatlarınıza giriş verir, oxunan məlumat söhbət tarixçəsində AI şirkətinin serverlərində qala bilər."
+  ],
+  "niye": "Söhbətdə yaranan planı əllə köçürmək əvəzinə birbaşa siyahıya salmaq vaxta qənaətdir. Əvəzində şəxsi işlərinizin nə qədərini AI-a göstərəcəyinizi özünüz seçməlisiniz.",
+  "qeyd": "Xəbərdə Anthropic-in Claude məhsulundan danışılır. Bu mətn Anthropic-in Claude modeli ilə hazırlanıb.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/ChatGPT_logo.svg/960px-ChatGPT_logo.svg.png", "ad": "Original: OpenAI Vector: Zhing Za, Public domain", "sehife": "https://commons.wikimedia.org/wiki/File:ChatGPT_logo.svg", "logo": true},
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "Cultured Code", "url": "https://culturedcode.com/things/blog/2026/12/hi-there-mcp/"},
+    {"ad": "Cultured Code dəstək", "url": "https://culturedcode.com/things/support/articles/8842121/"},
+    {"ad": "TechCrunch", "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"}
+  ]
+}
