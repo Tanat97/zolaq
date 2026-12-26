@@ -1,0 +1,24 @@
+{
+  "id": "yaponiya-sukansiz-masin",
+  "tarix": "2026-12-25",
+  "movzu": "Siyasət və çiplər",
+  "vaciblik": 8,
+  "basliq": "Yaponiya sükansız maşınlar üçün qaydanı yumşaldır, Tesla Cybercab-ın isə hələ icazəsi yoxdur",
+  "xulase": "Sürücü yeri olmayan avtonom maşınlardan sükan, pedal və güzgü tələb olunmayacaq. Dəyişiklik 27 dekabrda qüvvəyə minir.",
+  "metn": [
+    "Yaponiyanın nəqliyyat nazirliyi avtomobillərin təhlükəsizlik standartlarını dəyişib. Sənəd 25 dekabrda dərc olunub. İçində sürücü yeri olmayan maşınlar sükan, pedal və güzgü kimi tələblərdən azad edilir. Güzəşt yalnız əl ilə ən çoxu 6 km/saat sürətlə idarə oluna bilən maşınlara aiddir.",
+    "Sürücü yeri olmayan yük maşınları üçün güzəşt daha genişdir: onlara toqquşma zamanı içəridəkilərin qorunması ilə bağlı tələblər, o cümlədən toqquşma sınağı və şüşə möhkəmliyi də tətbiq olunmur.",
+    "Teslarati yazır ki, indiyədək belə maşınların hər birinə ayrıca icazə lazım idi, indi isə bütöv model üzrə təsdiq almaq mümkün olacaq. Ölkənin hədəfi 2030-cu maliyyə ilində 10 000 avtonom xidmət maşınıdır.",
+    "Bu, Tesla-nın sükansız Cybercab-ına avtomatik icazə demək deyil. Nə Cybercab, nə də FSD sistemi Yaponiyada ictimai istifadə üçün təsdiqlənib."
+  ],
+  "niye": "Böyük avtomobil ölkəsi sükansız maşını istisna yox, ayrıca kateqoriya kimi qəbul edir. Bu, robotaksi və çatdırılma maşınlarının yolunu qısalda bilər.",
+  "qeyd": "Nazirliyin veb səhifəsində bu bənd üçün 30 yanvar 2027 yazılıb. Press-relizin PDF-ində və əlavə sənəddə isə 27 dekabr 2026 göstərilib, biz PDF-lərə əsaslanmışıq.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Tesla_Cybercab_at_Santana_Row_side_view_dllu.jpg/960px-Tesla_Cybercab_at_Santana_Row_side_view_dllu.jpg", "ad": "Dllu, CC BY-SA 4.0", "sehife": "https://commons.wikimedia.org/wiki/File:Tesla_Cybercab_at_Santana_Row_side_view_dllu.jpg", "izah": "Arxiv fotosu: sükansız Tesla Cybercab, Yaponiyada çəkilməyib"},
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "Yaponiya nəqliyyat nazirliyi (MLIT)", "url": "https://www.mlit.go.jp/report/press/jidosha10_hh_000367.html"},
+    {"ad": "MLIT, press-reliz (PDF)", "url": "https://www.mlit.go.jp/report/press/content/002052292.pdf"},
+    {"ad": "MLIT, əlavə sənəd", "url": "https://www.mlit.go.jp/report/press/content/002052293.pdf"},
+    {"ad": "Teslarati", "url": "https://www.teslarati.com/japan-driverless-car-rules-tesla-cybercab/"}
+  ]
+}

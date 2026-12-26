@@ -1,0 +1,20 @@
+{
+  "id": "douyin-ai-serial-limit",
+  "tarix": "2026-12-26T07:27",
+  "movzu": "İstifadəçi yenilikləri",
+  "vaciblik": 5,
+  "basliq": "Douyin bir-birinə çox oxşayan AI seriallarını yükləyən hesablara aylıq limit qoyur",
+  "xulase": "TikTok-un Çindəki qardaşı sayılan tətbiq ilk bildirişləri 28 dekabrda göndərəcək.",
+  "metn": [
+    "Çinin Douyin platforması AI ilə hazırlanan qısa serialların kütləvi təkrarına qarşı yeni qayda tətbiq edir. Limit bütün AI seriallarına yox, bir-birinə ciddi oxşayan işləri çox yükləyən hesablara aiddir.",
+    "Hesablama sadədir: hesabın keçən ay yerləşdirdiyi serialların sayından çox oxşar olanlar çıxılır, qalan rəqəm aylıq limit olur. Limit dolanda həmin ay, bir qayda olaraq, yeni AI serialı yükləmək mümkün olmayacaq. Əlaqəli hesablar da nəzərə alınır, qaydadan yayınmaq üçün hesab dəyişmək qadağandır.",
+    "İlk bildirişlərin 28 dekabrda göndəriləcəyi deyilir. Qayda Çindəki Douyin üçündür, mənbələrdə TikTok-un adı çəkilmir."
+  ],
+  "niye": "AI ilə eyni süjeti onlarla dəfə çəkmək ucuzlaşıb. Böyük platforma burada AI-ni yox, təkrarı cəzalandırır.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Douyin_wordmark.svg/960px-Douyin_wordmark.svg.png", "ad": "ByteDance, Public domain", "sehife": "https://commons.wikimedia.org/wiki/File:Douyin_wordmark.svg", "logo": true},
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "Yicai", "url": "https://www.yicai.com/news/103508027.html"},
+    {"ad": "IT之家", "url": "https://www.ithome.com/1/047/886.htm"}
+  ]
+}

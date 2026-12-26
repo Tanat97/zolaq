@@ -1,0 +1,21 @@
+{
+  "id": "rsibench-agent",
+  "tarix": "2026-12-24T22:59",
+  "movzu": "Süni intellekt",
+  "vaciblik": 5,
+  "basliq": "Test: GPT-5.6-Sol və Claude Opus 5 öz iş alətlərini yaxşılaşdırır, amma irəliləyiş tez ləngiyir",
+  "xulase": "RSIBench testində yeddi modelin hamısı beş raundda irəliləyib. Otuz raundluq sınaqda isə yeni uğurlu dəyişiklik demək olar tapılmayıb.",
+  "metn": [
+    "British Columbia, Waterloo, Berkeley, Google və başqa təşkilatların tədqiqatçıları AI agentlərinin özlərini nə qədər təkmilləşdirə bildiyini ölçüb. Modellər öz «beynini» yox, ətrafındakı iş çərçivəsini, yəni göstəriş və alətlərini dəyişib.",
+    "Beş raundluq sınaqda yeddi modelin hamısının nəticəsi yaxşılaşıb, orta artım 3,75 faiz bəndi olub. Claude Opus 5 ayrıca test tapşırıqlarında 36,42 faizdən 44,75 faizə qalxıb.",
+    "Uzun sınaq iki modellə və yalnız terminal tapşırıqlarında aparılıb. GPT-5.6-Sol-un 30 raundda yalnız üçüncü və dördüncü dəyişikliyi qəbul edilib. Claude Opus 5-in heç bir dəyişikliyi keçməyib. Bu sınaqlar müvafiq olaraq təxminən 937 və 1319 dollara başa gəlib."
+  ],
+  "niye": "«AI özü-özünü sonsuz gücləndirəcək» fikri çox danışılır. Bu test həmin iddianı kiçik miqyasda rəqəmlə yoxlayır.",
+  "qeyd": "Bu, arXiv-də yerləşdirilmiş ilkin məqalədir. Uzun sınaq hər modellə bir dəfə aparılıb, ona görə son nəticə sayıla bilməz. Bu mətn Anthropic-in Claude modeli ilə hazırlanıb.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/OpenAI_logo_2025_%28wordmark%29.svg/960px-OpenAI_logo_2025_%28wordmark%29.svg.png", "ad": "OpenAI, Public domain", "sehife": "https://commons.wikimedia.org/wiki/File:OpenAI_logo_2025_(wordmark).svg", "logo": true},
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "arXiv", "url": "https://arxiv.org/abs/2612.41450"},
+    {"ad": "RSIBench", "url": "https://rsigym.org/"}
+  ]
+}

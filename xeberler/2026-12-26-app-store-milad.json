@@ -1,0 +1,20 @@
+{
+  "id": "app-store-milad",
+  "tarix": "2026-12-26T07:14",
+  "movzu": "Trendlər",
+  "vaciblik": 4,
+  "basliq": "Milad günü App Store-da Meta Horizon pulsuz iPhone oyunları arasında birinci olub",
+  "xulase": "ABŞ siyahısında ağıllı foto çərçivə, Oura üzüyü və ekransız uşaq pleyerinin tətbiqləri də ilk onluqdadır.",
+  "metn": [
+    "Yeni qadceti qutudan çıxaran adam adətən dərhal onun tətbiqini yükləyir. Ona görə App Store siyahısı Milad günü nəyin hədiyyə edildiyinə işarə verir. 25 dekabrda Quest başlıqlarının tətbiqi olan Meta Horizon ABŞ və Böyük Britaniyada pulsuz iPhone oyunları arasında birinci olub.",
+    "9to5Mac-ın yoxlamasına görə, ABŞ-də pulsuz tətbiqlər siyahısında Netflix Game Controller dördüncü, uşaq audiopleyeri tonies beşinci, Aura Frames foto çərçivəsi yeddinci, Oura səkkizinci, Frameo onuncu yerdə idi. Alexa, Garmin Connect və 3D printer tətbiqi Bambu Handy də ilk 16-lıqdadır."
+  ],
+  "niye": "Siyahı satış rəqəmi deyil, amma bayramda hansı qadcetlərin işə salındığını göstərən maraqlı ipucudur.",
+  "qeyd": "Siyahı gün ərzində dəyişir. Tətbiqlər üzrə yerlər 9to5Mac-ın yoxladığı ana aiddir.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Meta_Quest_3_-_4.jpg/960px-Meta_Quest_3_-_4.jpg", "ad": "Kyu3a, CC BY-SA 4.0", "sehife": "https://commons.wikimedia.org/wiki/File:Meta_Quest_3_-_4.jpg", "izah": "Arxiv fotosu: Meta Horizon tətbiqi ilə qurulan Meta Quest 3"},
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "9to5Mac", "url": "https://9to5mac.com/2026/12/25/christmas-day-app-store-charts-2026/"},
+    {"ad": "VR.org", "url": "https://vr.org/articles/meta-quest-app-no-1-free-iphone-game-christmas-day-2026"}
+  ]
+}

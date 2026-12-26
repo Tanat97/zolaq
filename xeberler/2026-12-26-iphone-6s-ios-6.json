@@ -1,0 +1,19 @@
+{
+  "id": "iphone-6s-ios-6",
+  "tarix": "2026-12-26T06:50",
+  "movzu": "Trendlər",
+  "vaciblik": 3,
+  "basliq": "Həvəskarlar iPhone 6s-də köhnə iOS 6-nı işə salıb",
+  "xulase": "Skeuse layihəsi telefona iOS 6.1.4 qurur. Mobil şəbəkə işləmir, quraşdırma isə bütün məlumatı silir.",
+  "metn": [
+    "Skeuse adlı həvəskar layihə iPhone 6s və 6s Plus-da iOS 6.1.4-ü işlədir. Bu, düymələri real əşyaya oxşayan köhnə Apple dizaynının son versiyalarındandır. IT之家-nin yazdığına görə, Wi-Fi, Bluetooth, səs və kameralar işləyir.",
+    "Gündəlik telefon kimi yaramır: 6s-də mobil şəbəkə yoxdur, iCloud, iMessage, Siri və App Store da işləmir. Quraşdırma telefondakı hər şeyi silir, hər söndürmədən sonra isə onu kompüterin köməyi ilə açmaq lazımdır. Sınamaq istəyən yalnız ehtiyat telefon götürsə yaxşıdır."
+  ],
+  "niye": "Siyirmədə qalan köhnə telefona nostalji ikinci həyat verən təcrübədir. Praktik faydası azdır, marağı çoxdur.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/IPhone_6s_Logo.svg/960px-IPhone_6s_Logo.svg.png", "ad": "Unknown author Unknown author, Public domain", "sehife": "https://commons.wikimedia.org/wiki/File:IPhone_6s_Logo.svg", "logo": true},
+  "etibar": "qeyri-rəsmi",
+  "menbeler": [
+    {"ad": "GitHub", "url": "https://github.com/KiwiOnGit/SkeuseManager"},
+    {"ad": "IT之家", "url": "https://www.ithome.com/1/047/812.htm"}
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "huawei-harmonyos-he-gang",
+  "tarix": "2026-12-26T12:05",
+  "movzu": "İnvestorlar və müsahibələr",
+  "vaciblik": 4,
+  "basliq": "Huawei rəhbəri: yalnız HarmonyOS elanı səhnədə komanda ilə məsləhətləşmədən edilib",
+  "xulase": "He Gang üç saatlıq podkastda Yu Chengdong-un özünə geri yol qoymayan elanından danışıb.",
+  "metn": [
+    "Huawei-nin istehlakçı cihazları bölməsinin baş direktoru He Gang Çin podkastına təxminən üç saatlıq müsahibə verib. O danışıb ki, Yu Chengdong yeni cihazların yalnız HarmonyOS ilə işləyəcəyini təqdimatda elan edəndə bunu əvvəlcədən komanda ilə məsləhətləşməyib.",
+    "He Gang-ın nəql etdiyinə görə, məqsəd geri çəkilmə yolunu bağlamaq və tətbiq yazanlara Huawei-nin bu sistemdən dönməyəcəyini göstərmək olub.",
+    "Huawei-nin ayrıca açıqladığı rəqəmə görə, 2 dekabra HarmonyOS 5, 6 və 7 ilə işləyən cihazların sayı 103 milyonu keçib."
+  ],
+  "niye": "Yeni əməliyyat sisteminin taleyi tətbiqlərdən asılıdır. Müsahibə göstərir ki, belə qərarda texnika qədər tərtibatçının inamı da vacibdir.",
+  "qeyd": "Müsahibənin məzmunu Çin nəşrlərinin yazısına əsaslanır, audionu özümüz dinləməmişik.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Huawei_wordmark_2019.svg/960px-Huawei_wordmark_2019.svg.png", "ad": "Huawei, Public domain", "sehife": "https://commons.wikimedia.org/wiki/File:Huawei_wordmark_2019.svg", "logo": true},
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "IT之家", "url": "https://www.ithome.com/1/047/904.htm"},
+    {"ad": "MyDrivers", "url": "https://news.mydrivers.com/1/1176/1176235.htm"},
+    {"ad": "Podkastın səhifəsi", "url": "https://www.xiaoyuzhoufm.com/episode/6b28b0e0f59d3cbe22721d36"},
+    {"ad": "Huawei", "url": "https://www.huawei.com/cn/news/2026/12/harmonyos-collective-achievement-award"}
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "goldman-yaddas-qiymet",
+  "tarix": "2026-12-26T12:04",
+  "movzu": "Siyasət və çiplər",
+  "vaciblik": 7,
+  "basliq": "Goldman Sachs: 2027-nin sonunadək kompüterlər təxminən 10, smartfonlar 5 faiz bahalaşa bilər",
+  "xulase": "Bankın hesabına görə, yaddaş çipləri bu il təxminən 300 faiz bahalaşıb. Ucuzlaşma yalnız 2028-də gözlənilir.",
+  "metn": [
+    "Goldman Sachs yaddaş çiplərinin qiyməti haqqında proqnoz verib. Banka görə, bu çiplər il ərzində təxminən 300 faiz, yəni dörd dəfəyədək bahalaşıb. Əsas səbəb süni intellekt data mərkəzlərinin böyük tələbatıdır.",
+    "Bahalaşma alıcıya da çatır: proqnoza görə, 2027-nin sonunadək kompüterlərin qiyməti təxminən 10 faiz, smartfonların qiyməti təxminən 5 faiz arta bilər.",
+    "Bank dönüşü 2028-ci ildə gözləyir. Həmin ilin dördüncü rübündə yaddaş bir il əvvəlkindən təxminən 15 faiz ucuz ola bilər. Kompüterlər də 3 faizə qədər ucuzlaşa bilər, amma yenə indikindən baha qalar."
+  ],
+  "niye": "Yaddaş telefon, noutbuk və konsolun içindədir. Data mərkəzləri onu nə qədər çox alsa, adi cihazlar üçün qiymət təzyiqi bir o qədər artır.",
+  "qeyd": "Bu, bir bankın proqnozudur, sərmayə tövsiyəsi deyil. Hesabatın tam mətnini görməmişik, rəqəmlər ondan yazan nəşrlərdəndir.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/200_West_Street_025.jpg/960px-200_West_Street_025.jpg", "ad": "Kidfly182, CC BY 4.0", "sehife": "https://commons.wikimedia.org/wiki/File:200_West_Street_025.jpg", "izah": "Arxiv fotosu: Goldman Sachs-ın Nyu-Yorkdakı baş qərargahı"},
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "TokenPost", "url": "https://www.tokenpost.com/news/investing/82128"},
+    {"ad": "Longbridge", "url": "https://longbridge.com/en/news/309633294"},
+    {"ad": "IT之家", "url": "https://www.ithome.com/1/047/903.htm"}
+  ]
+}
