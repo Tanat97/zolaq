@@ -1,0 +1,26 @@
+{
+  "id": "avropa-unicorn-2026",
+  "tarix": "2026-12-26T03:45",
+  "movzu": "Şirkətlər və startaplar",
+  "vaciblik": 6,
+  "basliq": "2026-da Avropada 57 yeni unicorn yaranıb, Yann LeCun-un AMI Labs-ı da siyahıdadır",
+  "xulase": "TechCrunch-ın hesablamasına görə, Avropada həftədə birdən çox yeni unicorn yaranıb. Siyahıda Britaniya 22 şirkətlə birincidir.",
+  "metn": [
+    "Avropada bu il 57 yeni unicorn, yəni qiyməti ən azı 1 milyard dollar olan özəl startap yaranıb. TechCrunch-ın hesabına görə, onların 22-si Britaniyaya, 11-i Almaniyaya, 4-ü Fransaya, 3-ü Niderlanda aiddir. Bəzilərinin baş ofisi Avropadan kənardadır.",
+    "Süni intellektdə iki böyük raund seçilir. Meta-nın keçmiş AI rəhbəri Yann LeCun-un həmtəsisçisi olduğu Fransa şirkəti AMI Labs martda 1,03 milyard dollar cəlb edib, sərmayədən əvvəl 3,5 milyard dollar qiymətləndirilib. DeepMind-ın keçmiş tədqiqatçısı David Silver-in Britaniyadakı Ineffable Intelligence şirkəti isə apreldə 1,1 milyard dollar toplayıb, qiyməti 5,1 milyard dollara çatıb.",
+    "Belçikanın kibertəhlükəsizlik şirkəti Aikido Security il ərzində sürətlə bahalaşıb. Yanvarda 60 milyon dollar cəlb edəndə 1 milyard dollar qiymətləndirilirdi, dekabrda 370 milyon dollarlıq yeni raundla qiyməti 4 milyard dollara qalxıb.",
+    "Müdafiə sahəsi də pul cəlb edir: Almaniyanın Stark Defence şirkəti iyunda 500 milyon avro (təxminən 570 milyon dollar) alıb. İnvestorlar arasında Sequoia və Founders Fund var."
+  ],
+  "niye": "Böyük raundlar təkcə süni intellektə yox, kibertəhlükəsizliyə və müdafiəyə də gedir. Siyahı Avropada investorların hansı sahələrə pul qoyduğunu göstərir.",
+  "qeyd": "57 rəqəmi TechCrunch-ın öz hesablamasıdır.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Yann_Lecun_during_a_conference_at_EPFL%2C_Lausanne%2C_5_october_2018.jpg/960px-Yann_Lecun_during_a_conference_at_EPFL%2C_Lausanne%2C_5_october_2018.jpg", "ad": "Alain Herzog, CC BY 4.0", "sehife": "https://commons.wikimedia.org/wiki/File:Yann_Lecun_during_a_conference_at_EPFL,_Lausanne,_5_october_2018.jpg", "izah": "Arxiv fotosu: AMI Labs-ın həmtəsisçisi Yann LeCun"},
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "TechCrunch", "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/"},
+    {"ad": "Reuters / The Star", "url": "https://www.thestar.com.my/tech/tech-news/2026/03/10/ex-meta-ai-chief-yann-lecun039s-ami-raises-103-billion-for-alternative-ai-approach"},
+    {"ad": "SiliconANGLE", "url": "https://siliconangle.com/?p=742691"},
+    {"ad": "BankInfoSecurity", "url": "https://www.bankinfosecurity.com/aikido-raises-370m-for-workforce-security-data-sovereignty-a-33633"},
+    {"ad": "The Next Web", "url": "https://thenextweb.com/news/aikido-security-becomes-unicorn"},
+    {"ad": "Bloomberg / The Star", "url": "https://www.thestar.com.my/business/business-news/2026/06/25/stark-lands-us570mil-in-one-of-europes-biggest-defence-rounds"}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "netflix-cliff-booth",
+  "tarix": "2026-12-25T23:10",
+  "movzu": "Trendlər",
+  "vaciblik": 5,
+  "basliq": "Fincher-in yeni filmində AI şübhəsi yaradan kadr Netflix versiyasında dəyişib",
+  "xulase": "Kinoteatrda at arabasında tərsinə oturan iki kişi görünürdü, Netflix-də araba boşdur. Kadrda süni intellektdən istifadə olunduğu təsdiqlənməyib.",
+  "metn": [
+    "Söhbət David Fincher-in «The Further Mis-Adventures of Cliff Booth» filmindən gedir. Ssenarini Tarantino yazıb, baş rolda Brad Pitt-dir. Kino versiyasının bir kadrında iki kişi at arabasında tərsinə oturmuşdu. İzləyicilər kadrın AI ilə yaradıldığından şübhələnib onu lağa qoymuşdular. What's on Netflix dekabrın 23-də yazıb ki, striminq versiyasında kişilər yoxdur, araba boşdur.",
+    "Nə Netflix, nə də Fincher kadrın necə çəkildiyini və niyə dəyişdiyini izah edib. Rejissor The Ringer podkastında bəzi kadrların tam alınmadığını və striminqə qədər düzələcəyini demişdi."
+  ],
+  "niye": "Tamaşaçılar indi ekrandakı hər qəribəlikdə AI izi axtarır. Film isə kinoteatrdan sonra da sakitcə dəyişə bilər.",
+  "qeyd": "Kadrın AI ilə yaradılması izləyicilərin şübhəsidir, təsdiqlənmiş fakt deyil. Video müstəqil bloger tərəfindən hazırlanıb.",
+  "etibar": "qeyri-rəsmi",
+  "menbeler": [
+    {"ad": "Digital Trends", "url": "https://www.digitaltrends.com/computing/netflix-removed-ai-glitches-in-david-fincher-movie/"},
+    {"ad": "What's on Netflix", "url": "https://www.whats-on-netflix.com/news/the-further-mis-adventures-of-cliff-booth-ai-shot-edited/"}
+  ],
+  "video": {"ad": "Lucas Blue: BREAKING DOWN Every Use of AI in The Further Mis-Adventures of Cliff Booth", "url": "https://www.youtube.com/watch?v=84G8lNmJn68"}
+}

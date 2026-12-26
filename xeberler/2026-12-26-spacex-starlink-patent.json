@@ -1,0 +1,22 @@
+{
+  "id": "spacex-starlink-patent",
+  "tarix": "2026-12-26T01:24",
+  "movzu": "Şirkətlər və startaplar",
+  "vaciblik": 5,
+  "basliq": "SpaceX telefon siqnalını peykdən peykə lazerlə ötürən sistemə patent alıb",
+  "xulase": "Patentə görə, telefona qoşulan peyk yükünü başqa peyklərlə bölüşə bilər. Bu yük bölgüsünün hazırda işləyib-işləmədiyi bilinmir.",
+  "metn": [
+    "SpaceX dekabrın 22-də ABŞ-da 12,840,793 nömrəli patenti alıb. Müraciət 2024-cü il mayın 1-də verilmişdi. Sənəd telefonların peykə birbaşa qoşulduğu şəbəkədə trafikin necə daşına biləcəyini təsvir edir.",
+    "Sxem belədir: telefonla əlaqə quran peyk siqnalı lazerlə telefonlara xidmət etməyən başqa peykə ötürə bilər. O da siqnalı yerüstü stansiyaya, oradan da mobil operatorun şəbəkəsinə çatdırar.",
+    "Yüklü peyklər trafikin bir hissəsini boş peyklərə verə bilər. Bunun üçün peyklər boş tutumlarını bir-birinə bildirib vahid mərkəz olmadan razılaşa bilər.",
+    "Patentdəki nümunələrdən birində ən azı 2000 telefon peyki və ən azı 7000 digər peyk göstərilir. Bu, sənəddəki nümunədir, SpaceX-in elan etdiyi plan kimi təqdim olunmur."
+  ],
+  "niye": "Belə sistem qurulsa, telefon peyki hər dəfə yerüstü stansiyanı özü görməli olmaz, yük də peyklər arasında bölünər. Patent bu yük bölgüsünün hazırda işləyib-işləmədiyini demir.",
+  "qeyd": "Starlink-in saytında telefon peyklərinin lazerlə əlaqə qurduğu yazılıb. Patentdəki yük bölgüsünün tətbiq olunub-olunmadığı isə bilinmir.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/SpaceX_Headquarters%2C_Hawthorne%2C_CA.jpg/960px-SpaceX_Headquarters%2C_Hawthorne%2C_CA.jpg", "ad": "SpaceX, CC0", "sehife": "https://commons.wikimedia.org/wiki/File:SpaceX_Headquarters,_Hawthorne,_CA.jpg"},
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "Tesla North", "url": "https://teslanorth.com/2026/12/25/spacex-wins-starlink-mobile-patent/"},
+    {"ad": "Google Patents", "url": "https://patents.google.com/patent/US12840793B1/en"}
+  ]
+}

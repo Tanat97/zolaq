@@ -1,0 +1,20 @@
+{
+  "id": "oppo-pad-6-f",
+  "tarix": "2026-12-25T23:26",
+  "movzu": "İstifadəçi yenilikləri",
+  "vaciblik": 4,
+  "basliq": "Oppo-nun 12,6 düymlük Pad 6 F planşeti Avropada satışdadır, İtaliyada 399,99 avrodan başlayır",
+  "xulase": "Planşetdə 11 000 mAh batareya var, LTE-li versiyası da satılır. Azərbaycanda satışı barədə məlumat yoxdur.",
+  "metn": [
+    "Oppo Pad 6 F böyük ekranlı Android planşetidir: 12,6 düymlük LCD, 2400×1600 piksel, 90 Hz-ədək yenilənmə tezliyi. 90 Hz yalnız bəzi tətbiqlərdə işləyir. Qalınlığı 6,52 mm, çəkisi 618 qramdır. İçində Helio G200-Ultra çipi, üstündə ColorOS 17 sistemi var. 11 000 mAh batareya 45 W ilə dolur, Oppo-nun dediyinə görə, tam şarj 129 dəqiqə çəkir.",
+    "Planşet İtaliyada dekabrın 21-dən satışdadır: Wi-Fi versiyası 399,99, LTE versiyası 449,99 avrodur. Notebookcheck-in yazdığına görə, LTE versiyası Almaniya və Fransada 459 avro, Britaniyada 379 funtdur. Azərbaycanda satılıb-satılmayacağı barədə məlumat yoxdur."
+  ],
+  "niye": "Film, dərs və sənəd üçün böyük ekran axtaranlara 400 avro civarında bir seçim əlavə olunur. LTE versiyası Wi-Fi olmayan yerdə də internetə çıxmağa imkan verir.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/OPPO_Pad_2%EF%BC%882024%E5%B9%B42%E6%9C%8820%E6%97%A5%EF%BC%89.jpg/960px-OPPO_Pad_2%EF%BC%882024%E5%B9%B42%E6%9C%8820%E6%97%A5%EF%BC%89.jpg", "ad": "メイド理世, CC BY-SA 4.0", "sehife": "https://commons.wikimedia.org/wiki/File:OPPO_Pad_2%EF%BC%882024%E5%B9%B42%E6%9C%8820%E6%97%A5%EF%BC%89.jpg", "izah": "Arxiv fotosu: əvvəlki Oppo Pad 2 planşeti"},
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "Notebookcheck", "url": "https://www.notebookcheck.net/Oppo-releases-affordable-12-6-inch-Android-tablet-with-11-000-mAh-battery-and-optional-LTE-in-Europe.1488479.0.html"},
+    {"ad": "Oppo", "url": "https://www.oppo.com/uk/accessories/oppo-pad-6-f/"},
+    {"ad": "Punto Informatico", "url": "https://www.punto-informatico.it/tablet-oppo-pad-6-f-italia/"}
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "take-two-sixm",
+  "tarix": "2026-12-25T23:31",
+  "movzu": "Şirkətlər və startaplar",
+  "vaciblik": 5,
+  "basliq": "GTA-nın sahibi Take-Two «SIXM» əmtəə nişanı üçün müraciət edib",
+  "xulase": "Müraciətdə oyun serverləri, istifadəçi modifikasiyaları və virtual əşya bazarı sadalanır. Nişan hələ qeydə alınmayıb, şirkət də məqsədini açıqlamayıb.",
+  "metn": [
+    "GTA-nı buraxan Rockstar-ın sahibi Take-Two Interactive dekabrın 23-də ABŞ-ın patent və əmtəə nişanları idarəsinə SIXM nişanı üçün müraciət edib (№ 50286541). Britaniyada oxşar müraciət dekabrın 21-də verilib. ABŞ-dakı müraciət baxılmanı gözləyir.",
+    "Siyahıda oyun serverlərini və çoxoyunçulu oyunları idarə edən proqramlar, istifadəçi modifikasiyalarının nəşri, virtual əşya bazarı və server hostinqi var. Ad da tanış səslənir: Rockstar 2023-ün avqustunda FiveM-in, yəni GTA V üçün rol oyunu serverləri platformasının yaradıcısı Cfx.re-ni alıb. Notebookcheck SIXM-in FiveM-in davamı ola biləcəyini ehtimal edir.",
+    "Eyni adlı bir neçə qeyri-rəsmi SixM modu da var. Onlar GTA 6-nın qeyri-rəsmi PC versiyalarına əsaslanır. Notebookcheck-in yazdığına görə, rol oyunu serverlərinə 512 nəfərədək oyunçu sığa bilər, modlardan biri isə bu yaxınlarda beta sınağını elan edib."
+  ],
+  "niye": "Müraciətdəki siyahı Take-Two-nun oyunçuların qurduğu serverlərə və modlara marağının davam etdiyini göstərir. Amma əmtəə nişanı müraciəti hələ məhsul elanı deyil.",
+  "qeyd": "SIXM-in FiveM-in davamı olması Notebookcheck-in ehtimalıdır, Take-Two bunu təsdiqləməyib.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Take-Two_Interactive_Logo.svg/960px-Take-Two_Interactive_Logo.svg.png", "ad": "Take-Two Interactive, Public domain", "sehife": "https://commons.wikimedia.org/wiki/File:Take-Two_Interactive_Logo.svg", "logo": true},
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "USPTO", "url": "https://tsdr.uspto.gov/statusview/sn50286541"},
+    {"ad": "Notebookcheck", "url": "https://www.notebookcheck.net/Take-Two-files-SixM-trademark-as-GTA-6-Online-PC-mod-with-same-name-releases.1488529.0.html"},
+    {"ad": "GAMINGbible", "url": "https://www.gamingbible.com/news/platform/gta-6-leaps-forward-with-rockstar-acquisition-815832-20230811"}
+  ]
+}

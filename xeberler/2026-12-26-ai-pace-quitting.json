@@ -1,0 +1,24 @@
+{
+  "id": "ai-pace-quitting",
+  "tarix": "2026-12-26T03:25",
+  "movzu": "Süni intellekt",
+  "vaciblik": 7,
+  "basliq": "Google DeepMind-dan Anthropic-ə: fevraldan bəri ən azı 16 AI mütəxəssisi işindən ayrılıb",
+  "xulase": "TechCrunch istefa edən və işdən uzaqlaşdırılan tədqiqatçı və mühəndisləri sayıb. Son ayrılanlar arasında Google DeepMind-ın komanda rəhbəri Neel Nanda da var.",
+  "metn": [
+    "TechCrunch-ın hesabına görə, fevraldan bəri ən azı 16 AI tədqiqatçısı və mühəndisi ya istefa edib, ya da işdən uzaqlaşdırılıb. Hamısı olmasa da, çoxu süni intellektin həddən artıq sürətlə inkişaf etməsindən narahat olduğunu deyib. Müəllif Rebecca Bellan bu hala ad da verib: «pace-quitting», yəni sürətə görə işdən getmək.",
+    "Neel Nanda Google DeepMind-da modellərin niyə məhz belə davrandığını öyrənən komandaya rəhbərlik edirdi. Dekabrda istefa verib və AI inkişafını təcili yavaşlatmaq lazım olduğunu deyib. Yanvarda AI təhlükəsizliyini qiymətləndirən müstəqil METR təşkilatında işə başlayır.",
+    "Google-da 14 il işləyən Jeff Klingner də dekabrda istefa edib. O, iki səbəb göstərir: inkişafın sürəti və onun dediyinə görə, Google-un avtonom silahlarla bağlı öhdəliyindən dönməsi.",
+    "Nanda-dan əvvəl METR-i seçənlər də olub: Josh Engels avqustda Google DeepMind-dan, Joe Benton isə avqustun sonunda Anthropic-dən ayrılıb ora keçib. Bellan-ın proqnozuna görə, 2027-də bu mübahisə texniki yox, siyasi olacaq."
+  ],
+  "niye": "Xəbərdarlıq kənar tənqidçilərdən yox, bu sistemləri içəridən tanıyan adamlardan gəlir. Onların bir hissəsi indi modelləri müstəqil qiymətləndirən tərəfə keçir.",
+  "qeyd": "16 rəqəmi TechCrunch-ın hesabıdır, ora həm istefa edənlər, həm də işdən uzaqlaşdırılanlar daxildir. Xəbərdə Anthropic-in adı çəkilir, mətn isə Anthropic-in Claude modeli ilə hazırlanıb.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Homepage_of_GOOGLE_DEEPMIND_Website_magnified_on_logo_with_magnifying_glass_%2853147449198%29.jpg/960px-Homepage_of_GOOGLE_DEEPMIND_Website_magnified_on_logo_with_magnifying_glass_%2853147449198%29.jpg", "ad": "Jernej Furman from Slovenia, CC BY 2.0", "sehife": "https://commons.wikimedia.org/wiki/File:Homepage_of_GOOGLE_DEEPMIND_Website_magnified_on_logo_with_magnifying_glass_(53147449198).jpg", "izah": "Arxiv fotosu: Google DeepMind-ın saytı"},
+  "etibar": "iki mənbə",
+  "menbeler": [
+    {"ad": "TechCrunch", "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"},
+    {"ad": "The Next Web", "url": "https://thenextweb.com/news/neel-nanda-deepmind-resigns-ai-chernobyl-metr"},
+    {"ad": "The Defense Post", "url": "https://thedefensepost.com/2026/12/15/google-engineer-quits/"},
+    {"ad": "International Business Times", "url": "https://www.ibtimes.com/more-researchers-are-quitting-anthropic-google-warning-about-where-ai-headed-escalate-3807369"}
+  ]
+}

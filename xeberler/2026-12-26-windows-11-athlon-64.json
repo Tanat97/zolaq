@@ -1,0 +1,19 @@
+{
+  "id": "windows-11-athlon-64",
+  "tarix": "2026-12-26T01:01",
+  "movzu": "Trendlər",
+  "vaciblik": 4,
+  "basliq": "Həvəskar alət Windows 11-i 23 illik AMD Athlon 64 prosessorunda işə salıb",
+  "xulase": "Pulsuz WinPOPBit 1.1 köhnə prosessorda çatışmayan əmrləri təqlid edir. Microsoft bunu dəstəkləmir.",
+  "metn": [
+    "Smu1zel adlı proqramçının açıq kodlu WinPOPBit 1.1 aləti Windows 11-i 23 illik prosessorda işlədir. Bob Pony bunu Socket 754 yuvalı Athlon 64 və GeForce 6200 videokartı olan kompüterdə göstərib. Alət sistem fayllarını dəyişir və prosessorun tanımadığı əmrləri proqramla təqlid edir. Core 2 Duo və bəzi Pentium 4-lərdə də işlədiyi deyilir. Performans testi dərc olunmayıb, ona görə belə kompüterin nə qədər rahat işlədiyi bilinmir.",
+    "Alət GitHub-dadır. Müəllif xəbərdarlıq edir ki, Dropbox və başqa saytlardakı nüsxələr çox güman zərərlidir. Sistem fayllarına toxunduğu üçün onu əsas kompüterdə sınamamaq daha yaxşıdır."
+  ],
+  "niye": "Bu, gündəlik istifadədən çox maraqlı təcrübədir. Göstərir ki, köhnə prosessorun məhdudiyyətini bəzən proqramla aşmaq olur.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Elitegroup_761GX-M754_-_Mobile_AMD_Athlon_64_in_socket_754-5483.jpg/960px-Elitegroup_761GX-M754_-_Mobile_AMD_Athlon_64_in_socket_754-5483.jpg", "ad": "Raimond Spekking, CC BY-SA 4.0", "sehife": "https://commons.wikimedia.org/wiki/File:Elitegroup_761GX-M754_-_Mobile_AMD_Athlon_64_in_socket_754-5483.jpg", "izah": "Arxiv fotosu: AMD Athlon 64-ün noutbuk versiyası, Socket 754 yuvasında"},
+  "etibar": "qeyri-rəsmi",
+  "menbeler": [
+    {"ad": "Wccftech", "url": "https://wccftech.com/windows-11-26h2-can-now-run-on-23-year-old-amd-athlon-64-cpus-thanks-to-winpopbit-1-1/"},
+    {"ad": "GitHub", "url": "https://github.com/Smu1zel/WinPOPBit"}
+  ]
+}

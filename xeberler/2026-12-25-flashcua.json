@@ -1,0 +1,24 @@
+{
+  "id": "flashcua",
+  "tarix": "2026-12-25T23:35",
+  "movzu": "Süni intellekt",
+  "vaciblik": 5,
+  "basliq": "Carnegie Mellon-un FlashCUA aləti açıq AI modellərinə kompüteri real vaxtda idarə etdirir",
+  "xulase": "Carnegie Mellon tədqiqatçılarının aləti hazır modellərlə əlavə öyrətmə olmadan işləyir. Müəlliflərin ölçməsinə görə, reaksiyada OpenAI Skydive-ı ötür, tapşırıqlarda isə nəticə modeldən asılıdır.",
+  "metn": [
+    "Carnegie Mellon tədqiqatçıları Pranjal Aggarwal və Sean Welleck dekabrın 22-də FlashCUA-nı təqdim ediblər. Alət hazır açıq modellərə ekrana baxıb klik və yazı ilə kompüteri real vaxtda idarə etməyə imkan verir. Modeli bunun üçün ayrıca öyrətmək lazım deyil. Kod Apache 2.0 lisenziyası ilə GitHub-dadır.",
+    "Müəlliflərin ölçməsinə görə, Qwen4-35B-A3B modeli bir NVIDIA B300 çipində hər addıma təxminən 100 millisaniyə sərf edir. Reaksiya oyununda hədəf başına 219 millisaniyə lazım olub, OpenAI Skydive-da bu, 504 millisaniyədir. Yəni fərq təxminən iki dəfədir.",
+    "Bütöv tapşırıqlarda mənzərə başqadır. 50 tapşırıqlıq OSWorld-50 testində Qwen4 orta hesabla 75,8 faiz, Skydive-ın standart rejimi 87,6 faiz toplayıb. Dörd B300-də işləyən DeepSeek-V4.1-Flash da 87,6 faizə çatıb. Skydive-ın ən sürətli rejimi tapşırığı orta hesabla 13 saniyəyə, Qwen4 isə 16,1 saniyəyə bitirir.",
+    "Müəlliflər FlashCUA-nı əlavə öyrətmə olmadan real işdə istifadə etməyi məsləhət görmürlər."
+  ],
+  "niye": "Kompüteri idarə edən agentlərdə gecikmə böyük maneədir. Açıq kod isə başqa komandalara bu yanaşmanı özləri yoxlayıb inkişaf etdirmək imkanı verir.",
+  "qeyd": "Rəqəmlər müəlliflərin öz ölçməsidir. Testi də eyni qrup aparır, müstəqil yoxlama deyil.",
+  "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Carnegie_Mellon_University_as_seen_from_the_Cathedral_of_Learning.jpg/960px-Carnegie_Mellon_University_as_seen_from_the_Cathedral_of_Learning.jpg", "ad": "Dllu, CC BY-SA 4.0", "sehife": "https://commons.wikimedia.org/wiki/File:Carnegie_Mellon_University_as_seen_from_the_Cathedral_of_Learning.jpg", "izah": "Arxiv fotosu: Carnegie Mellon Universitetinin kampusu"},
+  "etibar": "rəsmi mənbə",
+  "menbeler": [
+    {"ad": "CMU", "url": "https://cmu-l3.github.io/blog/2026/flashcua/"},
+    {"ad": "The Decoder", "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/"},
+    {"ad": "GitHub", "url": "https://github.com/Pranjal2041/flashcua"},
+    {"ad": "CUA-Speedrun", "url": "https://cuaspeedrun.com"}
+  ]
+}
