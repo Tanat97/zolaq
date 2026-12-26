@@ -13,6 +13,7 @@
   "niye": "Açıq modeli şirkətlər öz serverində işlədə bilir. Belə modellər gücləndikcə bağlı xidmətlərə alternativ artır.",
   "qeyd": "Ölçüsünə görə model adi ev kompüteri üçün nəzərdə tutulmayıb. Sürət rəqəmi şirkətin öz ölçməsidir.",
   "sekil": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/WeChat_Pay_and_Alipay%2C_Rotterdam-Centrum%2C_Rotterdam_%282020%29_02.jpg/960px-WeChat_Pay_and_Alipay%2C_Rotterdam-Centrum%2C_Rotterdam_%282020%29_02.jpg", "ad": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons ..., CC BY-SA 4.0", "sehife": "https://commons.wikimedia.org/wiki/File:WeChat_Pay_and_Alipay,_Rotterdam-Centrum,_Rotterdam_(2020)_02.jpg", "izah": "Arxiv fotosu: Ant Group-un Alipay xidmətinin mağaza vitrinindəki nişanı"},
+  "cixis": "2026-12-26T13:31",
   "etibar": "iki mənbə",
   "menbeler": [
     {"ad": "Hugging Face, model kartı", "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"},
